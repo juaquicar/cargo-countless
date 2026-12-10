@@ -4,6 +4,10 @@
 
 *10 de diciembre de 2026. Prototipo `cargo-countless`, construido sobre [countless](https://github.com/juaquicar/countless).*
 
+**Vídeo (2:40, en español):** [https://youtu.be/9jlzzMxwwbA](https://youtu.be/9jlzzMxwwbA) · **English:** [https://youtu.be/9xVf_RCORZo](https://youtu.be/9xVf_RCORZo)
+
+![cargo-countless: 1 de cada 3 combinaciones de features que Cargo acepta no compila](../media/es/01-title.png)
+
 ## 1. Resumen
 
 1. **La idea.** Cada crate de Rust declara en `Cargo.toml` un modelo de variabilidad: features que activan otras features y dependencias opcionales. Ese modelo es un *feature model*, se puede escribir en UVL y countless lo cuenta y lo muestrea al instante. Nadie lo hace hoy:
@@ -56,20 +60,23 @@ Hemos revisado el ecosistema UVL/flamapy (lenguaje, parsers, flamapy y sus plugi
 | `repair.py` | **Confirma** cada regla extraída compilando un build que la viola: si compila, la regla se descarta. Así se rechazaron una regla de `tests/` en tokio y una de wasm32 en uuid. Después une el modelo declarado con las reglas confirmadas, cuenta ambos, vuelve a muestrear del modelo reparado y compila. |
 | `diff.py`, `scan.py` | Diff semántico entre versiones contando `A∧¬B` y `B∧¬A`. Clasifica cada cambio como refactor, especialización, generalización o edición arbitraria (Thüm, Batory y Kästner, ICSE 2009). |
 
-Ejemplo:
+Las `[features]` de un crate, tal como se publican, y el modelo UVL que genera `cargo-countless uvl`:
 
-```text
-$ python -m cargo_countless count tokio
-tokio 1.54.1: 26 features, 2^26 selections, 935,488 distinct builds
+![Cargo.toml de serde_json y su modelo UVL](../media/es/02-model.png)
 
-$ python -m cargo_countless matrix tokio -n 20     # → strategy.matrix de GitHub Actions
-```
+`count` cuenta los builds distintos (salida real de la CLI):
+
+![count de tokio y bevy](../media/es/03-count.png)
+
+`matrix` saca N builds uniformes como `strategy.matrix` de GitHub Actions:
+
+![matrix de tokio y un workflow de ejemplo](../media/es/04-matrix.png)
 
 ## 4. Resultados
 
 ### 4.1 ¿Cuántos builds distintos tiene un crate?
 
-El *powerset* que recorren las herramientas actuales cuenta selecciones. Muchas selecciones dan el mismo build, porque una feature ya activa otras. countless cuenta los **builds distintos** exactos, en milisegundos, incluso cuando son 10⁴³.
+El *powerset* que recorren las herramientas actuales cuenta selecciones. Muchas selecciones dan el mismo build, porque una feature ya activa otras. countless cuenta los **builds distintos** exactos, en milisegundos, incluso cuando son 10⁴⁶.
 
 <!-- TABLA_CONTEOS -->
 
@@ -78,6 +85,8 @@ En tokio, 67 millones de selecciones se reducen a 935.488 builds. El *powerset* 
 ### 4.2 Builds «válidos» que no compilan, y cómo se reparan
 
 Se tomaron 15 builds uniformes por crate del modelo **declarado**, se compilaron, se extrajeron las reglas ocultas y se tomaron otros 15 del modelo **reparado**.
+
+![Builds uniformes que fallan con el modelo declarado](../media/es/05-check.png)
 
 <!-- TABLA_CHECKS -->
 
@@ -99,6 +108,10 @@ Restricciones ocultas encontradas y confirmadas, todas de forma automática:
 | reqwest | `http3` exige un flag `--cfg` inestable | `compile_error!` en `lib.rs` |
 | sqlx | `sqlite-preupdate-hook` exige `sqlite` o `sqlite-unbundled` | `compile_error!` en `lib.rs` |
 
+![Una regla oculta de serde_json, extraída y confirmada](../media/es/06-hidden-rules.png)
+
+![Modelo declarado frente a reparado](../media/es/07-repair.png)
+
 Lo importante es la **estimación honesta**. Como la muestra es uniforme, la proporción de fallos es una estimación sin sesgo de la proporción del espacio declarado que no compila, con su intervalo de confianza. Ninguna herramienta actual puede dar esa cifra, porque ninguna muestrea de forma uniforme.
 
 ### 4.3 Historia semántica de los 100 crates más descargados
@@ -108,6 +121,8 @@ Comparamos todas las versiones publicadas, en orden SemVer, de los 100 crates m�
 - **<!-- D_CHANGES --> versiones** cambiaron el espacio de features; <!-- D_COMPAT --> de ellas eran compatibles según SemVer.
 - **<!-- D_REMOVED --> versiones compatibles eliminaron features utilizables** (sobre todo features implícitas de dependencias opcionales). Afecta a **<!-- D_REMOVED_CRATES --> crates**, entre ellos tokio, serde, hyper, regex, rand, clap y syn. Un usuario que pidiera esa feature deja de compilar con un `cargo update`.
 - **<!-- D_LOST --> versiones compatibles perdieron builds sin eliminar ninguna feature** (<!-- D_LOST_CRATES --> crates). Lo que activa cada feature cambió, por ejemplo tokio 1.18 → 1.19, donde `rt`, `process` y `signal` pasan a activar `once_cell`. No siempre es un error, pero es un cambio de semántica que nadie ve.
+
+![Diff semántico de tokio 1.18.2 → 1.18.3 y resumen de los 100 crates](../media/es/08-diff.png)
 
 Ejemplos: tokio 1.18.2 → 1.18.3 elimina `once_cell`; tokio 1.20.5 → 1.20.6 elimina `memchr`; rand 0.8.4 → 0.8.5 elimina `rand_hc`; rustix 0.36.1 → 0.36.2 elimina `async-std`, `mio`, `socket2` y `tokio`.
 

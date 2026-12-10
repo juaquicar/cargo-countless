@@ -1,57 +1,66 @@
 <!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dossier cargo-countless</title>
-<meta name="claude:search" content="Dossier técnico en español sobre el modelo de features de Cargo (Rust) como feature model UVL: conteo exacto de builds, muestreo uniforme, restricciones ocultas que impiden compilar y diff semántico entre versiones de crates. Informe largo con tablas y un gráfico de barras de proporción de fallos por crate.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE: sober technical report, finding first.
-   IDEA: a build dashboard: how much of each crate's declared space fails.
-   PICTURE: failure-rate bars per crate in the first screen.
-   COLOUR and TYPE: steel panel, black ink, alarm red accent; Inter Tight + Inter.
-   LAYOUT: headline and KPIs left, the figure as a long strip right; text column below. */
-:root{color-scheme:light dark;--bg:light-dark(#f4f6f7,#16191c);--panel:light-dark(#d5dbe0,#22272b);--ink:light-dark(#0d0f11,#eef1f3);--mut:light-dark(#4a535a,#9aa5ad);--red:#e8251a;--line:light-dark(#c3cbd1,#343b40)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;text-wrap:balance}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);padding:clamp(28px,5vw,72px) max(5vw,16px);background:var(--panel)}
-.hero h1{font-size:clamp(30px,4vw,48px);margin:0 0 14px}.hero p{color:var(--mut);margin:0 0 24px}
-.kpis{display:grid;gap:14px}.kpis div{border-top:2px solid var(--ink);padding-top:8px}.kpis b{font:700 clamp(26px,3vw,36px)/1 "Inter Tight",sans-serif;display:block}.kpis span{color:var(--mut);font-size:14px}
-.fig{margin:0;display:grid;gap:10px;align-content:center}figcaption{font-size:14px;color:var(--mut);margin-bottom:6px}
-.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 7.5em;gap:10px;align-items:center;font-size:14px}
-.lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.num b{color:var(--red)}
-.track{position:relative;height:22px;background:var(--bg);border-radius:4px;overflow:hidden}
-.track i{position:absolute;left:0;border-radius:0 4px 4px 0}.ex{top:0;height:22px;background:light-dark(#9fb3c2,#4f6575)}.nv{top:7px;height:8px;background:var(--red)}
-main{max-width:900px;margin:0 auto;padding:clamp(24px,4vw,56px) max(5vw,16px) 80px}
-main h1{display:none}main h2{font-size:30px;margin:48px 0 12px;padding-top:12px;border-top:2px solid var(--ink)}main h3{font-size:20px;margin:32px 0 8px}
-table{border-collapse:collapse;width:100%;font-size:14.5px;margin:12px 0}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
-.scroll{overflow-x:auto}code{font-size:.9em;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}a{color:inherit;text-decoration-color:var(--red)}
-blockquote{margin:0;padding-left:14px;border-left:3px solid var(--red);color:var(--mut)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.bar{grid-template-columns:7em minmax(0,1fr) 6.5em}}
-</style></head><body><section class="hero"><div class="lead">
-<h1>Un tercio de las combinaciones de features que Cargo declara válidas no compila.</h1>
-<p>Conteo exacto, muestreo uniforme y restricciones ocultas en crates.io: una línea nueva para el ecosistema UVL/flamapy.</p>
-<div class="kpis"><div><b>33 %</b><span>de builds uniformes «válidos» que no compilan (64 de 195)</span></div>
-<div><b>96</b><span>versiones compatibles de los 100 crates más descargados que eliminaron features</span></div>
-<div><b>3,4·10<sup>43</sup></b><span>builds distintos de bevy, contados en milisegundos</span></div></div></div>
-<figure class="fig"><figcaption>Proporción de builds, tomados de forma uniforme del modelo que declara Cargo.toml, que no compilan (15 por crate).</figcaption><div class="bar"><span class="lab">serde_json</span><span class="track"><i class="nv" style="width:6.7%"></i></span><span class="num"><b>7 %</b></span></div><div class="bar"><span class="lab">rand</span><span class="track"><i class="nv" style="width:60.0%"></i></span><span class="num"><b>60 %</b></span></div><div class="bar"><span class="lab">hyper</span><span class="track"><i class="nv" style="width:73.3%"></i></span><span class="num"><b>73 %</b></span></div><div class="bar"><span class="lab">axum</span><span class="track"><i class="nv" style="width:0.0%"></i></span><span class="num"><b>0 %</b></span></div><div class="bar"><span class="lab">regex</span><span class="track"><i class="nv" style="width:66.7%"></i></span><span class="num"><b>67 %</b></span></div><div class="bar"><span class="lab">uuid</span><span class="track"><i class="nv" style="width:0.0%"></i></span><span class="num"><b>0 %</b></span></div><div class="bar"><span class="lab">chrono</span><span class="track"><i class="nv" style="width:60.0%"></i></span><span class="num"><b>60 %</b></span></div><div class="bar"><span class="lab">clap</span><span class="track"><i class="nv" style="width:53.3%"></i></span><span class="num"><b>53 %</b></span></div><div class="bar"><span class="lab">tokio</span><span class="track"><i class="nv" style="width:0.0%"></i></span><span class="num"><b>0 %</b></span></div><div class="bar"><span class="lab">tracing-subscriber</span><span class="track"><i class="nv" style="width:0.0%"></i></span><span class="num"><b>0 %</b></span></div><div class="bar"><span class="lab">image</span><span class="track"><i class="nv" style="width:33.3%"></i></span><span class="num"><b>33 %</b></span></div><div class="bar"><span class="lab">reqwest</span><span class="track"><i class="nv" style="width:40.0%"></i></span><span class="num"><b>40 %</b></span></div><div class="bar"><span class="lab">sqlx</span><span class="track"><i class="nv" style="width:33.3%"></i></span><span class="num"><b>33 %</b></span></div></figure></section><main><h1>El modelo de features de Cargo está incompleto</h1>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dossier cargo-countless</title>
+    <meta name="claude:search" content="Dossier técnico en español sobre el modelo de features de Cargo (Rust) como feature model UVL: conteo exacto de builds, muestreo uniforme, restricciones ocultas que impiden compilar y diff semántico entre versiones de crates. Informe largo con tablas y un gráfico de barras de proporción de fallos por crate.">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+    /* VOICE: sober technical report, finding first.
+       IDEA: a build dashboard: how much of each crate's declared space fails.
+       PICTURE: failure-rate bars per crate in the first screen.
+       COLOUR and TYPE: steel panel, black ink, alarm red accent; Inter Tight + Inter.
+       LAYOUT: headline and KPIs left, the figure as a long strip right; text column below. */
+    :root{color-scheme:light dark;--bg:light-dark(#f4f6f7,#16191c);--panel:light-dark(#d5dbe0,#22272b);--ink:light-dark(#0d0f11,#eef1f3);--mut:light-dark(#4a535a,#9aa5ad);--red:#e8251a;--line:light-dark(#c3cbd1,#343b40)}
+    :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+    *{box-sizing:border-box;min-width:0}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+    h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;text-wrap:balance}
+    .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);padding:clamp(28px,5vw,72px) max(5vw,16px);background:var(--panel)}
+    .hero h1{font-size:clamp(30px,4vw,48px);margin:0 0 14px}.hero p{color:var(--mut);margin:0 0 24px}
+    .kpis{display:grid;gap:14px}.kpis div{border-top:2px solid var(--ink);padding-top:8px}.kpis b{font:700 clamp(26px,3vw,36px)/1 "Inter Tight",sans-serif;display:block}.kpis span{color:var(--mut);font-size:14px}
+    .fig{margin:0;display:grid;gap:10px;align-content:center}figcaption{font-size:14px;color:var(--mut);margin-bottom:6px}
+    .bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 7.5em;gap:10px;align-items:center;font-size:14px}
+    .lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.num b{color:var(--red)}
+    .track{position:relative;height:22px;background:var(--bg);border-radius:4px;overflow:hidden}
+    .track i{position:absolute;left:0;border-radius:0 4px 4px 0}.ex{top:0;height:22px;background:light-dark(#9fb3c2,#4f6575)}.nv{top:7px;height:8px;background:var(--red)}
+    main{max-width:900px;margin:0 auto;padding:clamp(24px,4vw,56px) max(5vw,16px) 80px}
+    main h1{display:none}main h2{font-size:30px;margin:48px 0 12px;padding-top:12px;border-top:2px solid var(--ink)}main h3{font-size:20px;margin:32px 0 8px}
+    table{border-collapse:collapse;width:100%;font-size:14.5px;margin:12px 0}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+    .scroll{overflow-x:auto}code{font-size:.9em;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}a{color:inherit;text-decoration-color:var(--red)}
+    .sw{font-size:14px;margin:0 0 14px!important}img{max-width:100%;height:auto;border-radius:8px;margin:8px 0 16px;display:block}blockquote{margin:0;padding-left:14px;border-left:3px solid var(--red);color:var(--mut)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr}.bar{grid-template-columns:7em minmax(0,1fr) 6.5em}}
+    </style></head><body><section class="hero"><div class="lead">
+    <p class="sw"><a href="dossier.en.html">English version</a> · <a href="https://youtu.be/9jlzzMxwwbA">Vídeo (2:40)</a></p><h1>Un tercio de las combinaciones de features que Cargo declara válidas no compila.</h1>
+    <p>Conteo exacto, muestreo uniforme y restricciones ocultas en crates.io: una línea nueva para el ecosistema UVL/flamapy.</p>
+    <div class="kpis"><div><b>33 %</b><span>de builds uniformes «válidos» que no compilan (64 de 195)</span></div>
+    <div><b>96</b><span>versiones compatibles de los 100 crates más descargados que eliminaron features</span></div>
+    <div><b>3,4·10<sup>46</sup></b><span>builds distintos de bevy, contados en milisegundos</span></div></div></div>
+    <figure class="fig"><figcaption>Proporción de builds, tomados de forma uniforme del modelo que declara Cargo.toml, que no compilan (15 por crate).</figcaption><div class="bar"><span class="lab">serde_json</span><span class="track"><i class="nv" style="width:6.7%"></i></span><span class="num"><b>7 %</b></span></div><div class="bar"><span class="lab">rand</span><span class="track"><i class="nv" style="width:60.0%"></i></span><span class="num"><b>60 %</b></span></div><div class="bar"><span class="lab">hyper</span><span class="track"><i class="nv" style="width:73.3%"></i></span><span class="num"><b>73 %</b></span></div><div class="bar"><span class="lab">axum</span><span class="track"><i class="nv" style="width:0.0%"></i></span><span class="num"><b>0 %</b></span></div><div class="bar"><span class="lab">regex</span><span class="track"><i class="nv" style="width:66.7%"></i></span><span class="num"><b>67 %</b></span></div><div class="bar"><span class="lab">uuid</span><span class="track"><i class="nv" style="width:0.0%"></i></span><span class="num"><b>0 %</b></span></div><div class="bar"><span class="lab">chrono</span><span class="track"><i class="nv" style="width:60.0%"></i></span><span class="num"><b>60 %</b></span></div><div class="bar"><span class="lab">clap</span><span class="track"><i class="nv" style="width:53.3%"></i></span><span class="num"><b>53 %</b></span></div><div class="bar"><span class="lab">tokio</span><span class="track"><i class="nv" style="width:0.0%"></i></span><span class="num"><b>0 %</b></span></div><div class="bar"><span class="lab">tracing-subscriber</span><span class="track"><i class="nv" style="width:0.0%"></i></span><span class="num"><b>0 %</b></span></div><div class="bar"><span class="lab">image</span><span class="track"><i class="nv" style="width:33.3%"></i></span><span class="num"><b>33 %</b></span></div><div class="bar"><span class="lab">reqwest</span><span class="track"><i class="nv" style="width:40.0%"></i></span><span class="num"><b>40 %</b></span></div><div class="bar"><span class="lab">sqlx</span><span class="track"><i class="nv" style="width:33.3%"></i></span><span class="num"><b>33 %</b></span></div></figure></section><main><h1>El modelo de features de Cargo está incompleto</h1>
 <p><strong>Conteo exacto, muestreo uniforme y restricciones ocultas en crates.io: una línea nueva para el ecosistema UVL/flamapy</strong></p>
 <p><em>10 de diciembre de 2026. Prototipo <code>cargo-countless</code>, construido sobre <a href="https://github.com/juaquicar/countless">countless</a>.</em></p>
+<p><strong>Vídeo (2:40, en español):</strong> <a href="https://youtu.be/9jlzzMxwwbA">https://youtu.be/9jlzzMxwwbA</a> · <strong>English:</strong> <a href="https://youtu.be/9xVf_RCORZo">https://youtu.be/9xVf_RCORZo</a></p>
 <h2>1. Resumen</h2>
 <ol>
-<li><strong>La idea.</strong> Cada crate de Rust declara en <code>Cargo.toml</code> un modelo de variabilidad: features que activan otras features y dependencias opcionales. Ese modelo es un <em>feature model</em>, se puede escribir en UVL y countless lo cuenta y lo muestrea al instante. Nadie lo hace hoy:</li>
+<li><strong>La idea.</strong> Cada crate de Rust declara en <code>Cargo.toml</code> un modelo de variabilidad: features que activan otras features y dependencias opcionales. Ese modelo es un <em>feature model</em>, se puede escribir en UVL y countless lo cuenta y lo muestrea al instante. Nadie lo hace hoy:<ul>
 <li>Las herramientas de Cargo (cargo-hack, cargo-all-features, cargo-feature-combinations) prueban el <em>powerset</em> recortado a mano.</li>
 <li>Ninguna cuenta configuraciones, razona sobre restricciones ni muestrea de forma uniforme.</li>
-<li><strong>El hallazgo.</strong> El modelo declarado <strong>no es el real</strong>. Al compilar builds elegidos de forma uniforme entre los que <code>Cargo.toml</code> declara válidos, <strong>64 de 195 (33 %) no compilan</strong>. Las restricciones verdaderas están escondidas en el código:</li>
+</ul>
+</li>
+<li><strong>El hallazgo.</strong> El modelo declarado <strong>no es el real</strong>. Al compilar builds elegidos de forma uniforme entre los que <code>Cargo.toml</code> declara válidos, <strong>64 de 195 (33 %) no compilan</strong>. Las restricciones verdaderas están escondidas en el código:<ul>
 <li><code>compile_error!</code> en el propio crate o en sus dependencias;</li>
 <li>features que solo funcionan en nightly;</li>
 <li>features obligatorias de facto.</li>
-<li><strong>La reparación.</strong> <code>cargo-countless</code> extrae esas reglas automáticamente del código fuente, incluido el de las dependencias, y las traduce a UVL. Con el modelo reparado:</li>
+</ul>
+</li>
+<li><strong>La reparación.</strong> <code>cargo-countless</code> extrae esas reglas automáticamente del código fuente, incluido el de las dependencias, y las traduce a UVL. Con el modelo reparado:<ul>
 <li>se cuenta exactamente cuántos builds respetan las restricciones reales encontradas (en hyper, solo el 25 % de los declarados);</li>
 <li>los builds uniformes que no compilan bajan del <strong>33 % al 3 %</strong> (de 64 de 195 a 6 de 195).</li>
-<li><strong>La historia de versiones.</strong> Hemos comparado de forma semántica todas las versiones publicadas de los 100 crates más descargados:</li>
+</ul>
+</li>
+<li><strong>La historia de versiones.</strong> Hemos comparado de forma semántica todas las versiones publicadas de los 100 crates más descargados:<ul>
 <li><strong>96 versiones compatibles según SemVer, en 39 de los 100 crates, eliminaron features que los usuarios podían usar.</strong> La guía SemVer de Cargo lo considera un cambio incompatible.</li>
 <li>Otras 128 versiones compatibles cambiaron el espacio de builds sin eliminar ninguna feature.</li>
+</ul>
+</li>
 <li><strong>El público.</strong> crates.io: cargo-hack y cargo-all-features suman unas 85.000 descargas al mes. Es un público mucho mayor que el de la comunidad de líneas de producto, y les resolvemos un problema que ya sufren.</li>
 </ol>
 <h2>2. Por qué esta línea y no otra</h2>
@@ -141,15 +150,15 @@ blockquote{margin:0;padding-left:14px;border-left:3px solid var(--red);color:var
 </tr>
 </tbody>
 </table></div>
-<p>Ejemplo:</p>
-<pre><code class="language-text">$ python -m cargo_countless count tokio
-tokio 1.54.1: 26 features, 2^26 selections, 935,488 distinct builds
-
-$ python -m cargo_countless matrix tokio -n 20     # → strategy.matrix de GitHub Actions
-</code></pre>
+<p>Las <code>[features]</code> de un crate, tal como se publican, y el modelo UVL que genera <code>cargo-countless uvl</code>:</p>
+<p><img alt="Cargo.toml de serde_json y su modelo UVL" src="../media/es/02-model.png" /></p>
+<p><code>count</code> cuenta los builds distintos (salida real de la CLI):</p>
+<p><img alt="count de tokio y bevy" src="../media/es/03-count.png" /></p>
+<p><code>matrix</code> saca N builds uniformes como <code>strategy.matrix</code> de GitHub Actions:</p>
+<p><img alt="matrix de tokio y un workflow de ejemplo" src="../media/es/04-matrix.png" /></p>
 <h2>4. Resultados</h2>
 <h3>4.1 ¿Cuántos builds distintos tiene un crate?</h3>
-<p>El <em>powerset</em> que recorren las herramientas actuales cuenta selecciones. Muchas selecciones dan el mismo build, porque una feature ya activa otras. countless cuenta los <strong>builds distintos</strong> exactos, en milisegundos, incluso cuando son 10⁴³.</p>
+<p>El <em>powerset</em> que recorren las herramientas actuales cuenta selecciones. Muchas selecciones dan el mismo build, porque una feature ya activa otras. countless cuenta los <strong>builds distintos</strong> exactos, en milisegundos, incluso cuando son 10⁴⁶.</p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -271,6 +280,7 @@ $ python -m cargo_countless matrix tokio -n 20     # → strategy.matrix de GitH
 <p>En tokio, 67 millones de selecciones se reducen a 935.488 builds. El <em>powerset</em> de bevy o polars no se puede recorrer, y aun así los contamos y muestreamos de forma uniforme sin problema.</p>
 <h3>4.2 Builds «válidos» que no compilan, y cómo se reparan</h3>
 <p>Se tomaron 15 builds uniformes por crate del modelo <strong>declarado</strong>, se compilaron, se extrajeron las reglas ocultas y se tomaron otros 15 del modelo <strong>reparado</strong>.</p>
+<p><img alt="Builds uniformes que fallan con el modelo declarado" src="../media/es/05-check.png" /></p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -460,6 +470,8 @@ $ python -m cargo_countless matrix tokio -n 20     # → strategy.matrix de GitH
 </tr>
 </tbody>
 </table></div>
+<p><img alt="Una regla oculta de serde_json, extraída y confirmada" src="../media/es/06-hidden-rules.png" /></p>
+<p><img alt="Modelo declarado frente a reparado" src="../media/es/07-repair.png" /></p>
 <p>Lo importante es la <strong>estimación honesta</strong>. Como la muestra es uniforme, la proporción de fallos es una estimación sin sesgo de la proporción del espacio declarado que no compila, con su intervalo de confianza. Ninguna herramienta actual puede dar esa cifra, porque ninguna muestrea de forma uniforme.</p>
 <h3>4.3 Historia semántica de los 100 crates más descargados</h3>
 <p>Comparamos todas las versiones publicadas, en orden SemVer, de los 100 crates más descargados de crates.io:</p>
@@ -468,6 +480,7 @@ $ python -m cargo_countless matrix tokio -n 20     # → strategy.matrix de GitH
 <li><strong>96 versiones compatibles eliminaron features utilizables</strong> (sobre todo features implícitas de dependencias opcionales). Afecta a <strong>39 crates</strong>, entre ellos tokio, serde, hyper, regex, rand, clap y syn. Un usuario que pidiera esa feature deja de compilar con un <code>cargo update</code>.</li>
 <li><strong>128 versiones compatibles perdieron builds sin eliminar ninguna feature</strong> (42 crates). Lo que activa cada feature cambió, por ejemplo tokio 1.18 → 1.19, donde <code>rt</code>, <code>process</code> y <code>signal</code> pasan a activar <code>once_cell</code>. No siempre es un error, pero es un cambio de semántica que nadie ve.</li>
 </ul>
+<p><img alt="Diff semántico de tokio 1.18.2 → 1.18.3 y resumen de los 100 crates" src="../media/es/08-diff.png" /></p>
 <p>Ejemplos: tokio 1.18.2 → 1.18.3 elimina <code>once_cell</code>; tokio 1.20.5 → 1.20.6 elimina <code>memchr</code>; rand 0.8.4 → 0.8.5 elimina <code>rand_hc</code>; rustix 0.36.1 → 0.36.2 elimina <code>async-std</code>, <code>mio</code>, <code>socket2</code> y <code>tokio</code>.</p>
 <p><strong>Honestidad:</strong>
 - La eliminación de features ya la detecta cargo-semver-checks desde finales de 2024. Lo nuevo es la medida histórica a escala y el <strong>conteo</strong> de builds ganados y perdidos.
@@ -477,11 +490,13 @@ $ python -m cargo_countless matrix tokio -n 20     # → strategy.matrix de GitH
 <h2>5. Puntos disruptivos, ordenados</h2>
 <h3>P1. <code>cargo countless</code>: matrices de CI uniformes y t-wise ⭐</h3>
 <ul>
-<li><strong>Qué:</strong> un subcomando de Cargo (en Rust, sobre el núcleo de countless) que:</li>
+<li><strong>Qué:</strong> un subcomando de Cargo (en Rust, sobre el núcleo de countless) que:<ol>
 <li>lee <code>cargo metadata</code>;</li>
 <li>extrae las reglas ocultas;</li>
 <li>emite N builds uniformes o un conjunto que cubra todas las parejas, como matriz de GitHub Actions;</li>
 <li>informa de la cobertura: «has probado X builds de Y, y estimamos que el Z % ± w del espacio compila».</li>
+</ol>
+</li>
 <li><strong>Por qué es disruptivo:</strong> pasa de «probar el <em>powerset</em> con un tope de profundidad puesto a mano» a «probar una muestra estadísticamente válida de un espacio contado exactamente». Por primera vez se puede responder a «¿qué parte de mis combinaciones compila?».</li>
 <li><strong>Público:</strong> los usuarios de cargo-hack y cargo-all-features (unas 85.000 descargas/mes) y cualquier crate con features.</li>
 <li><strong>Esfuerzo:</strong> bajo-medio. El prototipo ya funciona; falta portarlo a Rust y empaquetarlo.</li>
