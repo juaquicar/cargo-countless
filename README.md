@@ -1,4 +1,4 @@
-# cargo-countless (prototype)
+# cargo-countless
 
 **English** · [Español](README.es.md)
 
@@ -63,7 +63,59 @@ declared space is counted exactly (hyper: 25 %):
 
 ![semantic diff of tokio 1.18.2 → 1.18.3](media/en/08-diff.png)
 
-## Usage
+## Install and use (Rust)
+
+```sh
+cargo install --git https://github.com/juaquicar/cargo-countless
+```
+
+Inside a package (or with `--manifest-path`, `-p` in a workspace), or on any crate of crates.io
+(`NAME` or `NAME@VERSION`):
+
+```sh
+cargo countless count                     # exact number of distinct builds of this package
+cargo countless count tokio               # ... of a published crate
+cargo countless mine --confirm            # hidden constraints, each confirmed by a failing build
+cargo countless count --repair            # builds that respect the mined constraints
+cargo countless matrix -n 20 --repair     # uniform builds as a GitHub Actions matrix
+cargo countless check -n 20               # compile uniform builds, estimate the share that fails
+cargo countless diff tokio 1.18.2 1.18.3  # builds lost and gained between two versions
+cargo countless history tokio             # flag semver-compatible releases that remove features
+cargo countless uvl serde_json            # the feature model in UVL
+```
+
+Features named `_x` are private by convention ("don't rely on these"): by default they can only
+be switched on through the public features that enable them; `--include-private` lifts this.
+Rules are evaluated for the host build on a stable toolchain.
+
+In GitHub Actions:
+
+```yaml
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo install --git https://github.com/juaquicar/cargo-countless
+      - id: m
+        run: cargo countless matrix -n 20 --repair --format github >> "$GITHUB_OUTPUT"
+  check:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo check --no-default-features --features "${{ matrix.features }}"
+```
+
+## Research prototype (Python)
+
+The experiments of the dossier were run with the Python prototype in `cargo_countless/`, on
+[flamapy-countless](https://pypi.org/project/flamapy-countless/). The Rust CLI gives the same
+counts and mined rules (checked on the 15 crates of `results/`).
 
 ```sh
 uv venv -p 3.12 .venv && uv pip install -p .venv/bin/python flamapy-countless markdown
@@ -88,3 +140,7 @@ uv venv -p 3.12 .venv && uv pip install -p .venv/bin/python flamapy-countless ma
 
 Screenshots and videos are generated from the results by `tools/media`
 (`python make.py shots`, `python make.py video en|es`; needs Chrome, node, ffmpeg and piper).
+
+## License
+
+AGPL-3.0-or-later, like [countless](https://github.com/juaquicar/countless), which it builds on.

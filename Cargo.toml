@@ -1,0 +1,28 @@
+[package]
+name = "cargo-countless"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+description = "Count, sample and check the feature combinations of a Rust crate exactly, and find the constraints its Cargo.toml does not declare"
+repository = "https://github.com/juaquicar/cargo-countless"
+readme = "README.md"
+keywords = ["cargo", "features", "ci", "testing", "feature-model"]
+categories = ["development-tools::cargo-plugins", "development-tools::testing"]
+exclude = [".venv", "results", "media", "dossier", "tools", "cargo_countless"]
+
+[[bin]]
+name = "cargo-countless"
+path = "src/main.rs"
+
+[dependencies]
+countless-core = { git = "https://github.com/juaquicar/countless", rev = "5a4d3f3" }
+clap = { version = "4", features = ["derive"] }
+serde_json = "1"
+ureq = "2"
+regex = "1"
+semver = "1"
+flate2 = "1"
+tar = "0.4"
+
+[profile.release]
+opt-level = 3

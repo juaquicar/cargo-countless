@@ -48,7 +48,9 @@ We reviewed the UVL/flamapy ecosystem (language, parsers, flamapy and its plugin
 
 ## 3. What we have built
 
-`cargo-countless` (Python prototype on top of countless):
+**Rust CLI** (`cargo install --git https://github.com/juaquicar/cargo-countless`): a `cargo countless` subcommand on top of the countless core, for the local package (through `cargo metadata`) or any crate on crates.io. Commands `count`, `uvl`, `matrix` (with `--format github` for `$GITHUB_OUTPUT`), `mine` (with `--confirm`), `check` (estimate with a Wilson interval), `diff` and `history`; `--repair` adds the rules mined from the crate and its dependencies. It gives the same counts and rules as the prototype on the 15 crates of `results/`.
+
+**Research prototype** (Python on top of countless), used for the experiments:
 
 | Component | What it does |
 |---|---|
@@ -90,10 +92,10 @@ We took 15 uniform builds per crate from the **declared** model, compiled them, 
 
 <!-- TABLA_CHECKS -->
 
-**With the repaired model, failures go from 64 of 195 (33%) to 6 of 195 (3%).** The remaining 6 are not due to the crate's own features:
-- 3 from image: the *build script* of `rav1e` needs a system tool (`nasm`). This is environment variability, not Cargo variability.
-- 1 from reqwest and 1 from sqlx: dependency modules that are not enabled with that combination. These are possible real bugs in the crates and must be reviewed by hand.
-- 1 from chrono: an rkyv attribute that is not found.
+**With the repaired model, failures go from 64 of 195 (33%) to 6 of 195 (3%).** The remaining 6 were reviewed by hand (10 December 2026), reproducing each one with the minimal build:
+- **1 from chrono: a real bug.** The public feature `rkyv-validation` does not compile on its own: it applies `#[archive(check_bytes)]` without enabling rkyv (`rkyv-validation = ["rkyv?/validation"]`). It is still like this on the main branch; we reported it: [chrono#1835](https://github.com/chronotope/chrono/issues/1835).
+- **1 from reqwest and 1 from sqlx: private features.** They fail with `__rustls` and `_sqlite`, which their `Cargo.toml` mark as internal ("Don't rely on these whatsoever"). These are not bugs: the model must treat them as private. The Rust CLI does so by default (a `_x` feature is only on through the public features that enable it).
+- **3 from image: environment.** The *build script* of `rav1e` needs the `nasm` tool, which the `nasm` feature itself asks for. This is environment variability, not Cargo variability.
 
 Hidden constraints found and confirmed, all automatically:
 
@@ -132,7 +134,7 @@ Examples: tokio 1.18.2 → 1.18.3 removes `once_cell`; tokio 1.20.5 → 1.20.6 r
 
 ### 4.4 A bug in countless
 
-The scan revealed that countless 0.1.0 **panics** on a CNF that has an empty clause or no variables (`compile.rs:103`). It is worked around in the prototype and remains to be fixed in countless.
+The scan revealed that countless 0.1.0 **panicked** on a DIMACS formula with no variables (`p cnf 0 0`): it was not recognised as DIMACS and was encoded as a model with a clause over variable 1. It is fixed in countless ([5a4d3f3](https://github.com/juaquicar/countless/commit/5a4d3f3), with a regression test) and the Rust CLI already uses the fix.
 
 ## 5. Disruptive points, ranked
 
@@ -175,8 +177,9 @@ The scan revealed that countless 0.1.0 **panics** on a CNF that has an empty cla
 
 ## 7. Proposed next steps
 
-- **Week 1:** port the core to Rust as `cargo-countless` (subcommand) and fix the countless panic. Publishing it is the owner's decision.
-- **Weeks 2–3:** scale 4.2 to the 1,000 most used crates, with 200 samples per crate, for the P2 dataset.
+- **Done (10 December 2026):** Rust CLI (`cargo countless`), countless panic fixed, review of the 6 remaining failures (one real bug reported to chrono).
+- **Running:** 4.2 at an intermediate scale: the 150 crates with at least 4 features among the 300 most downloaded, 30 uniform builds from the declared model and 30 from the repaired one per crate. The full scale (1,000 crates, 200 samples) is about 200 hours of compilation at 3.6 s per build: it needs a dedicated machine.
+- **To decide:** publishing the crate on crates.io (requires publishing `countless-core` first).
 - **Month 2:** write the paper (MSR 2027 / VaMoS) and contact the authors of cargo-feature-analyzer and the maintainers of cargo-hack and cargo-semver-checks.
 
 ## Appendix: sources

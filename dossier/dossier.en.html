@@ -111,7 +111,8 @@
 <li>Cargo cannot declare mutually exclusive features. This has been requested for years (cargo#2980), and that is why constraints end up in <code>compile_error!</code>.</li>
 </ul>
 <h2>3. What we have built</h2>
-<p><code>cargo-countless</code> (Python prototype on top of countless):</p>
+<p><strong>Rust CLI</strong> (<code>cargo install --git https://github.com/juaquicar/cargo-countless</code>): a <code>cargo countless</code> subcommand on top of the countless core, for the local package (through <code>cargo metadata</code>) or any crate on crates.io. Commands <code>count</code>, <code>uvl</code>, <code>matrix</code> (with <code>--format github</code> for <code>$GITHUB_OUTPUT</code>), <code>mine</code> (with <code>--confirm</code>), <code>check</code> (estimate with a Wilson interval), <code>diff</code> and <code>history</code>; <code>--repair</code> adds the rules mined from the crate and its dependencies. It gives the same counts and rules as the prototype on the 15 crates of <code>results/</code>.</p>
+<p><strong>Research prototype</strong> (Python on top of countless), used for the experiments:</p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -414,10 +415,10 @@
 </tbody>
 </table></div>
 <p><strong>Total:</strong> 64 of 195 uniform builds do not compile (33 %).</p>
-<p><strong>With the repaired model, failures go from 64 of 195 (33%) to 6 of 195 (3%).</strong> The remaining 6 are not due to the crate's own features:
-- 3 from image: the <em>build script</em> of <code>rav1e</code> needs a system tool (<code>nasm</code>). This is environment variability, not Cargo variability.
-- 1 from reqwest and 1 from sqlx: dependency modules that are not enabled with that combination. These are possible real bugs in the crates and must be reviewed by hand.
-- 1 from chrono: an rkyv attribute that is not found.</p>
+<p><strong>With the repaired model, failures go from 64 of 195 (33%) to 6 of 195 (3%).</strong> The remaining 6 were reviewed by hand (10 December 2026), reproducing each one with the minimal build:
+- <strong>1 from chrono: a real bug.</strong> The public feature <code>rkyv-validation</code> does not compile on its own: it applies <code>#[archive(check_bytes)]</code> without enabling rkyv (<code>rkyv-validation = ["rkyv?/validation"]</code>). It is still like this on the main branch; we reported it: <a href="https://github.com/chronotope/chrono/issues/1835">chrono#1835</a>.
+- <strong>1 from reqwest and 1 from sqlx: private features.</strong> They fail with <code>__rustls</code> and <code>_sqlite</code>, which their <code>Cargo.toml</code> mark as internal ("Don't rely on these whatsoever"). These are not bugs: the model must treat them as private. The Rust CLI does so by default (a <code>_x</code> feature is only on through the public features that enable it).
+- <strong>3 from image: environment.</strong> The <em>build script</em> of <code>rav1e</code> needs the <code>nasm</code> tool, which the <code>nasm</code> feature itself asks for. This is environment variability, not Cargo variability.</p>
 <p>Hidden constraints found and confirmed, all automatically:</p>
 <div class="scroll"><table>
 <thead>
@@ -486,7 +487,7 @@
 - Feature removal is already detected by cargo-semver-checks since late 2024. What is new is the historical measurement at scale and the <strong>counting</strong> of builds gained and lost.
 - The model is per crate. When a crate delegates its features to another (clap 4.1.14 → <code>clap_builder</code>), losses appear that are an artefact of not modelling the full graph.</p>
 <h3>4.4 A bug in countless</h3>
-<p>The scan revealed that countless 0.1.0 <strong>panics</strong> on a CNF that has an empty clause or no variables (<code>compile.rs:103</code>). It is worked around in the prototype and remains to be fixed in countless.</p>
+<p>The scan revealed that countless 0.1.0 <strong>panicked</strong> on a DIMACS formula with no variables (<code>p cnf 0 0</code>): it was not recognised as DIMACS and was encoded as a model with a clause over variable 1. It is fixed in countless (<a href="https://github.com/juaquicar/countless/commit/5a4d3f3">5a4d3f3</a>, with a regression test) and the Rust CLI already uses the fix.</p>
 <h2>5. Disruptive points, ranked</h2>
 <h3>P1. <code>cargo countless</code>: uniform and t-wise CI matrices ⭐</h3>
 <ul>
@@ -535,8 +536,9 @@
 </ul>
 <h2>7. Proposed next steps</h2>
 <ul>
-<li><strong>Week 1:</strong> port the core to Rust as <code>cargo-countless</code> (subcommand) and fix the countless panic. Publishing it is the owner's decision.</li>
-<li><strong>Weeks 2–3:</strong> scale 4.2 to the 1,000 most used crates, with 200 samples per crate, for the P2 dataset.</li>
+<li><strong>Done (10 December 2026):</strong> Rust CLI (<code>cargo countless</code>), countless panic fixed, review of the 6 remaining failures (one real bug reported to chrono).</li>
+<li><strong>Running:</strong> 4.2 at an intermediate scale: the 150 crates with at least 4 features among the 300 most downloaded, 30 uniform builds from the declared model and 30 from the repaired one per crate. The full scale (1,000 crates, 200 samples) is about 200 hours of compilation at 3.6 s per build: it needs a dedicated machine.</li>
+<li><strong>To decide:</strong> publishing the crate on crates.io (requires publishing <code>countless-core</code> first).</li>
 <li><strong>Month 2:</strong> write the paper (MSR 2027 / VaMoS) and contact the authors of cargo-feature-analyzer and the maintainers of cargo-hack and cargo-semver-checks.</li>
 </ul>
 <h2>Appendix: sources</h2>
