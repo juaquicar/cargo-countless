@@ -28,6 +28,10 @@ crates, **64 do not compile (33 %)**. With the mined rules, **6 of 195 (3 %)**. 
 release of the 100 most downloaded crates, **96 semver-compatible releases removed
 features**, in 39 crates.
 
+At scale, on the 150 crates with at least 4 features among the 300 most downloaded (9,000
+compilations), **17 % of declared builds fail, 7 % after repair**, and 52 of the 150 crates have
+some declared build that does not compile (dossier, section 4.5).
+
 ## A tour
 
 **Cargo features are a feature model.** `uvl` prints it, with Cargo's exact semantics:

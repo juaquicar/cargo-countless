@@ -20,6 +20,7 @@
 3. **La reparación.** `cargo-countless` extrae esas reglas automáticamente del código fuente, incluido el de las dependencias, y las traduce a UVL. Con el modelo reparado:
    - se cuenta exactamente cuántos builds respetan las restricciones reales encontradas (en hyper, solo el 25 % de los declarados);
    - los builds uniformes que no compilan bajan del **33 % al 3 %** (de 64 de 195 a 6 de 195).
+   - a escala (150 crates populares con al menos 4 features, 9.000 compilaciones): **17 % de fallos con el modelo declarado y 7 % con el reparado**; 52 de los 150 crates tienen algún build declarado que no compila (sección 4.5).
 4. **La historia de versiones.** Hemos comparado de forma semántica todas las versiones publicadas de los 100 crates más descargados:
    - **96 versiones compatibles según SemVer, en 39 de los 100 crates, eliminaron features que los usuarios podían usar.** La guía SemVer de Cargo lo considera un cambio incompatible.
    - Otras 128 versiones compatibles cambiaron el espacio de builds sin eliminar ninguna feature.
@@ -136,6 +137,27 @@ Ejemplos: tokio 1.18.2 → 1.18.3 elimina `once_cell`; tokio 1.20.5 → 1.20.6 e
 
 El escaneo destapó que countless 0.1.0 **entraba en pánico** con una fórmula DIMACS sin variables (`p cnf 0 0`): no se reconocía como DIMACS y se codificaba como un modelo con una cláusula sobre la variable 1. Está arreglado en countless ([5a4d3f3](https://github.com/juaquicar/countless/commit/5a4d3f3), con test de regresión) y la CLI en Rust ya lo usa.
 
+### 4.5 A escala: 150 crates populares
+
+Para comprobar que el 33 % no era un efecto de haber elegido crates con muchas features, repetimos 4.2 sobre **todos los crates con al menos 4 features entre los 300 más descargados** de crates.io: 150 crates, 30 builds uniformes del modelo declarado y 30 del reparado por crate, 9.000 compilaciones (48 minutos en 4 procesos). Datos: `results/study/`.
+
+- **Con el modelo declarado fallan 766 de 4.500 builds (17,0 %).** 52 de los 150 crates (35 %) tienen al menos un build «válido» que no compila.
+- **Con el modelo reparado fallan 318 de 4.500 (7,1 %).** Se extrajeron y confirmaron 47 reglas ocultas en 34 crates.
+- 3 crates (parking_lot, parking_lot_core y lock_api) fallan en todos los builds porque piden un compilador más nuevo que el usado (rustc 1.94.1); no es variabilidad de features. Sin ellos, **15,3 % → 5,2 %**.
+
+Lo que queda con el modelo reparado, por tipo de error:
+
+| Causa | Builds | Crates |
+|---|---:|---:|
+| Feature que solo compila en nightly y que la extracción no detecta (wasi, libm, redox_syscall, encoding_rs, serde, serde_core) | 80 | 6 |
+| Compilador demasiado antiguo (MSRV) | 90 | 3 |
+| Otros errores de compilación, por revisar | 77 | 16 |
+| Features excluyentes no detectadas (chrono 0.4.46, ordered-float: las reglas de rkyv) | 35 | 2 |
+| `compile_error!` no detectado (portable-atomic) | 19 | 1 |
+| Fichero que falta en el crate publicado (url 2.5.9, `debug_meta`) | 17 | 1 |
+
+La cifra es menor que el 33 % de 4.2 porque aquellos 13 crates se eligieron por tener muchas features; esta es la población de crates populares con al menos 4. Aun así, uno de cada seis builds declarados no compila y más de un tercio de los crates tiene alguno. Los huecos de la extracción (nightly y features excluyentes) están localizados y son los siguientes en mejorar. Este estudio usó el prototipo en Python, que no trata como privadas las features `_x`; solo 35 de los 766 fallos declarados las incluyen.
+
 ## 5. Puntos disruptivos, ordenados
 
 ### P1. `cargo countless`: matrices de CI uniformes y t-wise ⭐
@@ -178,7 +200,7 @@ El escaneo destapó que countless 0.1.0 **entraba en pánico** con una fórmula 
 ## 7. Próximos pasos propuestos
 
 - **Hecho (10/12/2026):** CLI en Rust (`cargo countless`), pánico de countless arreglado, revisión de los 6 fallos restantes (un bug real reportado en chrono).
-- **En curso:** 4.2 a escala intermedia: los 150 crates con al menos 4 features entre los 300 más descargados, 30 builds uniformes del modelo declarado y 30 del reparado por crate. La escala completa (1.000 crates, 200 muestras) son unas 200 horas de compilación a 3,6 s por build: necesita una máquina dedicada.
+- **Hecho:** 4.2 a escala intermedia (sección 4.5). Siguiente: cerrar los huecos de extracción que ha localizado (features solo de nightly y features excluyentes). La escala completa (1.000 crates, 200 muestras) son unas 200 horas de compilación a 3,6 s por build: necesita una máquina dedicada.
 - **Pendiente de decidir:** publicar el crate en crates.io (exige publicar antes `countless-core`).
 - **Mes 2:** escribir el artículo (MSR 2027 / VaMoS) y contactar con los autores de cargo-feature-analyzer y con los mantenedores de cargo-hack y cargo-semver-checks.
 

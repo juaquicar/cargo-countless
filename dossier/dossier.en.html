@@ -54,6 +54,7 @@
 <li><strong>The repair.</strong> <code>cargo-countless</code> extracts those rules automatically from the source code, including that of the dependencies, and translates them to UVL. With the repaired model:<ul>
 <li>we count exactly how many builds respect the real constraints found (in hyper, only 25% of the declared ones);</li>
 <li>uniform builds that do not compile drop from <strong>33% to 3%</strong> (from 64 of 195 to 6 of 195).</li>
+<li>at scale (150 popular crates with at least 4 features, 9,000 compilations): <strong>17% of builds fail with the declared model and 7% with the repaired one</strong>; 52 of the 150 crates have some declared build that does not compile (section 4.5).</li>
 </ul>
 </li>
 <li><strong>Version history.</strong> We semantically compared every published version of the 100 most downloaded crates:<ul>
@@ -488,6 +489,56 @@
 - The model is per crate. When a crate delegates its features to another (clap 4.1.14 → <code>clap_builder</code>), losses appear that are an artefact of not modelling the full graph.</p>
 <h3>4.4 A bug in countless</h3>
 <p>The scan revealed that countless 0.1.0 <strong>panicked</strong> on a DIMACS formula with no variables (<code>p cnf 0 0</code>): it was not recognised as DIMACS and was encoded as a model with a clause over variable 1. It is fixed in countless (<a href="https://github.com/juaquicar/countless/commit/5a4d3f3">5a4d3f3</a>, with a regression test) and the Rust CLI already uses the fix.</p>
+<h3>4.5 At scale: 150 popular crates</h3>
+<p>To check that the 33% was not an effect of having chosen crates with many features, we repeated 4.2 on <strong>every crate with at least 4 features among the 300 most downloaded</strong> on crates.io: 150 crates, 30 uniform builds from the declared model and 30 from the repaired one per crate, 9,000 compilations (48 minutes on 4 processes). Data: <code>results/study/</code>.</p>
+<ul>
+<li><strong>With the declared model, 766 of 4,500 builds fail (17.0%).</strong> 52 of the 150 crates (35%) have at least one "valid" build that does not compile.</li>
+<li><strong>With the repaired model, 318 of 4,500 fail (7.1%).</strong> 47 hidden rules were mined and confirmed in 34 crates.</li>
+<li>3 crates (parking_lot, parking_lot_core and lock_api) fail on every build because they require a newer compiler than the one used (rustc 1.94.1); that is not feature variability. Without them, <strong>15.3% → 5.2%</strong>.</li>
+</ul>
+<p>What remains with the repaired model, by kind of error:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Cause</th>
+<th style="text-align: right;">Builds</th>
+<th style="text-align: right;">Crates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nightly-only feature the mining does not detect (wasi, libm, redox_syscall, encoding_rs, serde, serde_core)</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Compiler too old (MSRV)</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Other compile errors, to review</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>Mutually exclusive features not detected (chrono 0.4.46, ordered-float: the rkyv rules)</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td><code>compile_error!</code> not detected (portable-atomic)</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>File missing from the published crate (url 2.5.9, <code>debug_meta</code>)</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table></div>
+<p>The figure is lower than the 33% of 4.2 because those 13 crates were chosen for having many features; this is the population of popular crates with at least 4. Still, one in six declared builds does not compile and more than a third of the crates have one. The gaps in the mining (nightly and mutually exclusive features) are located and are the next to improve. This study used the Python prototype, which does not treat <code>_x</code> features as private; only 35 of the 766 declared failures include one.</p>
 <h2>5. Disruptive points, ranked</h2>
 <h3>P1. <code>cargo countless</code>: uniform and t-wise CI matrices ⭐</h3>
 <ul>
@@ -537,7 +588,7 @@
 <h2>7. Proposed next steps</h2>
 <ul>
 <li><strong>Done (10 December 2026):</strong> Rust CLI (<code>cargo countless</code>), countless panic fixed, review of the 6 remaining failures (one real bug reported to chrono).</li>
-<li><strong>Running:</strong> 4.2 at an intermediate scale: the 150 crates with at least 4 features among the 300 most downloaded, 30 uniform builds from the declared model and 30 from the repaired one per crate. The full scale (1,000 crates, 200 samples) is about 200 hours of compilation at 3.6 s per build: it needs a dedicated machine.</li>
+<li><strong>Done:</strong> 4.2 at an intermediate scale (section 4.5). Next: close the mining gaps it located (nightly-only and mutually exclusive features). The full scale (1,000 crates, 200 samples) is about 200 hours of compilation at 3.6 s per build: it needs a dedicated machine.</li>
 <li><strong>To decide:</strong> publishing the crate on crates.io (requires publishing <code>countless-core</code> first).</li>
 <li><strong>Month 2:</strong> write the paper (MSR 2027 / VaMoS) and contact the authors of cargo-feature-analyzer and the maintainers of cargo-hack and cargo-semver-checks.</li>
 </ul>

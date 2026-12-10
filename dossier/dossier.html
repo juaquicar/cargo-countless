@@ -54,6 +54,7 @@
 <li><strong>La reparación.</strong> <code>cargo-countless</code> extrae esas reglas automáticamente del código fuente, incluido el de las dependencias, y las traduce a UVL. Con el modelo reparado:<ul>
 <li>se cuenta exactamente cuántos builds respetan las restricciones reales encontradas (en hyper, solo el 25 % de los declarados);</li>
 <li>los builds uniformes que no compilan bajan del <strong>33 % al 3 %</strong> (de 64 de 195 a 6 de 195).</li>
+<li>a escala (150 crates populares con al menos 4 features, 9.000 compilaciones): <strong>17 % de fallos con el modelo declarado y 7 % con el reparado</strong>; 52 de los 150 crates tienen algún build declarado que no compila (sección 4.5).</li>
 </ul>
 </li>
 <li><strong>La historia de versiones.</strong> Hemos comparado de forma semántica todas las versiones publicadas de los 100 crates más descargados:<ul>
@@ -488,6 +489,56 @@
 - El modelo es por crate. Cuando un crate delega sus features en otro (clap 4.1.14 → <code>clap_builder</code>), aparecen pérdidas que son un artefacto de no modelar el grafo completo.</p>
 <h3>4.4 Un bug en countless</h3>
 <p>El escaneo destapó que countless 0.1.0 <strong>entraba en pánico</strong> con una fórmula DIMACS sin variables (<code>p cnf 0 0</code>): no se reconocía como DIMACS y se codificaba como un modelo con una cláusula sobre la variable 1. Está arreglado en countless (<a href="https://github.com/juaquicar/countless/commit/5a4d3f3">5a4d3f3</a>, con test de regresión) y la CLI en Rust ya lo usa.</p>
+<h3>4.5 A escala: 150 crates populares</h3>
+<p>Para comprobar que el 33 % no era un efecto de haber elegido crates con muchas features, repetimos 4.2 sobre <strong>todos los crates con al menos 4 features entre los 300 más descargados</strong> de crates.io: 150 crates, 30 builds uniformes del modelo declarado y 30 del reparado por crate, 9.000 compilaciones (48 minutos en 4 procesos). Datos: <code>results/study/</code>.</p>
+<ul>
+<li><strong>Con el modelo declarado fallan 766 de 4.500 builds (17,0 %).</strong> 52 de los 150 crates (35 %) tienen al menos un build «válido» que no compila.</li>
+<li><strong>Con el modelo reparado fallan 318 de 4.500 (7,1 %).</strong> Se extrajeron y confirmaron 47 reglas ocultas en 34 crates.</li>
+<li>3 crates (parking_lot, parking_lot_core y lock_api) fallan en todos los builds porque piden un compilador más nuevo que el usado (rustc 1.94.1); no es variabilidad de features. Sin ellos, <strong>15,3 % → 5,2 %</strong>.</li>
+</ul>
+<p>Lo que queda con el modelo reparado, por tipo de error:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Causa</th>
+<th style="text-align: right;">Builds</th>
+<th style="text-align: right;">Crates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Feature que solo compila en nightly y que la extracción no detecta (wasi, libm, redox_syscall, encoding_rs, serde, serde_core)</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Compilador demasiado antiguo (MSRV)</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Otros errores de compilación, por revisar</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>Features excluyentes no detectadas (chrono 0.4.46, ordered-float: las reglas de rkyv)</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td><code>compile_error!</code> no detectado (portable-atomic)</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Fichero que falta en el crate publicado (url 2.5.9, <code>debug_meta</code>)</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table></div>
+<p>La cifra es menor que el 33 % de 4.2 porque aquellos 13 crates se eligieron por tener muchas features; esta es la población de crates populares con al menos 4. Aun así, uno de cada seis builds declarados no compila y más de un tercio de los crates tiene alguno. Los huecos de la extracción (nightly y features excluyentes) están localizados y son los siguientes en mejorar. Este estudio usó el prototipo en Python, que no trata como privadas las features <code>_x</code>; solo 35 de los 766 fallos declarados las incluyen.</p>
 <h2>5. Puntos disruptivos, ordenados</h2>
 <h3>P1. <code>cargo countless</code>: matrices de CI uniformes y t-wise ⭐</h3>
 <ul>
@@ -537,7 +588,7 @@
 <h2>7. Próximos pasos propuestos</h2>
 <ul>
 <li><strong>Hecho (10/12/2026):</strong> CLI en Rust (<code>cargo countless</code>), pánico de countless arreglado, revisión de los 6 fallos restantes (un bug real reportado en chrono).</li>
-<li><strong>En curso:</strong> 4.2 a escala intermedia: los 150 crates con al menos 4 features entre los 300 más descargados, 30 builds uniformes del modelo declarado y 30 del reparado por crate. La escala completa (1.000 crates, 200 muestras) son unas 200 horas de compilación a 3,6 s por build: necesita una máquina dedicada.</li>
+<li><strong>Hecho:</strong> 4.2 a escala intermedia (sección 4.5). Siguiente: cerrar los huecos de extracción que ha localizado (features solo de nightly y features excluyentes). La escala completa (1.000 crates, 200 muestras) son unas 200 horas de compilación a 3,6 s por build: necesita una máquina dedicada.</li>
 <li><strong>Pendiente de decidir:</strong> publicar el crate en crates.io (exige publicar antes <code>countless-core</code>).</li>
 <li><strong>Mes 2:</strong> escribir el artículo (MSR 2027 / VaMoS) y contactar con los autores de cargo-feature-analyzer y con los mantenedores de cargo-hack y cargo-semver-checks.</li>
 </ul>

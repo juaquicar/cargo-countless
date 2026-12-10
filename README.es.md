@@ -27,6 +27,10 @@ populares, **64 no compilan (33 %)**. Con las reglas extraídas, **6 de 195 (3 %
 las versiones de los 100 crates más descargados, **96 versiones compatibles según SemVer
 eliminaron features**, en 39 crates.
 
+A escala, en los 150 crates con al menos 4 features entre los 300 más descargados (9.000
+compilaciones), **fallan el 17 % de los builds declarados y el 7 % tras reparar**, y 52 de los 150
+crates tienen algún build declarado que no compila (dossier, sección 4.5).
+
 ## Recorrido
 
 **Las features de Cargo son un modelo de características.** `uvl` lo escribe, con la
