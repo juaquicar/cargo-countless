@@ -1,0 +1,309 @@
+{
+ "serde_json": [
+  {
+   "old_builds": 256,
+   "new_builds": 240,
+   "lost": 64,
+   "gained": 48,
+   "shared": 192,
+   "kind": "arbitrary edit",
+   "features_removed": [],
+   "features_added": [],
+   "crate": "serde_json",
+   "old": "1.0.153",
+   "new": "1.0.154",
+   "semver_breaking_bump": false
+  }
+ ],
+ "rand": [
+  {
+   "old_builds": 24,
+   "new_builds": 2040,
+   "lost": 12,
+   "gained": 2028,
+   "shared": 12,
+   "kind": "arbitrary edit",
+   "features_removed": [],
+   "features_added": [
+    "cloudabi",
+    "fuchsia-zircon",
+    "log",
+    "serde",
+    "serde1",
+    "serde_derive",
+    "stdweb",
+    "winapi"
+   ],
+   "crate": "rand",
+   "old": "0.4.6",
+   "new": "0.5.0",
+   "semver_breaking_bump": true
+  },
+  {
+   "old_builds": 2040,
+   "new_builds": 2040,
+   "lost": 1080,
+   "gained": 1080,
+   "shared": 960,
+   "kind": "arbitrary edit",
+   "features_removed": [
+    "fuchsia-zircon"
+   ],
+   "features_added": [
+    "fuchsia-cprng"
+   ],
+   "crate": "rand",
+   "old": "0.5.5",
+   "new": "0.5.6",
+   "semver_breaking_bump": false
+  },
+  {
+   "old_builds": 2040,
+   "new_builds": 4352,
+   "lost": 1912,
+   "gained": 4224,
+   "shared": 128,
+   "kind": "arbitrary edit",
+   "features_removed": [
+    "fuchsia-cprng",
+    "serde",
+    "serde_derive"
+   ],
+   "features_added": [
+    "fuchsia-zircon",
+    "packed_simd",
+    "simd_support",
+    "wasm-bindgen"
+   ],
+   "crate": "rand",
+   "old": "0.5.6",
+   "new": "0.6.0",
+   "semver_breaking_bump": true
+  },
+  {
+   "old_builds": 4352,
+   "new_builds": 224,
+   "lost": 4288,
+   "gained": 160,
+   "shared": 64,
+   "kind": "arbitrary edit",
+   "features_removed": [
+    "cloudabi",
+    "fuchsia-zircon",
+    "libc",
+    "stdweb",
+    "wasm-bindgen",
+    "winapi"
+   ],
+   "features_added": [
+    "rand_os"
+   ],
+   "crate": "rand",
+   "old": "0.6.1",
+   "new": "0.6.2",
+   "semver_breaking_bump": false
+  },
+  {
+   "old_builds": 224,
+   "new_builds": 576,
+   "lost": 32,
+   "gained": 384,
+   "shared": 192,
+   "kind": "arbitrary edit",
+   "features_removed": [],
+   "features_added": [
+    "stdweb",
+    "wasm-bindgen"
+   ],
+   "crate": "rand",
+   "old": "0.6.2",
+   "new": "0.6.3",
+   "semver_breaking_bump": false
+  },
+  {
+   "old_builds": 576,
+   "new_builds": 1248,
+   "lost": 544,
+   "gained": 1216,
+   "shared": 32,
+   "kind": "arbitrary edit",
+   "features_removed": [
+    "i128_support",
+    "rand_os"
+   ],
+   "features_added": [
+    "getrandom",
+    "getrandom_package",
+    "rand_pcg",
+    "small_rng"
+   ],
+   "crate": "rand",
+   "old": "0.6.5",
+   "new": "0.7.0",
+   "semver_breaking_bump": true
+  },
+  {
+   "old_builds": 1248,
+   "new_builds": 2112,
+   "lost": 384,
+   "gained": 1248,
+   "shared": 864,
+   "kind": "arbitrary edit",
+   "features_removed": [],
+   "features_added": [
+    "libc"
+   ],
+   "crate": "rand",
+   "old": "0.7.2",
+   "new": "0.7.3",
+   "semver_breaking_bump": false
+  },
+  {
+   "old_builds": 2112,
+   "new_builds": 3168,
+   "lost": 2080,
+   "gained": 3136,
+   "shared": 32,
+   "kind": "arbitrary edit",
+   "features_removed": [
+    "getrandom_package",
+    "rand_pcg",
+    "stdweb",
+    "wasm-bindgen"
+   ],
+   "features_added": [
+    "rand_chacha",
+    "rand_hc",
+    "serde",
+    "std_rng"
+   ],
+   "crate": "rand",
+   "old": "0.7.3",
+   "new": "0.8.0",
+   "semver_breaking_bump": true
+  },
+  {
+   "old_builds": 3168,
+   "new_builds": 6336,
+   "lost": 0,
+   "gained": 3168,
+   "shared": 3168,
+   "kind": "generalization",
+   "features_removed": [],
+   "features_added": [
+    "min_const_gen"
+   ],
+   "crate": "rand",
+   "old": "0.8.3",
+   "new": "0.8.4",
+   "semver_breaking_bump": false
+  },
+  {
+   "old_builds": 6336,
+   "new_builds": 3888,
+   "lost": 3888,
+   "gained": 1440,
+   "shared": 2448,
+   "kind": "arbitrary edit",
+   "features_removed": [
+    "rand_hc"
+   ],
+   "features_added": [],
+   "crate": "rand",
+   "old": "0.8.4",
+   "new": "0.8.5",
+   "semver_breaking_bump": false
+  },
+  {
+   "old_builds": 3888,
+   "new_builds": 1296,
+   "lost": 2592,
+   "gained": 0,
+   "shared": 1296,
+   "kind": "specialization",
+   "features_removed": [
+    "packed_simd",
+    "simd_support"
+   ],
+   "features_added": [],
+   "crate": "rand",
+   "old": "0.8.5",
+   "new": "0.8.6",
+   "semver_breaking_bump": false
+  },
+  {
+   "old_builds": 1296,
+   "new_builds": 864,
+   "lost": 1288,
+   "gained": 856,
+   "shared": 8,
+   "kind": "arbitrary edit",
+   "features_removed": [
+    "getrandom",
+    "libc",
+    "min_const_gen",
+    "rand_chacha",
+    "serde1"
+   ],
+   "features_added": [
+    "os_rng",
+    "simd_support",
+    "thread_rng",
+    "unbiased"
+   ],
+   "crate": "rand",
+   "old": "0.8.8",
+   "new": "0.9.0",
+   "semver_breaking_bump": true
+  },
+  {
+   "old_builds": 864,
+   "new_builds": 864,
+   "lost": 432,
+   "gained": 432,
+   "shared": 432,
+   "kind": "arbitrary edit",
+   "features_removed": [],
+   "features_added": [],
+   "crate": "rand",
+   "old": "0.9.2",
+   "new": "0.9.3",
+   "semver_breaking_bump": false
+  },
+  {
+   "old_builds": 864,
+   "new_builds": 448,
+   "lost": 840,
+   "gained": 424,
+   "shared": 24,
+   "kind": "arbitrary edit",
+   "features_removed": [
+    "nightly",
+    "os_rng",
+    "small_rng"
+   ],
+   "features_added": [
+    "chacha",
+    "sys_rng"
+   ],
+   "crate": "rand",
+   "old": "0.9.5",
+   "new": "0.10.0",
+   "semver_breaking_bump": true
+  },
+  {
+   "old_builds": 448,
+   "new_builds": 448,
+   "lost": 224,
+   "gained": 224,
+   "shared": 224,
+   "kind": "arbitrary edit",
+   "features_removed": [],
+   "features_added": [],
+   "crate": "rand",
+   "old": "0.10.0",
+   "new": "0.10.1",
+   "semver_breaking_bump": false
+  }
+ ]
+}

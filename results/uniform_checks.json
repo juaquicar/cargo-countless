@@ -1,0 +1,3977 @@
+{
+ "serde_json": {
+  "version": "1.0.157",
+  "selectable": 9,
+  "valid_builds": "240",
+  "samples": [
+   {
+    "ok": true,
+    "s": 0.21087306831032038,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.15677708853036165,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary_precision",
+     "default",
+     "float_roundtrip",
+     "raw_value",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7658397890627384,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "float_roundtrip",
+     "raw_value",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.7351755630224943,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary_precision",
+     "default",
+     "indexmap",
+     "preserve_order",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.9800703898072243,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "float_roundtrip",
+     "indexmap",
+     "preserve_order",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.612668052315712,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "indexmap",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9450051663443446,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary_precision",
+     "default",
+     "float_roundtrip",
+     "indexmap",
+     "raw_value",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.8484964203089476,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary_precision",
+     "default",
+     "float_roundtrip",
+     "raw_value",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.677287545055151,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "float_roundtrip",
+     "raw_value"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6894363891333342,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "indexmap",
+     "raw_value",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.8310096887871623,
+    "errors": [
+     "could not compile `serde_json` (lib) due to 4 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.157/src/lib.rs:373:1: error: serde_json requires that either `std` (default) or `alloc` feature is enabled\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.157/src/ser.rs:1159:1: error[E0046]: not all trait items implemented, missing: `collect_str`: missing `collect_str` in implementation\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.157/src/value/ser.rs:726:1: error[E0046]: not all trait items implemented, missing: `collect_str`: missing `collect_str` in implementation\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.157/src/number.rs:399:39: error[E0277]: the trait bound `String: serde::Serialize` is not satisfied: the trait `Serialize` is not implemented for `String`\nerror: could not compile `serde_json` (lib) due to 4 previous errors\n",
+    "features": [
+     "arbitrary_precision",
+     "float_roundtrip",
+     "raw_value",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6562110623344779,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary_precision",
+     "default",
+     "indexmap",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7148477677255869,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "float_roundtrip",
+     "indexmap",
+     "raw_value",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6294823605567217,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary_precision",
+     "indexmap",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7017115419730544,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "raw_value",
+     "unbounded_depth"
+    ]
+   }
+  ]
+ },
+ "rand": {
+  "version": "0.10.5",
+  "selectable": 11,
+  "valid_builds": "448",
+  "samples": [
+   {
+    "ok": true,
+    "s": 3.5702276406809688,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "serde",
+     "std",
+     "std_rng",
+     "sys_rng",
+     "thread_rng"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.7857563206925988,
+    "errors": [
+     "could not compile `rand` (lib) due to 357 previous errors"
+    ],
+    "tail": "64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:328:57: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:339:26: error[E0599]: the method `simd_le` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:345:60: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:361:64: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:362:66: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\nerror: could not compile `rand` (lib) due to 357 previous errors\n",
+    "features": [
+     "chacha",
+     "simd_support",
+     "sys_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.3927289582788944,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chacha",
+     "std",
+     "std_rng",
+     "sys_rng"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.5310599636286497,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chacha",
+     "log",
+     "serde",
+     "std_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.9008848555386066,
+    "errors": [
+     "could not compile `rand` (lib) due to 357 previous errors"
+    ],
+    "tail": "64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:328:57: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:339:26: error[E0599]: the method `simd_le` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:345:60: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:361:64: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:362:66: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\nerror: could not compile `rand` (lib) due to 357 previous errors\n",
+    "features": [
+     "alloc",
+     "log",
+     "serde",
+     "simd_support",
+     "std",
+     "sys_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.6978692654520273,
+    "errors": [
+     "could not compile `rand` (lib) due to 357 previous errors"
+    ],
+    "tail": "64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:328:57: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:339:26: error[E0599]: the method `simd_le` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:345:60: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:361:64: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:362:66: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\nerror: could not compile `rand` (lib) due to 357 previous errors\n",
+    "features": [
+     "alloc",
+     "log",
+     "simd_support",
+     "std_rng",
+     "sys_rng"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.9913596110418439,
+    "errors": [
+     "could not compile `rand` (lib) due to 357 previous errors"
+    ],
+    "tail": "64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:328:57: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:339:26: error[E0599]: the method `simd_le` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:345:60: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:361:64: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:362:66: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\nerror: could not compile `rand` (lib) due to 357 previous errors\n",
+    "features": [
+     "alloc",
+     "serde",
+     "simd_support",
+     "std",
+     "std_rng",
+     "sys_rng",
+     "thread_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.9423736166208982,
+    "errors": [
+     "could not compile `rand` (lib) due to 357 previous errors"
+    ],
+    "tail": "64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:328:57: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:339:26: error[E0599]: the method `simd_le` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:345:60: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:361:64: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:362:66: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\nerror: could not compile `rand` (lib) due to 357 previous errors\n",
+    "features": [
+     "alloc",
+     "serde",
+     "simd_support"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.3782610585913062,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chacha",
+     "std",
+     "std_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.66260108910501,
+    "errors": [
+     "could not compile `rand` (lib) due to 357 previous errors"
+    ],
+    "tail": "64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:328:57: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:339:26: error[E0599]: the method `simd_le` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:345:60: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:361:64: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:362:66: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\nerror: could not compile `rand` (lib) due to 357 previous errors\n",
+    "features": [
+     "alloc",
+     "chacha",
+     "log",
+     "simd_support",
+     "std_rng",
+     "sys_rng"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.6812158990651369,
+    "errors": [
+     "could not compile `rand` (lib) due to 357 previous errors"
+    ],
+    "tail": "64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:328:57: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:339:26: error[E0599]: the method `simd_le` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:345:60: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:361:64: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:362:66: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\nerror: could not compile `rand` (lib) due to 357 previous errors\n",
+    "features": [
+     "alloc",
+     "chacha",
+     "simd_support",
+     "std_rng",
+     "sys_rng"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.36875480879098177,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chacha",
+     "log",
+     "sys_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 2.0980093320831656,
+    "errors": [
+     "could not compile `rand` (lib) due to 357 previous errors"
+    ],
+    "tail": "64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:328:57: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:339:26: error[E0599]: the method `simd_le` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:345:60: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:361:64: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:362:66: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\nerror: could not compile `rand` (lib) due to 357 previous errors\n",
+    "features": [
+     "alloc",
+     "log",
+     "serde",
+     "simd_support",
+     "std",
+     "std_rng",
+     "sys_rng",
+     "thread_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.555673492141068,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "log",
+     "serde",
+     "sys_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.8768335450440645,
+    "errors": [
+     "could not compile `rand` (lib) due to 357 previous errors"
+    ],
+    "tail": "64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:328:57: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:339:26: error[E0599]: the method `simd_le` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:345:60: error[E0369]: cannot subtract `core::simd::Simd<i64, LANES>` from `core::simd::Simd<i64, LANES>`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:361:64: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand-0.10.5/src/distr/uniform_int.rs:362:66: error[E0599]: the method `cast` exists for struct `core::simd::Simd<i64, LANES>`, but its trait bounds were not satisfied: method cannot be called on `core::simd::Simd<i64, LANES>` due to unsatisfied trait bounds\nerror: could not compile `rand` (lib) due to 357 previous errors\n",
+    "features": [
+     "alloc",
+     "chacha",
+     "serde",
+     "simd_support"
+    ]
+   }
+  ]
+ },
+ "hyper": {
+  "version": "1.13.1",
+  "selectable": 11,
+  "valid_builds": "1088",
+  "samples": [
+   {
+    "ok": false,
+    "s": 3.782663058489561,
+    "errors": [
+     "could not compile `hyper` (lib) due to 5 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/mod.rs:37:1: error: The `ffi` feature currently requires the `client` and `http1` features.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/mod.rs:40:1: error: The `ffi` feature is unstable, and requires the `RUSTFLAGS='--cfg hyper_unstable_ffi'` environment variable to be set.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:5:12: error[E0432]: unresolved import `crate::client`: unresolved import, help: a similar path exists: `h2::client`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:10:18: error[E0432]: unresolved import `crate::ext::HeaderCaseMap`: no `HeaderCaseMap` in `ext`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ext/mod.rs:238:12: error[E0405]: cannot find trait `IntoHeaderName` in this scope: not found in this scope\nerror: could not compile `hyper` (lib) due to 5 previous errors\n",
+    "features": [
+     "ffi",
+     "http1",
+     "http2"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.032312517054379,
+    "errors": [
+     "could not compile `hyper` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/trace.rs:6:1: error: The `tracing` feature is unstable, and requires the `RUSTFLAGS='--cfg hyper_unstable_tracing'` environment variable to be set.\nerror: could not compile `hyper` (lib) due to 1 previous error\n",
+    "features": [
+     "__deny_warnings",
+     "client",
+     "http1",
+     "http2",
+     "nightly",
+     "tracing"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.2420915681868792,
+    "errors": [
+     "could not compile `hyper` (lib) due to 19 previous errors"
+    ],
+    "tail": "ssociated item not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:459:52: error[E0599]: no method named `get_in_order` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:463:22: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:491:26: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:521:36: error[E0599]: no method named `insert` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:541:36: error[E0599]: no method named `append` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:554:46: error[E0599]: no function or associated item named `default` found for struct `OriginalHeaderOrder` in the current scope: function or associated item not found in `OriginalHeaderOrder`\nerror: could not compile `hyper` (lib) due to 19 previous errors\n",
+    "features": [
+     "capi",
+     "ffi",
+     "server",
+     "tracing"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.5469044633209705,
+    "errors": [
+     "could not compile `hyper` (lib) due to 18 previous errors"
+    ],
+    "tail": "ssociated item not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:459:52: error[E0599]: no method named `get_in_order` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:463:22: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:491:26: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:521:36: error[E0599]: no method named `insert` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:541:36: error[E0599]: no method named `append` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:554:46: error[E0599]: no function or associated item named `default` found for struct `OriginalHeaderOrder` in the current scope: function or associated item not found in `OriginalHeaderOrder`\nerror: could not compile `hyper` (lib) due to 18 previous errors\n",
+    "features": [
+     "ffi",
+     "http2",
+     "server",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.3335955021902919,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "http1",
+     "http2",
+     "nightly"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.3639603592455387,
+    "errors": [
+     "could not compile `hyper` (lib) due to 19 previous errors"
+    ],
+    "tail": "ssociated item not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:459:52: error[E0599]: no method named `get_in_order` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:463:22: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:491:26: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:521:36: error[E0599]: no method named `insert` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:541:36: error[E0599]: no method named `append` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:554:46: error[E0599]: no function or associated item named `default` found for struct `OriginalHeaderOrder` in the current scope: function or associated item not found in `OriginalHeaderOrder`\nerror: could not compile `hyper` (lib) due to 19 previous errors\n",
+    "features": [
+     "__deny_warnings",
+     "ffi",
+     "server",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.48931320756673813,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "capi",
+     "default",
+     "http2",
+     "nightly",
+     "server"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.9430323662236333,
+    "errors": [
+     "could not compile `hyper` (lib) due to 11 previous errors"
+    ],
+    "tail": ".1/src/ffi/client.rs:5:12: error[E0432]: unresolved import `crate::client`: unresolved import, help: a similar path exists: `h2::client`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:104:24: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:116:13: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:156:13: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:462:89: error[E0599]: no method named `get_all` found for struct `HeaderCaseMap` in the current scope: method not found in `HeaderCaseMap`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:463:22: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:487:53: error[E0599]: no method named `get_all` found for struct `HeaderCaseMap` in the current scope: method not found in `HeaderCaseMap`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:491:26: error[E0282]: type annotations needed: cannot infer type\nerror: could not compile `hyper` (lib) due to 11 previous errors\n",
+    "features": [
+     "__deny_warnings",
+     "capi",
+     "default",
+     "ffi",
+     "http1",
+     "http2",
+     "nightly",
+     "server",
+     "tracing"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.7584427036345005,
+    "errors": [
+     "could not compile `hyper` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/mod.rs:40:1: error: The `ffi` feature is unstable, and requires the `RUSTFLAGS='--cfg hyper_unstable_ffi'` environment variable to be set.\nerror: could not compile `hyper` (lib) due to 1 previous error\n",
+    "features": [
+     "__deny_warnings",
+     "capi",
+     "client",
+     "ffi",
+     "http1",
+     "http2",
+     "nightly"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.745496648363769,
+    "errors": [
+     "could not compile `hyper` (lib) due to 10 previous errors"
+    ],
+    "tail": ".1/src/ffi/client.rs:5:12: error[E0432]: unresolved import `crate::client`: unresolved import, help: a similar path exists: `h2::client`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:104:24: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:116:13: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:156:13: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:462:89: error[E0599]: no method named `get_all` found for struct `HeaderCaseMap` in the current scope: method not found in `HeaderCaseMap`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:463:22: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:487:53: error[E0599]: no method named `get_all` found for struct `HeaderCaseMap` in the current scope: method not found in `HeaderCaseMap`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:491:26: error[E0282]: type annotations needed: cannot infer type\nerror: could not compile `hyper` (lib) due to 10 previous errors\n",
+    "features": [
+     "ffi",
+     "http1",
+     "http2",
+     "nightly",
+     "server"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.9829785460606217,
+    "errors": [
+     "could not compile `hyper` (lib) due to 11 previous errors"
+    ],
+    "tail": ".1/src/ffi/client.rs:5:12: error[E0432]: unresolved import `crate::client`: unresolved import, help: a similar path exists: `h2::client`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:104:24: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:116:13: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:156:13: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:462:89: error[E0599]: no method named `get_all` found for struct `HeaderCaseMap` in the current scope: method not found in `HeaderCaseMap`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:463:22: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:487:53: error[E0599]: no method named `get_all` found for struct `HeaderCaseMap` in the current scope: method not found in `HeaderCaseMap`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:491:26: error[E0282]: type annotations needed: cannot infer type\nerror: could not compile `hyper` (lib) due to 11 previous errors\n",
+    "features": [
+     "capi",
+     "default",
+     "ffi",
+     "http1",
+     "http2",
+     "nightly",
+     "server",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.46550114266574383,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "capi",
+     "client",
+     "default",
+     "http2",
+     "nightly"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.2817446356639266,
+    "errors": [
+     "could not compile `hyper` (lib) due to 5 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/mod.rs:37:1: error: The `ffi` feature currently requires the `client` and `http1` features.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/mod.rs:40:1: error: The `ffi` feature is unstable, and requires the `RUSTFLAGS='--cfg hyper_unstable_ffi'` environment variable to be set.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/client.rs:5:12: error[E0432]: unresolved import `crate::client`: unresolved import, help: a similar path exists: `h2::client`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:10:18: error[E0432]: unresolved import `crate::ext::HeaderCaseMap`: no `HeaderCaseMap` in `ext`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ext/mod.rs:238:12: error[E0405]: cannot find trait `IntoHeaderName` in this scope: not found in this scope\nerror: could not compile `hyper` (lib) due to 5 previous errors\n",
+    "features": [
+     "ffi",
+     "http1",
+     "http2",
+     "nightly"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4924328774213791,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "capi",
+     "client",
+     "default",
+     "http2"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.46776651218533516,
+    "errors": [
+     "could not compile `hyper` (lib) due to 19 previous errors"
+    ],
+    "tail": "ssociated item not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:459:52: error[E0599]: no method named `get_in_order` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:463:22: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:491:26: error[E0282]: type annotations needed: cannot infer type\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:521:36: error[E0599]: no method named `insert` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:541:36: error[E0599]: no method named `append` found for struct `OriginalHeaderOrder` in the current scope: method not found in `OriginalHeaderOrder`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.13.1/src/ffi/http_types.rs:554:46: error[E0599]: no function or associated item named `default` found for struct `OriginalHeaderOrder` in the current scope: function or associated item not found in `OriginalHeaderOrder`\nerror: could not compile `hyper` (lib) due to 19 previous errors\n",
+    "features": [
+     "__deny_warnings",
+     "ffi",
+     "http2",
+     "tracing"
+    ]
+   }
+  ]
+ },
+ "axum": {
+  "version": "0.8.9",
+  "selectable": 16,
+  "valid_builds": "16448",
+  "samples": [
+   {
+    "ok": true,
+    "s": 14.709890468977392,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private",
+     "form",
+     "http1",
+     "http2",
+     "macros",
+     "multipart",
+     "query",
+     "tokio",
+     "tracing",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 7.457718811929226,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "http1",
+     "macros",
+     "multipart",
+     "original-uri",
+     "tokio",
+     "tower-log",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 8.238032567314804,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "form",
+     "http1",
+     "macros",
+     "matched-path",
+     "original-uri",
+     "query",
+     "tokio",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 8.777937811799347,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "http2",
+     "matched-path",
+     "multipart",
+     "original-uri",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 4.550657684914768,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "json",
+     "matched-path",
+     "original-uri",
+     "tokio",
+     "tower-log",
+     "tracing",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.975256610661745,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "form",
+     "json",
+     "matched-path",
+     "query",
+     "tokio",
+     "tracing",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 4.034492755308747,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "form",
+     "http2",
+     "multipart",
+     "original-uri",
+     "query",
+     "tokio",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 5.015830749645829,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private",
+     "http1",
+     "matched-path",
+     "multipart",
+     "tokio",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.338828084990382,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "http2",
+     "matched-path",
+     "multipart"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.8379118498414755,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "form",
+     "http1",
+     "http2",
+     "multipart",
+     "query",
+     "tower-log"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.6105572702363133,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "http1",
+     "http2",
+     "json",
+     "macros",
+     "original-uri",
+     "query",
+     "tokio"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 5.3620390789583325,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "http1",
+     "http2",
+     "original-uri",
+     "tokio",
+     "tower-log",
+     "tracing",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.0506243156269193,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "form",
+     "multipart",
+     "original-uri",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 6.791628999635577,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private",
+     "__private_docs",
+     "http1",
+     "http2",
+     "macros",
+     "multipart",
+     "tokio",
+     "tower-log",
+     "tracing",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 5.1598119689151645,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "http2",
+     "multipart",
+     "original-uri",
+     "tokio",
+     "tower-log",
+     "ws"
+    ]
+   }
+  ]
+ },
+ "regex": {
+  "version": "1.13.2",
+  "selectable": 22,
+  "valid_builds": "301884",
+  "samples": [
+   {
+    "ok": false,
+    "s": 1.9358462607488036,
+    "errors": [
+     "could not compile `regex` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs:1348:34: error[E0554]: `#![feature]` may not be used on the stable release channel\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/pattern.rs:13:1: error[E0199]: implementing the trait `core::str::pattern::Pattern` is not unsafe\nerror: could not compile `regex` (lib) due to 2 previous errors\n",
+    "features": [
+     "pattern",
+     "perf-cache",
+     "perf-literal",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-case",
+     "unicode-gencat",
+     "unicode-script",
+     "unicode-segment"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 2.1145863318815827,
+    "errors": [
+     "could not compile `regex` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs:1348:34: error[E0554]: `#![feature]` may not be used on the stable release channel\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/pattern.rs:13:1: error[E0199]: implementing the trait `core::str::pattern::Pattern` is not unsafe\nerror: could not compile `regex` (lib) due to 2 previous errors\n",
+    "features": [
+     "logging",
+     "pattern",
+     "perf-inline",
+     "perf-onepass",
+     "unicode-bool"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.924924031831324,
+    "errors": [
+     "could not compile `regex` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs:1348:34: error[E0554]: `#![feature]` may not be used on the stable release channel\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/pattern.rs:13:1: error[E0199]: implementing the trait `core::str::pattern::Pattern` is not unsafe\nerror: could not compile `regex` (lib) due to 2 previous errors\n",
+    "features": [
+     "pattern",
+     "perf-cache",
+     "perf-dfa",
+     "perf-dfa-full",
+     "perf-inline",
+     "perf-onepass",
+     "std",
+     "unicode-gencat",
+     "unicode-segment"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.5629484485834837,
+    "errors": [
+     "could not compile `regex` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs:1348:34: error[E0554]: `#![feature]` may not be used on the stable release channel\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/pattern.rs:13:1: error[E0199]: implementing the trait `core::str::pattern::Pattern` is not unsafe\nerror: could not compile `regex` (lib) due to 2 previous errors\n",
+    "features": [
+     "pattern",
+     "perf-cache",
+     "perf-inline",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-perl",
+     "unicode-segment",
+     "unstable"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.8473994629457593,
+    "errors": [
+     "could not compile `regex` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs:1348:34: error[E0554]: `#![feature]` may not be used on the stable release channel\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/pattern.rs:13:1: error[E0199]: implementing the trait `core::str::pattern::Pattern` is not unsafe\nerror: could not compile `regex` (lib) due to 2 previous errors\n",
+    "features": [
+     "logging",
+     "pattern",
+     "perf-backtrack",
+     "perf-literal",
+     "std",
+     "unicode-age",
+     "unicode-script",
+     "use_std"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 2.1854750216007233,
+    "errors": [
+     "could not compile `regex` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs:1348:34: error[E0554]: `#![feature]` may not be used on the stable release channel\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/pattern.rs:13:1: error[E0199]: implementing the trait `core::str::pattern::Pattern` is not unsafe\nerror: could not compile `regex` (lib) due to 2 previous errors\n",
+    "features": [
+     "pattern",
+     "perf-dfa",
+     "perf-dfa-full",
+     "perf-onepass",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-gencat",
+     "unicode-perl",
+     "unicode-script",
+     "unicode-segment",
+     "unstable",
+     "use_std"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 2.028428419493139,
+    "errors": [
+     "could not compile `regex` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs:1348:34: error[E0554]: `#![feature]` may not be used on the stable release channel\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/pattern.rs:13:1: error[E0199]: implementing the trait `core::str::pattern::Pattern` is not unsafe\nerror: could not compile `regex` (lib) due to 2 previous errors\n",
+    "features": [
+     "pattern",
+     "perf-dfa",
+     "perf-dfa-full",
+     "perf-onepass",
+     "unicode-case",
+     "unicode-script",
+     "unicode-segment",
+     "unstable"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.8362337788566947,
+    "errors": [
+     "could not compile `regex` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs:1348:34: error[E0554]: `#![feature]` may not be used on the stable release channel\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/pattern.rs:13:1: error[E0199]: implementing the trait `core::str::pattern::Pattern` is not unsafe\nerror: could not compile `regex` (lib) due to 2 previous errors\n",
+    "features": [
+     "pattern",
+     "perf-backtrack",
+     "perf-cache",
+     "perf-dfa-full",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-segment",
+     "unstable"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.4369876068085432,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-backtrack",
+     "perf-cache",
+     "perf-inline",
+     "perf-literal",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-case",
+     "unicode-gencat"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.0698164394125342,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "perf-backtrack",
+     "perf-cache",
+     "perf-dfa",
+     "perf-dfa-full",
+     "perf-inline",
+     "perf-literal",
+     "unicode-case",
+     "unicode-script"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.8659576382488012,
+    "errors": [
+     "`#![feature]` may not be used on the stable release channel",
+     "implementing the trait `core::str::pattern::Pattern` is not unsafe",
+     "could not compile `regex` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs:1348:34: error[E0554]: `#![feature]` may not be used on the stable release channel\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/pattern.rs:13:1: error[E0199]: implementing the trait `core::str::pattern::Pattern` is not unsafe\nerror: could not compile `regex` (lib) due to 2 previous errors\n",
+    "features": [
+     "pattern",
+     "perf-inline",
+     "perf-literal",
+     "perf-onepass",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-case",
+     "unicode-gencat",
+     "unicode-perl",
+     "unicode-script",
+     "unicode-segment",
+     "unstable",
+     "use_std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.8655151687562466,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "perf-backtrack",
+     "perf-dfa-full",
+     "perf-literal",
+     "unicode-case"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 2.136145099066198,
+    "errors": [
+     "`#![feature]` may not be used on the stable release channel",
+     "implementing the trait `core::str::pattern::Pattern` is not unsafe",
+     "could not compile `regex` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs:1348:34: error[E0554]: `#![feature]` may not be used on the stable release channel\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/pattern.rs:13:1: error[E0199]: implementing the trait `core::str::pattern::Pattern` is not unsafe\nerror: could not compile `regex` (lib) due to 2 previous errors\n",
+    "features": [
+     "logging",
+     "pattern",
+     "perf",
+     "perf-backtrack",
+     "perf-cache",
+     "perf-dfa",
+     "perf-inline",
+     "perf-literal",
+     "perf-onepass",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-perl",
+     "unicode-script",
+     "unstable"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.0319590717554092,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "perf-dfa-full",
+     "perf-inline",
+     "perf-onepass",
+     "std",
+     "unicode",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-case",
+     "unicode-gencat",
+     "unicode-perl",
+     "unicode-script",
+     "unicode-segment",
+     "use_std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.9208078365772963,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-cache",
+     "perf-dfa",
+     "perf-inline",
+     "perf-literal",
+     "perf-onepass",
+     "std",
+     "unicode-age",
+     "unicode-case",
+     "unicode-script"
+    ]
+   }
+  ]
+ },
+ "uuid": {
+  "version": "1.29.3",
+  "selectable": 24,
+  "valid_builds": "2322432",
+  "samples": [
+   {
+    "ok": true,
+    "s": 4.380865087732673,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "borsh",
+     "default",
+     "js",
+     "rng",
+     "serde",
+     "std",
+     "uuid-rng-internal-lib",
+     "v7"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.059755110181868,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "fast-rng",
+     "js",
+     "macro-diagnostics",
+     "rng",
+     "serde",
+     "sha1",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v5",
+     "v7",
+     "v8"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.0928324684500694,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "bytemuck",
+     "default",
+     "fast-rng",
+     "macro-diagnostics",
+     "rng",
+     "rng-rand",
+     "sha1",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v4",
+     "v5",
+     "v8",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.45556665584445,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "fast-rng",
+     "md5",
+     "rng",
+     "sha1",
+     "slog",
+     "v4",
+     "v5",
+     "v7",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.5946524729952216,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "fast-rng",
+     "macro-diagnostics",
+     "md5",
+     "rng",
+     "rng-getrandom",
+     "rng-rand",
+     "sha1",
+     "slog",
+     "uuid-rng-internal-lib",
+     "v5",
+     "v7",
+     "v8",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.5792882721871138,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "borsh",
+     "fast-rng",
+     "js",
+     "macro-diagnostics",
+     "md5",
+     "rng",
+     "serde",
+     "sha1",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v4",
+     "v6"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.1570941852405667,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "borsh",
+     "bytemuck",
+     "default",
+     "rng",
+     "rng-rand",
+     "serde",
+     "std",
+     "uuid-rng-internal-lib",
+     "v6",
+     "v8",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.733050549402833,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "borsh",
+     "default",
+     "js",
+     "md5",
+     "rng",
+     "rng-getrandom",
+     "rng-rand",
+     "serde",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v4",
+     "v8"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7065030233934522,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "default",
+     "fast-rng",
+     "macro-diagnostics",
+     "md5",
+     "rng",
+     "rng-getrandom",
+     "rng-rand",
+     "serde",
+     "sha1",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v3",
+     "v5",
+     "v6",
+     "v7",
+     "v8",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.48000162187963724,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "fast-rng",
+     "md5",
+     "rng",
+     "rng-getrandom",
+     "sha1",
+     "slog",
+     "uuid-rng-internal-lib",
+     "v4"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7045755069702864,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "borsh",
+     "default",
+     "md5",
+     "rng",
+     "rng-getrandom",
+     "serde",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v4",
+     "v6",
+     "v7"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7138925474137068,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "fast-rng",
+     "md5",
+     "rng",
+     "rng-getrandom",
+     "rng-rand",
+     "sha1",
+     "std",
+     "uuid-rng-internal-lib",
+     "v3",
+     "v4",
+     "v5",
+     "v6",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7869017357006669,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "fast-rng",
+     "md5",
+     "rng",
+     "serde",
+     "sha1",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v3",
+     "v4",
+     "v6",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.8357802834361792,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "borsh",
+     "macro-diagnostics",
+     "md5",
+     "rng",
+     "rng-getrandom",
+     "rng-rand",
+     "serde",
+     "sha1",
+     "slog",
+     "uuid-rng-internal-lib",
+     "v5",
+     "v6",
+     "v8",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.5871523376554251,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "borsh",
+     "fast-rng",
+     "js",
+     "md5",
+     "rng",
+     "slog",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v4",
+     "v6",
+     "v8"
+    ]
+   }
+  ]
+ },
+ "chrono": {
+  "version": "0.4.45",
+  "selectable": 25,
+  "valid_builds": "1542144",
+  "samples": [
+   {
+    "ok": false,
+    "s": 6.807356871664524,
+    "errors": [
+     "\"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "\"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "\"size_32\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "could not compile `rkyv` (lib) due to 3 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:117:1: error: \"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:122:1: error: \"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:127:1: error: \"size_32\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\nerror: could not compile `rkyv` (lib) due to 3 previous errors\n",
+    "features": [
+     "alloc",
+     "arbitrary",
+     "defmt",
+     "js-sys",
+     "pure-rust-locales",
+     "rkyv",
+     "rkyv-16",
+     "rkyv-64",
+     "std",
+     "unstable-locales",
+     "wasm-bindgen",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 3.9443034483119845,
+    "errors": [
+     "\"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "\"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "\"size_32\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "could not compile `rkyv` (lib) due to 3 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:117:1: error: \"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:122:1: error: \"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:127:1: error: \"size_32\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\nerror: could not compile `rkyv` (lib) due to 3 previous errors\n",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "arbitrary",
+     "core-error",
+     "iana-time-zone",
+     "js-sys",
+     "pure-rust-locales",
+     "rkyv-16",
+     "rkyv-32",
+     "rkyv-64",
+     "rkyv-validation",
+     "std",
+     "wasm-bindgen",
+     "wasmbind"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.6054218914359808,
+    "errors": [
+     "\"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "\"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "\"size_32\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "could not compile `rkyv` (lib) due to 3 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:117:1: error: \"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:122:1: error: \"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:127:1: error: \"size_32\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\nerror: could not compile `rkyv` (lib) due to 3 previous errors\n",
+    "features": [
+     "alloc",
+     "arbitrary",
+     "core-error",
+     "defmt",
+     "iana-time-zone",
+     "libc",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv",
+     "rkyv-16",
+     "rkyv-64",
+     "rkyv-validation",
+     "wasm-bindgen",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.6756643457338214,
+    "errors": [
+     "\"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "\"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "\"size_32\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "could not compile `rkyv` (lib) due to 3 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:117:1: error: \"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:122:1: error: \"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:127:1: error: \"size_32\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\nerror: could not compile `rkyv` (lib) due to 3 previous errors\n",
+    "features": [
+     "alloc",
+     "arbitrary",
+     "core-error",
+     "iana-time-zone",
+     "js-sys",
+     "now",
+     "rkyv",
+     "rkyv-16",
+     "rkyv-32",
+     "rkyv-64",
+     "rkyv-validation",
+     "std",
+     "wasm-bindgen",
+     "wasmbind"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.7807357180863619,
+    "errors": [
+     "\"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "could not compile `rkyv` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:122:1: error: \"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\nerror: could not compile `rkyv` (lib) due to 1 previous error\n",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "iana-time-zone",
+     "js-sys",
+     "libc",
+     "oldtime",
+     "rkyv-16",
+     "rkyv-64",
+     "rkyv-validation",
+     "std",
+     "wasm-bindgen",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.922531645745039,
+    "errors": [
+     "\"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "could not compile `rkyv` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:117:1: error: \"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\nerror: could not compile `rkyv` (lib) due to 1 previous error\n",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "core-error",
+     "defmt",
+     "libc",
+     "pure-rust-locales",
+     "rkyv",
+     "rkyv-16",
+     "rkyv-32",
+     "rkyv-validation",
+     "serde",
+     "wasm-bindgen"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.1204458391293883,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "js-sys",
+     "now",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv-32",
+     "std",
+     "unstable-locales",
+     "wasm-bindgen",
+     "wasmbind",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.9460954209789634,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary",
+     "core-error",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv-64",
+     "unstable-locales"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.173181558959186,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "core-error",
+     "defmt",
+     "iana-time-zone",
+     "js-sys",
+     "libc",
+     "now",
+     "rkyv-64",
+     "rkyv-validation",
+     "serde",
+     "std",
+     "wasm-bindgen",
+     "wasmbind",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9867273755371571,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "core-error",
+     "iana-time-zone",
+     "js-sys",
+     "oldtime",
+     "rkyv-64",
+     "rkyv-validation",
+     "serde",
+     "wasm-bindgen",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.992425655014813,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary",
+     "core-error",
+     "defmt",
+     "iana-time-zone",
+     "js-sys",
+     "libc",
+     "now",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv",
+     "std",
+     "wasm-bindgen",
+     "wasmbind"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.277245438657701,
+    "errors": [
+     "\"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "could not compile `rkyv` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:117:1: error: \"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\nerror: could not compile `rkyv` (lib) due to 1 previous error\n",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "core-error",
+     "iana-time-zone",
+     "libc",
+     "pure-rust-locales",
+     "rkyv",
+     "rkyv-16",
+     "rkyv-validation",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.5015171729028225,
+    "errors": [
+     "\"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "\"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "\"size_32\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "could not compile `rkyv` (lib) due to 3 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:117:1: error: \"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:122:1: error: \"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:127:1: error: \"size_32\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\nerror: could not compile `rkyv` (lib) due to 3 previous errors\n",
+    "features": [
+     "alloc",
+     "arbitrary",
+     "core-error",
+     "js-sys",
+     "oldtime",
+     "rkyv",
+     "rkyv-16",
+     "rkyv-64",
+     "serde",
+     "std",
+     "wasm-bindgen"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.5863338727504015,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "arbitrary",
+     "core-error",
+     "js-sys",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv-16",
+     "serde",
+     "std",
+     "wasm-bindgen"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 3.926609557121992,
+    "errors": [
+     "\"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+     "could not compile `rkyv` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rkyv-0.7.46/src/macros.rs:122:1: error: \"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.\nerror: could not compile `rkyv` (lib) due to 1 previous error\n",
+    "features": [
+     "core-error",
+     "iana-time-zone",
+     "js-sys",
+     "libc",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv-16",
+     "rkyv-64",
+     "rkyv-validation",
+     "wasm-bindgen",
+     "windows-link"
+    ]
+   }
+  ]
+ },
+ "clap": {
+  "version": "4.6.10",
+  "selectable": 21,
+  "valid_builds": "599040",
+  "samples": [
+   {
+    "ok": true,
+    "s": 1.5871630609035492,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "color",
+     "error-context",
+     "help",
+     "std",
+     "suggestions",
+     "unicode",
+     "unstable-markdown",
+     "usage"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.4629575610160828,
+    "errors": [
+     "`std` feature is currently required to build `clap`",
+     "could not compile `clap_builder` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_builder-4.6.10/src/lib.rs:15:1: error: `std` feature is currently required to build `clap`\nerror: could not compile `clap_builder` (lib) due to 1 previous error\n",
+    "features": [
+     "deprecated",
+     "env",
+     "suggestions",
+     "unstable-ext",
+     "unstable-markdown",
+     "unstable-styles",
+     "unstable-v5",
+     "usage"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 4.540990141220391,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "cargo",
+     "color",
+     "debug",
+     "deprecated",
+     "derive",
+     "env",
+     "help",
+     "std",
+     "suggestions",
+     "unstable-v5",
+     "usage"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.0706782173365355,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "color",
+     "default",
+     "deprecated",
+     "derive",
+     "env",
+     "error-context",
+     "help",
+     "std",
+     "string",
+     "suggestions",
+     "unicode",
+     "unstable-derive-ui-tests",
+     "unstable-markdown",
+     "usage",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.236005736514926,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "color",
+     "deprecated",
+     "derive",
+     "error-context",
+     "std",
+     "suggestions",
+     "unicode",
+     "unstable-derive-ui-tests",
+     "unstable-markdown"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 2.038095746189356,
+    "errors": [
+     "`std` feature is currently required to build `clap`",
+     "could not compile `clap_builder` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_builder-4.6.10/src/lib.rs:15:1: error: `std` feature is currently required to build `clap`\nerror: could not compile `clap_builder` (lib) due to 1 previous error\n",
+    "features": [
+     "color",
+     "deprecated",
+     "derive",
+     "env",
+     "error-context",
+     "help",
+     "string",
+     "suggestions",
+     "unstable-derive-ui-tests",
+     "unstable-doc",
+     "unstable-ext",
+     "unstable-styles",
+     "unstable-v5",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.9399550165981054,
+    "errors": [
+     "`std` feature is currently required to build `clap`",
+     "could not compile `clap_builder` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_builder-4.6.10/src/lib.rs:15:1: error: `std` feature is currently required to build `clap`\nerror: could not compile `clap_builder` (lib) due to 1 previous error\n",
+    "features": [
+     "color",
+     "debug",
+     "derive",
+     "suggestions",
+     "unicode",
+     "unstable-doc",
+     "unstable-styles",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.5893392255529761,
+    "errors": [
+     "`std` feature is currently required to build `clap`",
+     "could not compile `clap_builder` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_builder-4.6.10/src/lib.rs:15:1: error: `std` feature is currently required to build `clap`\nerror: could not compile `clap_builder` (lib) due to 1 previous error\n",
+    "features": [
+     "cargo",
+     "debug",
+     "deprecated",
+     "unstable-ext",
+     "unstable-styles",
+     "unstable-v5"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.5538384607061744,
+    "errors": [
+     "`std` feature is currently required to build `clap`",
+     "could not compile `clap_builder` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_builder-4.6.10/src/lib.rs:15:1: error: `std` feature is currently required to build `clap`\nerror: could not compile `clap_builder` (lib) due to 1 previous error\n",
+    "features": [
+     "cargo",
+     "color",
+     "deprecated",
+     "env",
+     "unicode",
+     "unstable-ext",
+     "unstable-styles",
+     "unstable-v5",
+     "usage",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.583577417768538,
+    "errors": [
+     "`std` feature is currently required to build `clap`",
+     "could not compile `clap_builder` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_builder-4.6.10/src/lib.rs:15:1: error: `std` feature is currently required to build `clap`\nerror: could not compile `clap_builder` (lib) due to 1 previous error\n",
+    "features": [
+     "cargo",
+     "derive",
+     "env",
+     "help",
+     "unicode",
+     "unstable-derive-ui-tests",
+     "unstable-doc",
+     "unstable-ext",
+     "unstable-styles"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.1856169765815139,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "color",
+     "debug",
+     "deprecated",
+     "derive",
+     "env",
+     "error-context",
+     "help",
+     "std",
+     "string",
+     "suggestions",
+     "unstable-doc",
+     "unstable-markdown",
+     "usage"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.7296012369915843,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "cargo",
+     "debug",
+     "deprecated",
+     "derive",
+     "env",
+     "std",
+     "suggestions",
+     "unstable-doc",
+     "unstable-markdown",
+     "usage",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.4701010510325432,
+    "errors": [
+     "`std` feature is currently required to build `clap`",
+     "could not compile `clap_builder` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_builder-4.6.10/src/lib.rs:15:1: error: `std` feature is currently required to build `clap`\nerror: could not compile `clap_builder` (lib) due to 1 previous error\n",
+    "features": [
+     "cargo",
+     "deprecated",
+     "derive",
+     "env",
+     "suggestions",
+     "unicode",
+     "unstable-derive-ui-tests",
+     "unstable-doc",
+     "unstable-markdown",
+     "unstable-v5",
+     "usage",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.8919063890352845,
+    "errors": [
+     "`std` feature is currently required to build `clap`",
+     "could not compile `clap_builder` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_builder-4.6.10/src/lib.rs:15:1: error: `std` feature is currently required to build `clap`\nerror: could not compile `clap_builder` (lib) due to 1 previous error\n",
+    "features": [
+     "cargo",
+     "color",
+     "debug",
+     "deprecated",
+     "derive",
+     "env",
+     "suggestions",
+     "unicode",
+     "unstable-ext",
+     "unstable-markdown",
+     "unstable-styles",
+     "unstable-v5",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.7969116689637303,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "cargo",
+     "std",
+     "string",
+     "suggestions",
+     "wrap_help"
+    ]
+   }
+  ]
+ },
+ "tokio": {
+  "version": "1.54.1",
+  "selectable": 26,
+  "valid_builds": "935488",
+  "samples": [
+   {
+    "ok": true,
+    "s": 1.639136957935989,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "macros",
+     "parking_lot",
+     "rt",
+     "sync",
+     "taskdump",
+     "tokio-macros"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.5519182430580258,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "default",
+     "io-util",
+     "parking_lot",
+     "rt",
+     "schedule-latency",
+     "signal-hook-registry",
+     "taskdump",
+     "tokio-macros",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.0696188574656844,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "fs",
+     "io-uring",
+     "libc",
+     "mio",
+     "net",
+     "rt",
+     "rt-multi-thread",
+     "signal-hook-registry",
+     "socket2",
+     "sync",
+     "test-util",
+     "time",
+     "tokio-macros",
+     "tracing",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.021012395620346,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "fs",
+     "io-std",
+     "io-util",
+     "parking_lot",
+     "rt",
+     "rt-multi-thread",
+     "schedule-latency",
+     "socket2",
+     "sync",
+     "test-util",
+     "time",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.7581677213311195,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "fs",
+     "io-std",
+     "io-util",
+     "libc",
+     "parking_lot",
+     "rt",
+     "schedule-latency",
+     "signal-hook-registry",
+     "socket2",
+     "sync",
+     "time",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.2579711433500051,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "io-std",
+     "io-uring",
+     "libc",
+     "mio",
+     "rt",
+     "schedule-latency",
+     "socket2",
+     "taskdump",
+     "time",
+     "tracing",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9861798342317343,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "rt",
+     "rt-multi-thread",
+     "schedule-latency",
+     "time",
+     "tokio-macros",
+     "tracing",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.749204314313829,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "fs",
+     "libc",
+     "mio",
+     "parking_lot",
+     "rt",
+     "signal",
+     "signal-hook-registry",
+     "socket2",
+     "sync",
+     "taskdump",
+     "time",
+     "tokio-macros",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.380794701166451,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "fs",
+     "io-std",
+     "io-uring",
+     "libc",
+     "mio",
+     "parking_lot",
+     "rt",
+     "signal-hook-registry",
+     "socket2",
+     "sync",
+     "taskdump",
+     "time",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.247090850956738,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "fs",
+     "io-std",
+     "libc",
+     "mio",
+     "socket2",
+     "taskdump",
+     "time",
+     "tokio-macros"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.803376560099423,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "default",
+     "fs",
+     "io-uring",
+     "io-util",
+     "libc",
+     "mio",
+     "parking_lot",
+     "process",
+     "signal",
+     "signal-hook-registry",
+     "socket2",
+     "sync",
+     "taskdump",
+     "time",
+     "tracing",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.6056272024288774,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "default",
+     "io-util",
+     "libc",
+     "mio",
+     "rt",
+     "socket2",
+     "sync",
+     "taskdump",
+     "tokio-macros"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.6791839795187116,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "default",
+     "fs",
+     "io-std",
+     "macros",
+     "parking_lot",
+     "rt",
+     "schedule-latency",
+     "signal-hook-registry",
+     "socket2",
+     "sync",
+     "time",
+     "tokio-macros",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.330627853050828,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "fs",
+     "macros",
+     "parking_lot",
+     "rt",
+     "schedule-latency",
+     "sync",
+     "taskdump",
+     "tokio-macros",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.5778502067551017,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "default",
+     "fs",
+     "io-uring",
+     "libc",
+     "macros",
+     "mio",
+     "schedule-latency",
+     "socket2",
+     "taskdump",
+     "time",
+     "tokio-macros",
+     "windows-sys"
+    ]
+   }
+  ]
+ },
+ "tracing-subscriber": {
+  "version": "0.3.23",
+  "selectable": 27,
+  "valid_builds": "957432",
+  "samples": [
+   {
+    "ok": true,
+    "s": 3.4302733028307557,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "local-time",
+     "registry",
+     "serde",
+     "serde_json",
+     "sharded-slab",
+     "smallvec",
+     "std",
+     "thread_local",
+     "time",
+     "tracing",
+     "tracing-log",
+     "valuable-serde"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.0439816573634744,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "matchers",
+     "nu-ansi-term",
+     "regex",
+     "serde",
+     "serde_json",
+     "tracing-serde",
+     "valuable",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9108672849833965,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "matchers",
+     "nu-ansi-term",
+     "once_cell",
+     "parking_lot",
+     "sharded-slab",
+     "smallvec",
+     "thread_local",
+     "tracing",
+     "tracing-log",
+     "tracing-serde",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.37936033122241497,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chrono",
+     "matchers",
+     "once_cell",
+     "parking_lot",
+     "serde_json",
+     "tracing-serde",
+     "valuable-serde"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.6096203215420246,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "json",
+     "local-time",
+     "nu-ansi-term",
+     "parking_lot",
+     "regex",
+     "serde",
+     "serde_json",
+     "sharded-slab",
+     "time",
+     "tracing-log",
+     "tracing-serde",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.29777527693659067,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "local-time",
+     "matchers",
+     "parking_lot",
+     "serde",
+     "serde_json",
+     "smallvec",
+     "thread_local",
+     "time",
+     "tracing",
+     "tracing-log",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.1914864843711257,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "nu-ansi-term",
+     "regex",
+     "std",
+     "thread_local",
+     "time",
+     "tracing-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.38003697618842125,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chrono",
+     "sharded-slab",
+     "tracing",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.36639056354761124,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "matchers",
+     "once_cell",
+     "serde",
+     "sharded-slab",
+     "std",
+     "thread_local",
+     "time",
+     "tracing",
+     "tracing-log",
+     "valuable-serde"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.1310934741050005,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "local-time",
+     "nu-ansi-term",
+     "once_cell",
+     "regex",
+     "serde_json",
+     "time",
+     "tracing-log",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.5736773321405053,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "matchers",
+     "parking_lot",
+     "regex",
+     "registry",
+     "serde_json",
+     "sharded-slab",
+     "std",
+     "thread_local",
+     "time",
+     "tracing-serde",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.42862751707434654,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "nu-ansi-term",
+     "once_cell",
+     "parking_lot",
+     "serde_json",
+     "smallvec",
+     "std",
+     "thread_local",
+     "time",
+     "tracing-serde",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.33741079550236464,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chrono",
+     "local-time",
+     "nu-ansi-term",
+     "once_cell",
+     "serde",
+     "serde_json",
+     "thread_local",
+     "time",
+     "tracing",
+     "tracing-log",
+     "tracing-serde"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4167378218844533,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "once_cell",
+     "parking_lot",
+     "serde",
+     "std",
+     "thread_local",
+     "tracing-log",
+     "tracing-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.3652804046869278,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chrono",
+     "local-time",
+     "nu-ansi-term",
+     "once_cell",
+     "parking_lot",
+     "regex",
+     "serde_json",
+     "thread_local",
+     "time",
+     "tracing-log"
+    ]
+   }
+  ]
+ },
+ "image": {
+  "version": "0.25.10",
+  "selectable": 23,
+  "valid_builds": "1310816",
+  "samples": [
+   {
+    "ok": true,
+    "s": 11.083536565303802,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif",
+     "avif-native",
+     "dds",
+     "jpeg",
+     "png",
+     "qoi",
+     "rayon",
+     "serde",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 7.285195433534682,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bmp",
+     "color_quant",
+     "ff",
+     "hdr",
+     "png",
+     "rayon",
+     "serde",
+     "tga",
+     "tiff",
+     "webp"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 6.458151822909713,
+    "errors": [
+     "failed to run custom build command for `rav1e v0.8.1`",
+     "Unable to run nasm: No such file or directory (os error 2)"
+    ],
+    "tail": "error: failed to run custom build command for `rav1e v0.8.1`\n\nCaused by:\n  process didn't exit successfully: `/tmp/claude-1000/s/819507565106/scratchpad/cargo-target/debug/build/rav1e-732dcb4c5f6a5a14/build-script-build` (exit status: 101)\n  --- stdout\n  cargo:rustc-cfg=nasm_x86_64\n\n  --- stderr\n\n  thread 'main' (2391500) panicked at /home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rav1e-0.8.1/build.rs:144:9:\n  NASM build failed. Make sure you have nasm installed or disable the \"asm\" feature.\n  You can get NASM from https://nasm.us or your system's package manager.\n\n  error: Unable to run nasm: No such file or directory (os error 2)\n  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+    "features": [
+     "avif",
+     "bmp",
+     "color_quant",
+     "exr",
+     "ff",
+     "gif",
+     "ico",
+     "nasm",
+     "png",
+     "pnm",
+     "qoi",
+     "serde",
+     "tiff",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 7.320351837202907,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif-native",
+     "bmp",
+     "color_quant",
+     "gif",
+     "hdr",
+     "ico",
+     "jpeg",
+     "nasm",
+     "png",
+     "qoi",
+     "serde"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 3.224809995852411,
+    "errors": [
+     "failed to run custom build command for `rav1e v0.8.1`",
+     "Unable to run nasm: No such file or directory (os error 2)"
+    ],
+    "tail": "error: failed to run custom build command for `rav1e v0.8.1`\n\nCaused by:\n  process didn't exit successfully: `/tmp/claude-1000/s/819507565106/scratchpad/cargo-target/debug/build/rav1e-f769a043a4209371/build-script-build` (exit status: 101)\n  --- stdout\n  cargo:rustc-cfg=nasm_x86_64\n\n  --- stderr\n\n  thread 'main' (2391865) panicked at /home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rav1e-0.8.1/build.rs:144:9:\n  NASM build failed. Make sure you have nasm installed or disable the \"asm\" feature.\n  You can get NASM from https://nasm.us or your system's package manager.\n\n  error: Unable to run nasm: No such file or directory (os error 2)\n  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+    "features": [
+     "avif",
+     "avif-native",
+     "exr",
+     "ff",
+     "gif",
+     "hdr",
+     "jpeg",
+     "nasm",
+     "pnm",
+     "qoi",
+     "rayon",
+     "serde",
+     "tga"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 5.863128662109375,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif",
+     "color_quant",
+     "hdr",
+     "png",
+     "pnm",
+     "qoi",
+     "serde",
+     "tiff",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 6.83639716822654,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif",
+     "bmp",
+     "color_quant",
+     "exr",
+     "gif",
+     "hdr",
+     "qoi",
+     "rayon",
+     "tga",
+     "webp"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.9511228445917368,
+    "errors": [
+     "failed to run custom build command for `rav1e v0.8.1`",
+     "Unable to run nasm: No such file or directory (os error 2)"
+    ],
+    "tail": "error: failed to run custom build command for `rav1e v0.8.1`\n\nCaused by:\n  process didn't exit successfully: `/tmp/claude-1000/s/819507565106/scratchpad/cargo-target/debug/build/rav1e-732dcb4c5f6a5a14/build-script-build` (exit status: 101)\n  --- stdout\n  cargo:rustc-cfg=nasm_x86_64\n\n  --- stderr\n\n  thread 'main' (2392594) panicked at /home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rav1e-0.8.1/build.rs:144:9:\n  NASM build failed. Make sure you have nasm installed or disable the \"asm\" feature.\n  You can get NASM from https://nasm.us or your system's package manager.\n\n  error: Unable to run nasm: No such file or directory (os error 2)\n  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+    "features": [
+     "avif",
+     "color_quant",
+     "dds",
+     "exr",
+     "ff",
+     "jpeg",
+     "nasm",
+     "png",
+     "pnm",
+     "qoi",
+     "serde",
+     "tga",
+     "tiff"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.831590753979981,
+    "errors": [
+     "failed to run custom build command for `rav1e v0.8.1`",
+     "Unable to run nasm: No such file or directory (os error 2)"
+    ],
+    "tail": "error: failed to run custom build command for `rav1e v0.8.1`\n\nCaused by:\n  process didn't exit successfully: `/tmp/claude-1000/s/819507565106/scratchpad/cargo-target/debug/build/rav1e-f769a043a4209371/build-script-build` (exit status: 101)\n  --- stdout\n  cargo:rustc-cfg=nasm_x86_64\n\n  --- stderr\n\n  thread 'main' (2392687) panicked at /home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rav1e-0.8.1/build.rs:144:9:\n  NASM build failed. Make sure you have nasm installed or disable the \"asm\" feature.\n  You can get NASM from https://nasm.us or your system's package manager.\n\n  error: Unable to run nasm: No such file or directory (os error 2)\n  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+    "features": [
+     "avif",
+     "avif-native",
+     "benchmarks",
+     "bmp",
+     "color_quant",
+     "dds",
+     "gif",
+     "jpeg",
+     "nasm",
+     "pnm",
+     "rayon",
+     "tga",
+     "tiff",
+     "webp"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.3530603088438511,
+    "errors": [
+     "failed to run custom build command for `rav1e v0.8.1`",
+     "Unable to run nasm: No such file or directory (os error 2)"
+    ],
+    "tail": "error: failed to run custom build command for `rav1e v0.8.1`\n\nCaused by:\n  process didn't exit successfully: `/tmp/claude-1000/s/819507565106/scratchpad/cargo-target/debug/build/rav1e-f769a043a4209371/build-script-build` (exit status: 101)\n  --- stdout\n  cargo:rustc-cfg=nasm_x86_64\n\n  --- stderr\n\n  thread 'main' (2392732) panicked at /home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rav1e-0.8.1/build.rs:144:9:\n  NASM build failed. Make sure you have nasm installed or disable the \"asm\" feature.\n  You can get NASM from https://nasm.us or your system's package manager.\n\n  error: Unable to run nasm: No such file or directory (os error 2)\n  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+    "features": [
+     "avif",
+     "benchmarks",
+     "color_quant",
+     "gif",
+     "hdr",
+     "jpeg",
+     "nasm",
+     "qoi",
+     "rayon",
+     "serde",
+     "tga",
+     "tiff",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.533135131932795,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif",
+     "avif-native",
+     "color_quant",
+     "dds",
+     "exr",
+     "hdr",
+     "jpeg",
+     "qoi",
+     "rayon",
+     "tga",
+     "tiff",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.0950073953717947,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif",
+     "benchmarks",
+     "bmp",
+     "color_quant",
+     "exr",
+     "ff",
+     "hdr",
+     "ico",
+     "png",
+     "pnm",
+     "qoi",
+     "rayon",
+     "tga",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.7412242759019136,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif",
+     "color_quant",
+     "dds",
+     "hdr",
+     "jpeg",
+     "qoi",
+     "rayon",
+     "serde",
+     "tga"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.8141947854310274,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif-native",
+     "bmp",
+     "dds",
+     "exr",
+     "gif",
+     "ico",
+     "nasm",
+     "png",
+     "qoi",
+     "rayon",
+     "serde"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.608653349801898,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bmp",
+     "color_quant",
+     "ff",
+     "gif",
+     "ico",
+     "nasm",
+     "png",
+     "pnm",
+     "qoi",
+     "rayon",
+     "serde",
+     "tiff"
+    ]
+   }
+  ]
+ },
+ "reqwest": {
+  "version": "0.13.5",
+  "selectable": 30,
+  "valid_builds": "21168128",
+  "samples": [
+   {
+    "ok": true,
+    "s": 13.694763415493071,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "blocking",
+     "default-tls",
+     "form",
+     "json",
+     "multipart",
+     "rustls",
+     "system-proxy",
+     "zstd"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 47.472089851275086,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__tls",
+     "blocking",
+     "deflate",
+     "hickory-dns",
+     "multipart",
+     "native-tls-no-alpn",
+     "native-tls-vendored",
+     "native-tls-vendored-no-alpn",
+     "query",
+     "rustls-no-provider",
+     "stream"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 40.95658958796412,
+    "errors": [
+     "failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`",
+     "failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`",
+     "could not compile `reqwest` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.13.5/src/async_impl/client.rs:759:29: error[E0433]: failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.13.5/src/async_impl/client.rs:767:33: error[E0433]: failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`\nerror: could not compile `reqwest` (lib) due to 2 previous errors\n",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__tls",
+     "json",
+     "native-tls-vendored",
+     "stream",
+     "zstd"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 10.480370224453509,
+    "errors": [
+     "The `http3` feature is unstable, and requires the `RUSTFLAGS='--cfg reqwest_unstable'` environment variable to be set.",
+     "could not compile `reqwest` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.13.5/src/lib.rs:253:1: error: The `http3` feature is unstable, and requires the `RUSTFLAGS='--cfg reqwest_unstable'` environment variable to be set.\nerror: could not compile `reqwest` (lib) due to 1 previous error\n",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "brotli",
+     "charset",
+     "cookies",
+     "deflate",
+     "form",
+     "http3",
+     "json",
+     "native-tls-vendored",
+     "rustls",
+     "rustls-no-provider",
+     "socks",
+     "system-proxy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.0198221113532782,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__tls",
+     "blocking",
+     "charset",
+     "deflate",
+     "form",
+     "json",
+     "native-tls-no-alpn",
+     "native-tls-vendored",
+     "native-tls-vendored-no-alpn",
+     "query",
+     "stream",
+     "system-proxy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 7.19381997641176,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "blocking",
+     "brotli",
+     "form",
+     "hickory-dns",
+     "json",
+     "multipart",
+     "native-tls-no-alpn",
+     "native-tls-vendored",
+     "rustls",
+     "socks",
+     "stream",
+     "system-proxy",
+     "zstd"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.884080252610147,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "brotli",
+     "default-tls",
+     "deflate",
+     "multipart",
+     "query",
+     "rustls",
+     "rustls-no-provider",
+     "stream"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 3.563680495135486,
+    "errors": [
+     "The `http3` feature is unstable, and requires the `RUSTFLAGS='--cfg reqwest_unstable'` environment variable to be set.",
+     "could not compile `reqwest` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.13.5/src/lib.rs:253:1: error: The `http3` feature is unstable, and requires the `RUSTFLAGS='--cfg reqwest_unstable'` environment variable to be set.\nerror: could not compile `reqwest` (lib) due to 1 previous error\n",
+    "features": [
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "brotli",
+     "charset",
+     "cookies",
+     "default-tls",
+     "deflate",
+     "form",
+     "gzip",
+     "http3",
+     "json",
+     "query",
+     "rustls",
+     "rustls-no-provider",
+     "socks",
+     "zstd"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 5.1553169172257185,
+    "errors": [
+     "The `http3` feature is unstable, and requires the `RUSTFLAGS='--cfg reqwest_unstable'` environment variable to be set.",
+     "could not compile `reqwest` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.13.5/src/lib.rs:253:1: error: The `http3` feature is unstable, and requires the `RUSTFLAGS='--cfg reqwest_unstable'` environment variable to be set.\nerror: could not compile `reqwest` (lib) due to 1 previous error\n",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "brotli",
+     "cookies",
+     "default-tls",
+     "deflate",
+     "form",
+     "hickory-dns",
+     "http2",
+     "http3",
+     "json",
+     "multipart",
+     "native-tls-vendored-no-alpn",
+     "rustls",
+     "socks",
+     "stream",
+     "system-proxy",
+     "zstd"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 4.918113441206515,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "brotli",
+     "charset",
+     "default-tls",
+     "deflate",
+     "http2",
+     "native-tls-no-alpn",
+     "query",
+     "rustls",
+     "stream",
+     "system-proxy",
+     "zstd"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 4.450337466783822,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "blocking",
+     "charset",
+     "default-tls",
+     "http2",
+     "multipart",
+     "query",
+     "rustls",
+     "socks",
+     "stream",
+     "zstd"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 5.555365194566548,
+    "errors": [
+     "The `http3` feature is unstable, and requires the `RUSTFLAGS='--cfg reqwest_unstable'` environment variable to be set.",
+     "could not compile `reqwest` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.13.5/src/lib.rs:253:1: error: The `http3` feature is unstable, and requires the `RUSTFLAGS='--cfg reqwest_unstable'` environment variable to be set.\nerror: could not compile `reqwest` (lib) due to 1 previous error\n",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "blocking",
+     "brotli",
+     "charset",
+     "cookies",
+     "deflate",
+     "gzip",
+     "http2",
+     "http3",
+     "json",
+     "multipart",
+     "native-tls-no-alpn",
+     "native-tls-vendored",
+     "native-tls-vendored-no-alpn",
+     "rustls",
+     "rustls-no-provider",
+     "socks",
+     "zstd"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 5.355909845791757,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "brotli",
+     "default-tls",
+     "deflate",
+     "form",
+     "gzip",
+     "hickory-dns",
+     "http2",
+     "json",
+     "multipart",
+     "native-tls",
+     "rustls",
+     "stream",
+     "system-proxy",
+     "zstd"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 5.340191868133843,
+    "errors": [
+     "failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`",
+     "failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`",
+     "could not compile `reqwest` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.13.5/src/async_impl/client.rs:759:29: error[E0433]: failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.13.5/src/async_impl/client.rs:767:33: error[E0433]: failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`\nerror: could not compile `reqwest` (lib) due to 2 previous errors\n",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "cookies",
+     "http2",
+     "multipart",
+     "native-tls",
+     "native-tls-vendored-no-alpn",
+     "system-proxy",
+     "zstd"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 4.426649411208928,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__tls",
+     "blocking",
+     "cookies",
+     "form",
+     "gzip",
+     "hickory-dns",
+     "multipart",
+     "native-tls",
+     "native-tls-no-alpn",
+     "native-tls-vendored",
+     "native-tls-vendored-no-alpn",
+     "rustls-no-provider",
+     "socks",
+     "system-proxy",
+     "zstd"
+    ]
+   }
+  ]
+ },
+ "sqlx": {
+  "version": "0.9.1",
+  "selectable": 52,
+  "valid_builds": "1452776435712",
+  "samples": [
+   {
+    "ok": true,
+    "s": 20.44746948685497,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-std",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "bigdecimal",
+     "bit-vec",
+     "derive",
+     "ipnet",
+     "macros",
+     "migrate",
+     "rust_decimal",
+     "sqlite-bundled",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlite-unbundled",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "time",
+     "tls-none",
+     "tls-rustls-ring",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 15.918548915535212,
+    "errors": [
+     "sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled",
+     "could not compile `sqlx` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlx-0.9.1/src/lib.rs:8:1: error: sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled\nerror: could not compile `sqlx` (lib) due to 1 previous error\n",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-smol",
+     "_sqlite",
+     "any",
+     "derive",
+     "ipnet",
+     "ipnetwork",
+     "macros",
+     "migrate",
+     "postgres",
+     "runtime-async-std",
+     "sqlite-bundled",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlx-macros",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "time",
+     "tls-rustls",
+     "tls-rustls-ring",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 24.26008519809693,
+    "errors": [
+     "sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled",
+     "could not compile `sqlx` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlx-0.9.1/src/lib.rs:8:1: error: sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled\nerror: could not compile `sqlx` (lib) due to 1 previous error\n",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bstr",
+     "chrono",
+     "derive",
+     "ipnetwork",
+     "json",
+     "mac_address",
+     "macros",
+     "migrate",
+     "mysql",
+     "runtime-async-global-executor",
+     "rust_decimal",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "time",
+     "tls-none",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 15.175641904585063,
+    "errors": [
+     "sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled",
+     "could not compile `sqlx` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlx-0.9.1/src/lib.rs:8:1: error: sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled\nerror: could not compile `sqlx` (lib) due to 1 previous error\n",
+    "features": [
+     "_rt-async-std",
+     "_rt-smol",
+     "_rt-tokio",
+     "any",
+     "chrono",
+     "derive",
+     "ipnet",
+     "json",
+     "mac_address",
+     "macros",
+     "migrate",
+     "postgres",
+     "regexp",
+     "runtime-smol",
+     "runtime-tokio",
+     "sqlite-preupdate-hook",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "time",
+     "tls-none",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 9.667740954086185,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bigdecimal",
+     "bit-vec",
+     "bstr",
+     "chrono",
+     "derive",
+     "ipnet",
+     "ipnetwork",
+     "mac_address",
+     "migrate",
+     "postgres",
+     "regexp",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlite-unbundled",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "time",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 17.162218903191388,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "bigdecimal",
+     "bstr",
+     "chrono",
+     "migrate",
+     "mysql",
+     "mysql-rsa",
+     "regexp",
+     "runtime-smol",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlite-bundled",
+     "sqlite-preupdate-hook",
+     "sqlite-unbundled",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "tls-none",
+     "tls-rustls",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 13.491019822657108,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bigdecimal",
+     "bit-vec",
+     "bstr",
+     "migrate",
+     "mysql",
+     "regexp",
+     "runtime-async-global-executor",
+     "runtime-async-std",
+     "sqlite-bundled",
+     "sqlite-load-extension",
+     "sqlite-unbundled",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "tls-native-tls",
+     "tls-none",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 10.619229452684522,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-std",
+     "_rt-tokio",
+     "_sqlite",
+     "bstr",
+     "chrono",
+     "derive",
+     "ipnet",
+     "ipnetwork",
+     "mac_address",
+     "macros",
+     "regexp",
+     "runtime-tokio",
+     "sqlite-bundled",
+     "sqlite-deserialize",
+     "sqlite-unbundled",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-sqlite",
+     "time",
+     "tls-native-tls",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring-native-roots"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 9.105985689908266,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-smol",
+     "_sqlite",
+     "any",
+     "derive",
+     "json",
+     "migrate",
+     "mysql",
+     "mysql-rsa",
+     "regexp",
+     "runtime-async-std",
+     "sqlite-load-extension",
+     "sqlite-unbundled",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "time",
+     "tls-native-tls",
+     "tls-none",
+     "tls-rustls",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 6.329353311099112,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-tokio",
+     "_sqlite",
+     "bigdecimal",
+     "chrono",
+     "ipnetwork",
+     "json",
+     "migrate",
+     "postgres",
+     "runtime-async-global-executor",
+     "runtime-async-std",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "tls-native-tls",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 11.911625667475164,
+    "errors": [
+     "sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled",
+     "could not compile `sqlx` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlx-0.9.1/src/lib.rs:8:1: error: sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled\nerror: could not compile `sqlx` (lib) due to 1 previous error\n",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-smol",
+     "_rt-tokio",
+     "bit-vec",
+     "bstr",
+     "chrono",
+     "derive",
+     "ipnet",
+     "macros",
+     "migrate",
+     "mysql",
+     "mysql-rsa",
+     "runtime-async-global-executor",
+     "runtime-smol",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlite-preupdate-hook",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "tls-native-tls",
+     "tls-none",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 10.395977006293833,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-std",
+     "_rt-tokio",
+     "any",
+     "bstr",
+     "derive",
+     "ipnetwork",
+     "mac_address",
+     "macros",
+     "migrate",
+     "mysql",
+     "runtime-async-std",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "tls-native-tls",
+     "tls-rustls",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 17.89087661821395,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "bigdecimal",
+     "chrono",
+     "json",
+     "mac_address",
+     "migrate",
+     "mysql",
+     "mysql-rsa",
+     "regexp",
+     "runtime-async-global-executor",
+     "rust_decimal",
+     "sqlite-bundled",
+     "sqlite-preupdate-hook",
+     "sqlite-unbundled",
+     "sqlite-unlock-notify",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "tls-rustls",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 9.225784061476588,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "chrono",
+     "derive",
+     "macros",
+     "migrate",
+     "mysql",
+     "mysql-rsa",
+     "postgres",
+     "regexp",
+     "runtime-async-global-executor",
+     "runtime-smol",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlite-unbundled",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "time",
+     "tls-native-tls",
+     "tls-none",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 10.223179401829839,
+    "errors": [
+     "sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled",
+     "could not compile `sqlx` (lib) due to 1 previous error"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlx-0.9.1/src/lib.rs:8:1: error: sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled\nerror: could not compile `sqlx` (lib) due to 1 previous error\n",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bigdecimal",
+     "derive",
+     "ipnet",
+     "macros",
+     "migrate",
+     "mysql",
+     "mysql-rsa",
+     "regexp",
+     "runtime-async-global-executor",
+     "runtime-smol",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlite-bundled",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-sqlite",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   }
+  ]
+ }
+}

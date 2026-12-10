@@ -1,0 +1,586 @@
+{
+ "crates": 100,
+ "errors": {},
+ "releases_with_feature_space_change": 611,
+ "compatible_releases_with_change": 421,
+ "compatible_releases_removing_features": 96,
+ "crates_removing_features_in_compatible_release": [
+  "bitflags",
+  "cc",
+  "cfg-if",
+  "clap",
+  "crossbeam-utils",
+  "futures-io",
+  "futures-task",
+  "getrandom",
+  "hashbrown",
+  "hyper",
+  "indexmap",
+  "itertools",
+  "lazy_static",
+  "linux-raw-sys",
+  "log",
+  "memchr",
+  "miniz_oxide",
+  "once_cell",
+  "parking_lot_core",
+  "rand",
+  "rand_core",
+  "regex",
+  "regex-automata",
+  "rustix",
+  "serde",
+  "serde_derive",
+  "serde_json",
+  "sha2",
+  "smallvec",
+  "syn",
+  "tempfile",
+  "time",
+  "tokio",
+  "toml",
+  "toml_edit",
+  "tracing",
+  "tracing-core",
+  "typenum",
+  "url"
+ ],
+ "compatible_releases_losing_builds_without_removing_features": 128,
+ "crates_losing_builds_without_removal": [
+  "base64",
+  "bitflags",
+  "cc",
+  "clap",
+  "crossbeam-utils",
+  "either",
+  "futures-sink",
+  "futures-task",
+  "futures-util",
+  "generic-array",
+  "getrandom",
+  "hashbrown",
+  "hyper",
+  "indexmap",
+  "libc",
+  "linux-raw-sys",
+  "log",
+  "memchr",
+  "mio",
+  "num-traits",
+  "once_cell",
+  "percent-encoding",
+  "ppv-lite86",
+  "proc-macro2",
+  "rand",
+  "regex",
+  "rustix",
+  "rustls",
+  "semver",
+  "serde",
+  "serde_json",
+  "sha2",
+  "syn",
+  "time",
+  "tokio",
+  "toml",
+  "toml_datetime",
+  "toml_edit",
+  "tracing",
+  "tracing-core",
+  "url",
+  "winnow"
+ ],
+ "examples_removed": [
+  {
+   "crate": "rustix",
+   "old": "0.38.9",
+   "new": "0.38.10",
+   "features_removed": [
+    "compiler_builtins",
+    "core"
+   ],
+   "lost": 522979560,
+   "gained": 96338340
+  },
+  {
+   "crate": "rustix",
+   "old": "1.0.7",
+   "new": "1.0.8",
+   "features_removed": [
+    "compiler_builtins"
+   ],
+   "lost": 360452000,
+   "gained": 72090400
+  },
+  {
+   "crate": "rustix",
+   "old": "0.36.1",
+   "new": "0.36.2",
+   "features_removed": [
+    "async-std",
+    "mio",
+    "socket2",
+    "tokio"
+   ],
+   "lost": 134311806,
+   "gained": 2014038
+  },
+  {
+   "crate": "rustix",
+   "old": "0.35.7",
+   "new": "0.35.9",
+   "features_removed": [
+    "linux-raw-sys"
+   ],
+   "lost": 126225640,
+   "gained": 116387174
+  },
+  {
+   "crate": "tokio",
+   "old": "0.3.2",
+   "new": "0.3.3",
+   "features_removed": [
+    "fnv"
+   ],
+   "lost": 3257864,
+   "gained": 1628936
+  },
+  {
+   "crate": "tokio",
+   "old": "0.1.19",
+   "new": "0.1.20",
+   "features_removed": [
+    "async-await-preview",
+    "tokio-async-await"
+   ],
+   "lost": 2194292,
+   "gained": 0
+  },
+  {
+   "crate": "tokio",
+   "old": "0.3.5",
+   "new": "0.3.6",
+   "features_removed": [
+    "lazy_static"
+   ],
+   "lost": 1967624,
+   "gained": 2290184
+  },
+  {
+   "crate": "tokio",
+   "old": "1.18.2",
+   "new": "1.18.3",
+   "features_removed": [
+    "once_cell"
+   ],
+   "lost": 896464,
+   "gained": 635344
+  },
+  {
+   "crate": "tokio",
+   "old": "1.20.1",
+   "new": "1.20.2",
+   "features_removed": [
+    "once_cell"
+   ],
+   "lost": 896464,
+   "gained": 635344
+  },
+  {
+   "crate": "tokio",
+   "old": "1.21.1",
+   "new": "1.21.2",
+   "features_removed": [
+    "once_cell"
+   ],
+   "lost": 896464,
+   "gained": 635344
+  },
+  {
+   "crate": "tokio",
+   "old": "0.1.21",
+   "new": "0.1.22",
+   "features_removed": [
+    "tokio-trace-core"
+   ],
+   "lost": 548938,
+   "gained": 1098606
+  },
+  {
+   "crate": "tokio",
+   "old": "1.20.5",
+   "new": "1.20.6",
+   "features_removed": [
+    "memchr"
+   ],
+   "lost": 543184,
+   "gained": 189904
+  },
+  {
+   "crate": "tokio",
+   "old": "1.22.0",
+   "new": "1.23.0",
+   "features_removed": [
+    "winapi"
+   ],
+   "lost": 543184,
+   "gained": 543184
+  },
+  {
+   "crate": "tokio",
+   "old": "1.25.1",
+   "new": "1.25.2",
+   "features_removed": [
+    "memchr"
+   ],
+   "lost": 543184,
+   "gained": 189904
+  },
+  {
+   "crate": "tokio",
+   "old": "1.26.0",
+   "new": "1.27.0",
+   "features_removed": [
+    "memchr"
+   ],
+   "lost": 543184,
+   "gained": 189904
+  },
+  {
+   "crate": "tokio",
+   "old": "1.20.6",
+   "new": "1.21.0",
+   "features_removed": [
+    "socket2"
+   ],
+   "lost": 494032,
+   "gained": 583696
+  },
+  {
+   "crate": "clap",
+   "old": "3.1.18",
+   "new": "3.2.0",
+   "features_removed": [
+    "unstable-multicall"
+   ],
+   "lost": 482298,
+   "gained": 186
+  },
+  {
+   "crate": "clap",
+   "old": "3.2.2",
+   "new": "3.2.3",
+   "features_removed": [
+    "lazy_static"
+   ],
+   "lost": 415338,
+   "gained": 696663
+  },
+  {
+   "crate": "tokio",
+   "old": "1.32.1",
+   "new": "1.33.0",
+   "features_removed": [
+    "stats"
+   ],
+   "lost": 271592,
+   "gained": 0
+  },
+  {
+   "crate": "tokio",
+   "old": "1.38.2",
+   "new": "1.39.1",
+   "features_removed": [
+    "num_cpus"
+   ],
+   "lost": 165320,
+   "gained": 59048
+  },
+  {
+   "crate": "clap",
+   "old": "4.1.14",
+   "new": "4.2.0",
+   "features_removed": [
+    "unstable-grouped",
+    "unstable-replace"
+   ],
+   "lost": 112320,
+   "gained": 0
+  },
+  {
+   "crate": "clap",
+   "old": "4.0.8",
+   "new": "4.0.9",
+   "features_removed": [
+    "clap_derive"
+   ],
+   "lost": 56982,
+   "gained": 42774
+  },
+  {
+   "crate": "regex",
+   "old": "1.4.3",
+   "new": "1.4.4",
+   "features_removed": [
+    "thread_local"
+   ],
+   "lost": 47607,
+   "gained": 24387
+  },
+  {
+   "crate": "linux-raw-sys",
+   "old": "0.0.38",
+   "new": "0.0.39",
+   "features_removed": [
+    "v2_6_32",
+    "v3_10",
+    "v3_2",
+    "v4_2",
+    "v4_20",
+    "v4_4",
+    "v5_11",
+    "v5_4"
+   ],
+   "lost": 41310,
+   "gained": 162
+  },
+  {
+   "crate": "regex",
+   "old": "1.8.4",
+   "new": "1.9.0",
+   "features_removed": [
+    "aho-corasick",
+    "memchr"
+   ],
+   "lost": 38319,
+   "gained": 292596
+  }
+ ],
+ "examples_lost_only": [
+  {
+   "crate": "clap",
+   "old": "4.1.13",
+   "new": "4.1.14",
+   "lost": 54828,
+   "gained": 147456,
+   "old_builds": 57132,
+   "new_builds": 149760
+  },
+  {
+   "crate": "hyper",
+   "old": "1.6.0",
+   "new": "1.7.0",
+   "lost": 480,
+   "gained": 480,
+   "old_builds": 544,
+   "new_builds": 544
+  },
+  {
+   "crate": "memchr",
+   "old": "2.5.0",
+   "new": "2.6.0",
+   "lost": 40,
+   "gained": 110,
+   "old_builds": 50,
+   "new_builds": 120
+  },
+  {
+   "crate": "hyper",
+   "old": "1.0.1",
+   "new": "1.1.0",
+   "lost": 208,
+   "gained": 208,
+   "old_builds": 272,
+   "new_builds": 272
+  },
+  {
+   "crate": "hyper",
+   "old": "1.1.0",
+   "new": "1.2.0",
+   "lost": 208,
+   "gained": 208,
+   "old_builds": 272,
+   "new_builds": 272
+  },
+  {
+   "crate": "once_cell",
+   "old": "1.6.0",
+   "new": "1.7.0",
+   "lost": 12,
+   "gained": 16,
+   "old_builds": 16,
+   "new_builds": 20
+  },
+  {
+   "crate": "once_cell",
+   "old": "1.19.0",
+   "new": "1.20.1",
+   "lost": 60,
+   "gained": 60,
+   "old_builds": 80,
+   "new_builds": 80
+  },
+  {
+   "crate": "url",
+   "old": "2.5.7",
+   "new": "2.5.8",
+   "lost": 12,
+   "gained": 20,
+   "old_builds": 16,
+   "new_builds": 24
+  },
+  {
+   "crate": "tokio",
+   "old": "1.18.6",
+   "new": "1.19.0",
+   "lost": 635344,
+   "gained": 896464,
+   "old_builds": 896464,
+   "new_builds": 1157584
+  },
+  {
+   "crate": "log",
+   "old": "0.4.13",
+   "new": "0.4.14",
+   "lost": 73728,
+   "gained": 118784,
+   "old_builds": 106496,
+   "new_builds": 151552
+  },
+  {
+   "crate": "log",
+   "old": "0.4.33",
+   "new": "0.4.34",
+   "lost": 585728,
+   "gained": 868352,
+   "old_builds": 868352,
+   "new_builds": 1150976
+  },
+  {
+   "crate": "getrandom",
+   "old": "0.1.15",
+   "new": "0.1.16",
+   "lost": 160,
+   "gained": 400,
+   "old_builds": 240,
+   "new_builds": 480
+  },
+  {
+   "crate": "libc",
+   "old": "0.2.55",
+   "new": "0.2.56",
+   "lost": 20,
+   "gained": 40,
+   "old_builds": 30,
+   "new_builds": 50
+  },
+  {
+   "crate": "memchr",
+   "old": "1.0.1",
+   "new": "1.0.2",
+   "lost": 2,
+   "gained": 3,
+   "old_builds": 3,
+   "new_builds": 4
+  },
+  {
+   "crate": "memchr",
+   "old": "2.2.1",
+   "new": "2.3.0",
+   "lost": 4,
+   "gained": 8,
+   "old_builds": 6,
+   "new_builds": 10
+  },
+  {
+   "crate": "once_cell",
+   "old": "1.4.1",
+   "new": "1.5.1",
+   "lost": 4,
+   "gained": 14,
+   "old_builds": 6,
+   "new_builds": 16
+  },
+  {
+   "crate": "once_cell",
+   "old": "1.18.0",
+   "new": "1.19.0",
+   "lost": 40,
+   "gained": 60,
+   "old_builds": 60,
+   "new_builds": 80
+  },
+  {
+   "crate": "regex",
+   "old": "1.2.1",
+   "new": "1.3.0",
+   "lost": 6,
+   "gained": 70824,
+   "old_builds": 9,
+   "new_builds": 70827
+  },
+  {
+   "crate": "clap",
+   "old": "4.4.1",
+   "new": "4.4.2",
+   "lost": 49920,
+   "gained": 49920,
+   "old_builds": 74880,
+   "new_builds": 74880
+  },
+  {
+   "crate": "either",
+   "old": "1.14.0",
+   "new": "1.15.0",
+   "lost": 4,
+   "gained": 8,
+   "old_builds": 6,
+   "new_builds": 10
+  },
+  {
+   "crate": "hyper",
+   "old": "0.11.10",
+   "new": "0.11.11",
+   "lost": 24,
+   "gained": 36,
+   "old_builds": 36,
+   "new_builds": 48
+  },
+  {
+   "crate": "crossbeam-utils",
+   "old": "0.6.3",
+   "new": "0.6.4",
+   "lost": 4,
+   "gained": 6,
+   "old_builds": 6,
+   "new_builds": 8
+  },
+  {
+   "crate": "futures-sink",
+   "old": "0.2.0",
+   "new": "0.2.1",
+   "lost": 2,
+   "gained": 3,
+   "old_builds": 3,
+   "new_builds": 4
+  },
+  {
+   "crate": "tracing-core",
+   "old": "0.1.7",
+   "new": "0.1.8",
+   "lost": 2,
+   "gained": 3,
+   "old_builds": 3,
+   "new_builds": 4
+  },
+  {
+   "crate": "time",
+   "old": "0.3.47",
+   "new": "0.3.49",
+   "lost": 2592,
+   "gained": 5792,
+   "old_builds": 4000,
+   "new_builds": 7200
+  }
+ ]
+}

@@ -1,0 +1,4081 @@
+{
+ "serde_json": {
+  "final": true,
+  "version": "1.0.157",
+  "declared": "240",
+  "repaired": "208",
+  "rules": [
+   {
+    "constraint": "!(!((\"std\" | \"alloc\")))",
+    "file": "src/lib.rs",
+    "message": "serde_json requires that either `std` (default) or `alloc` feature is enabled",
+    "confirmed_by": {
+     "features": [
+      "arbitrary_precision",
+      "indexmap",
+      "raw_value",
+      "unbounded_depth"
+     ],
+     "ok": false,
+     "errors": [
+      "serde_json requires that either `std` (default) or `alloc` feature is enabled",
+      "not all trait items implemented, missing: `collect_str`: missing `collect_str` in implementation"
+     ]
+    }
+   }
+  ],
+  "samples": [
+   {
+    "ok": true,
+    "s": 0.7610039310529828,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "float_roundtrip",
+     "raw_value",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7046032892540097,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "default",
+     "float_roundtrip",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.744740872643888,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary_precision",
+     "default",
+     "float_roundtrip",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7985975528135896,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "default",
+     "float_roundtrip",
+     "indexmap",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.8313714032992721,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary_precision",
+     "float_roundtrip",
+     "raw_value",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6884401869028807,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7828322472050786,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary_precision",
+     "float_roundtrip",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.73720539547503,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "float_roundtrip",
+     "indexmap",
+     "raw_value"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7266008518636227,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "default",
+     "float_roundtrip",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7655677944421768,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "float_roundtrip",
+     "indexmap",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6837619906291366,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary_precision",
+     "indexmap",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7293155696243048,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary_precision",
+     "float_roundtrip",
+     "indexmap",
+     "preserve_order"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7588526951149106,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "float_roundtrip",
+     "raw_value",
+     "std",
+     "unbounded_depth"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.21586175728589296,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary_precision",
+     "default",
+     "float_roundtrip",
+     "indexmap",
+     "raw_value",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7279616640880704,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "float_roundtrip",
+     "std"
+    ]
+   }
+  ]
+ },
+ "rand": {
+  "final": true,
+  "version": "0.10.5",
+  "declared": "448",
+  "repaired": "224",
+  "rules": [
+   {
+    "constraint": "!(\"simd_support\")",
+    "file": "src/lib.rs",
+    "message": "needs a nightly toolchain: feature(portable_simd)",
+    "confirmed_by": {
+     "features": [
+      "alloc",
+      "chacha",
+      "log",
+      "simd_support",
+      "std_rng",
+      "sys_rng"
+     ],
+     "ok": false,
+     "errors": [
+      "unresolved import `core::simd::Select`: no `Select` in `simd`",
+      "`#![feature]` may not be used on the stable release channel"
+     ]
+    }
+   }
+  ],
+  "samples": [
+   {
+    "ok": true,
+    "s": 0.6242413120344281,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chacha",
+     "serde",
+     "std",
+     "std_rng",
+     "sys_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.3611226072534919,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "log",
+     "std",
+     "std_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9540620483458042,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chacha",
+     "default",
+     "std",
+     "std_rng",
+     "sys_rng",
+     "thread_rng"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.5712550161406398,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chacha",
+     "serde",
+     "std_rng",
+     "sys_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.39823530428111553,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chacha",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6434193896129727,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chacha",
+     "default",
+     "serde",
+     "std",
+     "std_rng",
+     "sys_rng",
+     "thread_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.31721415650099516,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chacha",
+     "log",
+     "std_rng",
+     "sys_rng"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.523577032610774,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chacha",
+     "serde",
+     "sys_rng"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7159150829538703,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chacha",
+     "serde",
+     "sys_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4480209108442068,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "log",
+     "std",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6182407718151808,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "serde",
+     "sys_rng"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.2177010467275977,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chacha",
+     "serde",
+     "sys_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6088304063305259,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "serde",
+     "std",
+     "sys_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.5432778941467404,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chacha",
+     "log",
+     "serde",
+     "std_rng",
+     "sys_rng",
+     "unbiased"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.49423729721456766,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chacha",
+     "log",
+     "serde",
+     "std_rng"
+    ]
+   }
+  ]
+ },
+ "hyper": {
+  "final": true,
+  "version": "1.13.1",
+  "declared": "1088",
+  "repaired": "272",
+  "rules": [
+   {
+    "constraint": "!(\"tracing\")",
+    "file": "src/trace.rs",
+    "message": "",
+    "confirmed_by": {
+     "features": [
+      "__deny_warnings",
+      "default",
+      "http1",
+      "nightly",
+      "tracing"
+     ],
+     "ok": false,
+     "errors": [
+      "The `tracing` feature is unstable, and requires the `RUSTFLAGS='--cfg hyper_unstable_tracing'` environment variable to be set.",
+      "could not compile `hyper` (lib) due to 1 previous error"
+     ]
+    }
+   },
+   {
+    "constraint": "!((\"ffi\" & !((\"client\" & \"http1\"))))",
+    "file": "src/ffi/mod.rs",
+    "message": "The `ffi` feature currently requires the `client` and `http1` features.",
+    "confirmed_by": {
+     "features": [
+      "__deny_warnings",
+      "default",
+      "ffi",
+      "nightly",
+      "server"
+     ],
+     "ok": false,
+     "errors": [
+      "The `ffi` feature currently requires the `client` and `http1` features.",
+      "The `ffi` feature is unstable, and requires the `RUSTFLAGS='--cfg hyper_unstable_ffi'` environment variable to be set."
+     ]
+    }
+   },
+   {
+    "constraint": "!(\"ffi\")",
+    "file": "src/ffi/mod.rs",
+    "message": "",
+    "confirmed_by": {
+     "features": [
+      "__deny_warnings",
+      "default",
+      "ffi",
+      "http1",
+      "nightly"
+     ],
+     "ok": false,
+     "errors": [
+      "The `ffi` feature currently requires the `client` and `http1` features.",
+      "The `ffi` feature is unstable, and requires the `RUSTFLAGS='--cfg hyper_unstable_ffi'` environment variable to be set."
+     ]
+    }
+   }
+  ],
+  "samples": [
+   {
+    "ok": true,
+    "s": 0.9987353291362524,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "capi",
+     "default",
+     "http2",
+     "server"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4004479041323066,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "default",
+     "http2",
+     "server"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.2769104279577732,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "capi",
+     "nightly"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.710750144906342,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "capi",
+     "client",
+     "default",
+     "http1",
+     "http2",
+     "nightly"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.3696525348350406,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "client",
+     "http1",
+     "http2",
+     "nightly",
+     "server"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7209227671846747,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "capi",
+     "client",
+     "default",
+     "http1",
+     "http2"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.29926502238959074,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "capi",
+     "nightly",
+     "server"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4961925037205219,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "default",
+     "http1",
+     "server"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6035585422068834,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "client",
+     "http2",
+     "server"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.46892322786152363,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "capi",
+     "client",
+     "default",
+     "http2",
+     "nightly",
+     "server"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7156427660956979,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "client",
+     "default",
+     "http1",
+     "http2"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.741156823001802,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "client",
+     "http1",
+     "http2",
+     "nightly"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.2771911080926657,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "capi",
+     "client"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.859470721334219,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "capi",
+     "client",
+     "default",
+     "http1",
+     "http2",
+     "nightly",
+     "server"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.49332175869494677,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__deny_warnings",
+     "client",
+     "http1"
+    ]
+   }
+  ]
+ },
+ "axum": {
+  "final": true,
+  "version": "0.8.9",
+  "declared": "16448",
+  "repaired": "16448",
+  "rules": [],
+  "samples": [
+   {
+    "ok": true,
+    "s": 4.929380124434829,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "macros",
+     "original-uri",
+     "query",
+     "tower-log"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.4690016601234674,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "http1",
+     "http2",
+     "json",
+     "multipart",
+     "original-uri",
+     "tokio",
+     "tower-log",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.6347387665882707,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private",
+     "http1",
+     "http2",
+     "json",
+     "macros",
+     "multipart",
+     "tokio",
+     "tower-log",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.1907744109630585,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private",
+     "http1",
+     "http2",
+     "multipart",
+     "query",
+     "tokio",
+     "tracing",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.611830431036651,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "form",
+     "original-uri",
+     "query",
+     "tower-log",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.295958362519741,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private",
+     "http1",
+     "http2",
+     "macros",
+     "original-uri",
+     "tokio",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 4.006900059990585,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "form",
+     "http1",
+     "macros",
+     "matched-path",
+     "multipart",
+     "query",
+     "tower-log"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.8701806822791696,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "form",
+     "macros",
+     "original-uri",
+     "query",
+     "tokio",
+     "tower-log",
+     "tracing",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 4.330149647779763,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "http1",
+     "macros",
+     "matched-path",
+     "multipart",
+     "original-uri",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 4.455449607223272,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "http2",
+     "macros",
+     "original-uri",
+     "query",
+     "tokio",
+     "tracing",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.6878696978092194,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "http1",
+     "matched-path",
+     "multipart",
+     "original-uri",
+     "query",
+     "tokio"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.3114113798364997,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "http1",
+     "json",
+     "matched-path",
+     "multipart",
+     "tokio",
+     "tower-log",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.0686605721712112,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "form",
+     "http1",
+     "http2",
+     "multipart",
+     "original-uri",
+     "tower-log"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.114820498973131,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private",
+     "__private_docs",
+     "form",
+     "http1",
+     "http2",
+     "original-uri",
+     "tokio",
+     "tower-log",
+     "ws"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.8372191535308957,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__private_docs",
+     "macros",
+     "matched-path",
+     "multipart",
+     "query",
+     "tower-log",
+     "tracing"
+    ]
+   }
+  ]
+ },
+ "regex": {
+  "final": true,
+  "version": "1.13.2",
+  "declared": "301884",
+  "repaired": "100628",
+  "rules": [
+   {
+    "constraint": "!(\"pattern\")",
+    "file": "src/lib.rs",
+    "message": "needs a nightly toolchain: feature(pattern)",
+    "confirmed_by": {
+     "features": [
+      "logging",
+      "pattern",
+      "perf-dfa",
+      "perf-literal",
+      "perf-onepass",
+      "unicode-age",
+      "unicode-case",
+      "unicode-perl",
+      "unicode-script",
+      "unstable"
+     ],
+     "ok": false,
+     "errors": [
+      "`#![feature]` may not be used on the stable release channel",
+      "implementing the trait `core::str::pattern::Pattern` is not unsafe"
+     ]
+    }
+   }
+  ],
+  "samples": [
+   {
+    "ok": true,
+    "s": 2.009250409901142,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "perf-backtrack",
+     "perf-dfa-full",
+     "perf-inline",
+     "perf-literal",
+     "perf-onepass",
+     "std",
+     "unicode-bool",
+     "unicode-gencat",
+     "unicode-script",
+     "unicode-segment"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.909817504696548,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-backtrack",
+     "perf-cache",
+     "perf-dfa",
+     "perf-onepass",
+     "unicode-bool",
+     "unicode-case",
+     "unicode-perl",
+     "unicode-script",
+     "unicode-segment"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.7852635905146599,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-backtrack",
+     "perf-cache",
+     "perf-dfa",
+     "perf-onepass",
+     "std",
+     "unicode-age",
+     "unicode-script",
+     "unicode-segment",
+     "use_std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.6397195244207978,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-backtrack",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-script",
+     "unicode-segment",
+     "use_std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.9051599549129605,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "perf-backtrack",
+     "perf-dfa",
+     "perf-dfa-full",
+     "perf-inline",
+     "perf-literal",
+     "std",
+     "unicode-age",
+     "unicode-gencat",
+     "unicode-perl"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.8786383755505085,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-dfa",
+     "perf-literal",
+     "perf-onepass",
+     "unicode-bool",
+     "unicode-case",
+     "unicode-perl",
+     "unicode-script"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.4693514397367835,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "perf-literal",
+     "std",
+     "unicode-age",
+     "unicode-gencat",
+     "unicode-perl",
+     "unicode-segment",
+     "use_std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.96145005710423,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-cache",
+     "perf-dfa-full",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-case",
+     "use_std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.080694648437202,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf",
+     "perf-backtrack",
+     "perf-cache",
+     "perf-dfa",
+     "perf-dfa-full",
+     "perf-inline",
+     "perf-literal",
+     "perf-onepass",
+     "unicode-gencat",
+     "unicode-perl",
+     "unicode-script"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.744555695913732,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-cache",
+     "perf-dfa",
+     "perf-onepass",
+     "unicode-case",
+     "unicode-perl"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.2178345853462815,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-dfa",
+     "perf-inline",
+     "perf-literal",
+     "std",
+     "unicode-age",
+     "unicode-gencat",
+     "unicode-perl"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.0704417591914535,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "perf-backtrack",
+     "perf-cache",
+     "perf-dfa",
+     "perf-dfa-full",
+     "perf-literal",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-gencat",
+     "unicode-perl",
+     "use_std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.034891176968813,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-backtrack",
+     "perf-dfa-full",
+     "perf-inline",
+     "unicode-bool",
+     "unicode-gencat",
+     "unicode-perl",
+     "unicode-script",
+     "unicode-segment"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.6731646498665214,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-backtrack",
+     "perf-cache",
+     "perf-dfa",
+     "perf-literal",
+     "unicode-age",
+     "unicode-gencat",
+     "unicode-perl",
+     "unicode-segment"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.9262721920385957,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "logging",
+     "perf-cache",
+     "perf-dfa",
+     "perf-onepass",
+     "std",
+     "unicode-age",
+     "unicode-bool",
+     "unicode-case",
+     "unicode-gencat",
+     "unicode-perl"
+    ]
+   }
+  ]
+ },
+ "uuid": {
+  "final": true,
+  "version": "1.29.3",
+  "declared": "2322432",
+  "repaired": "2322432",
+  "rules": [],
+  "samples": [
+   {
+    "ok": true,
+    "s": 1.0101955095306039,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "borsh",
+     "bytemuck",
+     "default",
+     "fast-rng",
+     "js",
+     "rng",
+     "serde",
+     "sha1",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v6"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9898019274696708,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "bytemuck",
+     "rng",
+     "rng-getrandom",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v6",
+     "v7"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4836495816707611,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "md5",
+     "rng",
+     "rng-rand",
+     "serde",
+     "uuid-rng-internal-lib",
+     "v7"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9652940928936005,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytemuck",
+     "macro-diagnostics",
+     "rng",
+     "rng-getrandom",
+     "rng-rand",
+     "serde",
+     "sha1",
+     "slog",
+     "uuid-rng-internal-lib",
+     "v4",
+     "v6"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4336847737431526,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "borsh",
+     "fast-rng",
+     "macro-diagnostics",
+     "md5",
+     "rng",
+     "serde",
+     "uuid-rng-internal-lib",
+     "v3",
+     "v6",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.47364909388124943,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "borsh",
+     "md5",
+     "rng",
+     "serde",
+     "sha1",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v3",
+     "v7",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.5061038257554173,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "borsh",
+     "bytemuck",
+     "md5",
+     "rng",
+     "rng-rand",
+     "sha1",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v3",
+     "v5",
+     "v6",
+     "v8"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4323477642610669,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "borsh",
+     "rng",
+     "rng-getrandom",
+     "serde",
+     "sha1",
+     "slog",
+     "uuid-rng-internal-lib",
+     "v4",
+     "v6",
+     "v7",
+     "v8",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4044207241386175,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "borsh",
+     "bytemuck",
+     "fast-rng",
+     "macro-diagnostics",
+     "md5",
+     "rng",
+     "rng-rand",
+     "sha1",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v3",
+     "v4",
+     "v6",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.42871797271072865,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "fast-rng",
+     "js",
+     "macro-diagnostics",
+     "rng",
+     "rng-rand",
+     "serde",
+     "sha1",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v4",
+     "v8"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.3969519818201661,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "bytemuck",
+     "fast-rng",
+     "macro-diagnostics",
+     "md5",
+     "rng",
+     "serde",
+     "sha1",
+     "std",
+     "v8",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.0512147592380643,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytemuck",
+     "fast-rng",
+     "js",
+     "macro-diagnostics",
+     "md5",
+     "rng",
+     "rng-rand",
+     "serde",
+     "sha1",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v4",
+     "v5",
+     "v7",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.071778611280024,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "bytemuck",
+     "default",
+     "js",
+     "md5",
+     "rng",
+     "rng-getrandom",
+     "rng-rand",
+     "sha1",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v3",
+     "v4",
+     "v5",
+     "v6",
+     "v8",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.395628553815186,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "borsh",
+     "fast-rng",
+     "js",
+     "macro-diagnostics",
+     "rng",
+     "rng-rand",
+     "sha1",
+     "slog",
+     "std",
+     "uuid-rng-internal-lib",
+     "v1",
+     "v5",
+     "v6",
+     "v7",
+     "v8",
+     "zerocopy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.37403525598347187,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "fast-rng",
+     "js",
+     "rng",
+     "rng-getrandom",
+     "rng-rand",
+     "slog",
+     "uuid-rng-internal-lib",
+     "v4",
+     "v7",
+     "v8",
+     "zerocopy"
+    ]
+   }
+  ]
+ },
+ "chrono": {
+  "final": true,
+  "version": "0.4.45",
+  "declared": "1542144",
+  "repaired": "578304",
+  "rules": [
+   {
+    "constraint": "!(\"dep:rkyv\" & (((\"rkyv-16\") & (\"rkyv\" | \"rkyv-32\"))))",
+    "file": "rkyv-0.7.46/src/macros.rs",
+    "message": "",
+    "via": "rkyv",
+    "optional_dep": true,
+    "dep_alias": "rkyv",
+    "confirmed_by": {
+     "features": [
+      "__internal_bench",
+      "js-sys",
+      "libc",
+      "oldtime",
+      "pure-rust-locales",
+      "rkyv",
+      "rkyv-16",
+      "rkyv-32",
+      "rkyv-64",
+      "rkyv-validation",
+      "serde",
+      "unstable-locales",
+      "wasm-bindgen",
+      "windows-link"
+     ],
+     "ok": false,
+     "errors": [
+      "\"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+      "\"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`."
+     ]
+    }
+   },
+   {
+    "constraint": "!(\"dep:rkyv\" & (((\"rkyv-16\") & (\"rkyv-64\"))))",
+    "file": "rkyv-0.7.46/src/macros.rs",
+    "message": "",
+    "via": "rkyv",
+    "optional_dep": true,
+    "dep_alias": "rkyv",
+    "confirmed_by": {
+     "features": [
+      "__internal_bench",
+      "alloc",
+      "arbitrary",
+      "iana-time-zone",
+      "js-sys",
+      "libc",
+      "pure-rust-locales",
+      "rkyv",
+      "rkyv-16",
+      "rkyv-32",
+      "rkyv-64",
+      "serde",
+      "std",
+      "unstable-locales",
+      "windows-link"
+     ],
+     "ok": false,
+     "errors": [
+      "\"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+      "\"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`."
+     ]
+    }
+   },
+   {
+    "constraint": "!(\"dep:rkyv\" & (((\"rkyv\" | \"rkyv-32\") & (\"rkyv-64\"))))",
+    "file": "rkyv-0.7.46/src/macros.rs",
+    "message": "",
+    "via": "rkyv",
+    "optional_dep": true,
+    "dep_alias": "rkyv",
+    "confirmed_by": {
+     "features": [
+      "__internal_bench",
+      "js-sys",
+      "libc",
+      "oldtime",
+      "pure-rust-locales",
+      "rkyv",
+      "rkyv-16",
+      "rkyv-32",
+      "rkyv-64",
+      "rkyv-validation",
+      "serde",
+      "unstable-locales",
+      "wasm-bindgen",
+      "windows-link"
+     ],
+     "ok": false,
+     "errors": [
+      "\"size_16\" and \"size_32\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`.",
+      "\"size_16\" and \"size_64\" are mutually-exclusive features. You may need to set `default-features = false` or compile with `--no-default-features`."
+     ]
+    }
+   }
+  ],
+  "samples": [
+   {
+    "ok": true,
+    "s": 0.6533500729128718,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "core-error",
+     "iana-time-zone",
+     "libc",
+     "pure-rust-locales",
+     "serde",
+     "unstable-locales"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.968143103644252,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "core-error",
+     "defmt",
+     "iana-time-zone",
+     "js-sys",
+     "libc",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv",
+     "rkyv-32",
+     "rkyv-validation",
+     "serde",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.885171065106988,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "core-error",
+     "defmt",
+     "libc",
+     "pure-rust-locales",
+     "rkyv-64",
+     "serde",
+     "unstable-locales",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.39659236930310726,
+    "errors": [
+     "cannot find attribute `archive` in this scope",
+     "cannot find attribute `archive` in this scope",
+     "cannot find attribute `archive` in this scope",
+     "cannot find attribute `archive` in this scope",
+     "cannot find attribute `archive` in this scope"
+    ],
+    "tail": "in this scope\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chrono-0.4.45/src/datetime/mod.rs:55:41: error: cannot find attribute `archive` in this scope\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chrono-0.4.45/src/time_delta.rs:61:41: error: cannot find attribute `archive` in this scope\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chrono-0.4.45/src/datetime/mod.rs:1850:35: error[E0425]: cannot find type `ArchivedDateTime` in this scope\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chrono-0.4.45/src/datetime/mod.rs:1852:9: error[E0405]: cannot find trait `Archive` in this scope: not found in this scope\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chrono-0.4.45/src/datetime/mod.rs:1853:12: error[E0405]: cannot find trait `Archive` in this scope: not found in this scope\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chrono-0.4.45/src/datetime/mod.rs:1854:34: error[E0405]: cannot find trait `Archive` in this scope: not found in this scope\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chrono-0.4.45/src/datetime/mod.rs:1855:44: error[E0405]: cannot find trait `Archive` in this scope: not found in this scope\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chrono-0.4.45/src/month.rs:41:38: error: cannot determine resolution for the macro `defmt::unreachable`\nerror: could not compile `chrono` (lib) due to 16 previous errors\n",
+    "features": [
+     "alloc",
+     "core-error",
+     "defmt",
+     "js-sys",
+     "rkyv-validation",
+     "std",
+     "wasm-bindgen",
+     "wasmbind",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.7539760302752256,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__internal_bench",
+     "js-sys",
+     "libc",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv-16",
+     "rkyv-validation",
+     "serde",
+     "wasm-bindgen",
+     "wasmbind",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6800152622163296,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "core-error",
+     "iana-time-zone",
+     "libc",
+     "now",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv-16",
+     "serde",
+     "std",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9462081622332335,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "defmt",
+     "iana-time-zone",
+     "js-sys",
+     "now",
+     "pure-rust-locales",
+     "rkyv-64",
+     "rkyv-validation",
+     "std",
+     "unstable-locales",
+     "wasm-bindgen",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7399040516465902,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "arbitrary",
+     "core-error",
+     "iana-time-zone",
+     "js-sys",
+     "libc",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv",
+     "rkyv-32",
+     "serde",
+     "std",
+     "wasm-bindgen",
+     "wasmbind"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.8541309302672744,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "core-error",
+     "iana-time-zone",
+     "now",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv",
+     "rkyv-32",
+     "serde",
+     "std",
+     "unstable-locales"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7544641308486462,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__internal_bench",
+     "iana-time-zone",
+     "pure-rust-locales",
+     "rkyv",
+     "rkyv-32",
+     "serde",
+     "unstable-locales",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.0758744142949581,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__internal_bench",
+     "alloc",
+     "arbitrary",
+     "clock",
+     "core-error",
+     "defmt",
+     "iana-time-zone",
+     "libc",
+     "now",
+     "pure-rust-locales",
+     "rkyv",
+     "rkyv-32",
+     "rkyv-validation",
+     "std",
+     "unstable-locales",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7462370460852981,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "arbitrary",
+     "core-error",
+     "js-sys",
+     "libc",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv",
+     "rkyv-32",
+     "unstable-locales",
+     "wasm-bindgen",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9854904590174556,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "clock",
+     "defmt",
+     "iana-time-zone",
+     "libc",
+     "now",
+     "oldtime",
+     "pure-rust-locales",
+     "rkyv-16",
+     "serde",
+     "std",
+     "unstable-locales",
+     "winapi",
+     "windows-link"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.8962918566539884,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "core-error",
+     "iana-time-zone",
+     "js-sys",
+     "libc",
+     "now",
+     "oldtime",
+     "rkyv",
+     "rkyv-validation",
+     "serde",
+     "std"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9062780598178506,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "arbitrary",
+     "core-error",
+     "defmt",
+     "js-sys",
+     "libc",
+     "pure-rust-locales",
+     "rkyv-32",
+     "serde",
+     "unstable-locales"
+    ]
+   }
+  ]
+ },
+ "clap": {
+  "final": true,
+  "version": "4.6.10",
+  "declared": "599040",
+  "repaired": "304128",
+  "rules": [
+   {
+    "constraint": "!(!((\"std\")))",
+    "file": "clap_builder-4.6.10/src/lib.rs",
+    "message": "`std` feature is currently required to build `clap`",
+    "via": "clap_builder",
+    "optional_dep": false,
+    "dep_alias": "clap_builder",
+    "confirmed_by": {
+     "features": [
+      "cargo",
+      "debug",
+      "deprecated",
+      "derive",
+      "env",
+      "error-context",
+      "string",
+      "suggestions",
+      "unicode",
+      "unstable-markdown",
+      "unstable-styles",
+      "wrap_help"
+     ],
+     "ok": false,
+     "errors": [
+      "`std` feature is currently required to build `clap`",
+      "could not compile `clap_builder` (lib) due to 1 previous error"
+     ]
+    }
+   }
+  ],
+  "samples": [
+   {
+    "ok": true,
+    "s": 0.22098713088780642,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "debug",
+     "deprecated",
+     "derive",
+     "env",
+     "help",
+     "std",
+     "unstable-derive-ui-tests",
+     "unstable-doc",
+     "unstable-markdown",
+     "unstable-v5",
+     "usage",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.34194996301084757,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "cargo",
+     "debug",
+     "deprecated",
+     "derive",
+     "env",
+     "help",
+     "std",
+     "unicode",
+     "unstable-derive-ui-tests",
+     "unstable-doc",
+     "unstable-markdown",
+     "unstable-v5",
+     "usage"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.20221046544611454,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "color",
+     "deprecated",
+     "derive",
+     "error-context",
+     "std",
+     "unicode",
+     "unstable-derive-ui-tests",
+     "unstable-ext"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.22932948265224695,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "debug",
+     "deprecated",
+     "derive",
+     "env",
+     "std",
+     "string",
+     "suggestions",
+     "unstable-derive-ui-tests",
+     "unstable-ext",
+     "unstable-markdown",
+     "unstable-v5",
+     "usage"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.23364554718136787,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "color",
+     "deprecated",
+     "derive",
+     "env",
+     "std",
+     "suggestions",
+     "unicode",
+     "unstable-derive-ui-tests",
+     "unstable-doc",
+     "unstable-markdown",
+     "unstable-styles",
+     "unstable-v5"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.23715287260711193,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "deprecated",
+     "derive",
+     "error-context",
+     "help",
+     "std",
+     "suggestions",
+     "unicode",
+     "unstable-doc",
+     "unstable-ext",
+     "unstable-markdown",
+     "unstable-v5",
+     "usage",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.17574059590697289,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "cargo",
+     "color",
+     "derive",
+     "std",
+     "string"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.23253911267966032,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "color",
+     "derive",
+     "error-context",
+     "std",
+     "suggestions",
+     "unicode",
+     "unstable-styles"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.2529182592406869,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "cargo",
+     "color",
+     "deprecated",
+     "error-context",
+     "help",
+     "std",
+     "unstable-ext",
+     "unstable-v5",
+     "usage",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.22036110889166594,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "cargo",
+     "deprecated",
+     "derive",
+     "std",
+     "unicode",
+     "unstable-derive-ui-tests",
+     "unstable-doc",
+     "unstable-v5",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.23827616777271032,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "cargo",
+     "color",
+     "derive",
+     "error-context",
+     "std",
+     "suggestions",
+     "unicode",
+     "unstable-doc",
+     "unstable-ext",
+     "unstable-styles",
+     "usage"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.30555834621191025,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "color",
+     "debug",
+     "error-context",
+     "std",
+     "string",
+     "suggestions",
+     "unicode",
+     "unstable-derive-ui-tests",
+     "unstable-ext",
+     "unstable-markdown"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.2651455355808139,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "cargo",
+     "debug",
+     "deprecated",
+     "error-context",
+     "help",
+     "std",
+     "string",
+     "unstable-derive-ui-tests",
+     "unstable-styles",
+     "usage"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.27999861631542444,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "color",
+     "debug",
+     "deprecated",
+     "derive",
+     "env",
+     "std",
+     "string",
+     "unstable-ext",
+     "unstable-styles",
+     "unstable-v5",
+     "usage",
+     "wrap_help"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.3282380672171712,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "color",
+     "debug",
+     "deprecated",
+     "derive",
+     "env",
+     "error-context",
+     "std",
+     "unstable-styles",
+     "unstable-v5",
+     "usage",
+     "wrap_help"
+    ]
+   }
+  ]
+ },
+ "tokio": {
+  "final": true,
+  "version": "1.54.1",
+  "declared": "935488",
+  "repaired": "935488",
+  "rules": [],
+  "samples": [
+   {
+    "ok": true,
+    "s": 1.0825110217556357,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "fs",
+     "io-std",
+     "libc",
+     "mio",
+     "rt",
+     "schedule-latency",
+     "socket2",
+     "sync",
+     "taskdump",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.8561487859115005,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "default",
+     "fs",
+     "libc",
+     "schedule-latency",
+     "signal-hook-registry",
+     "sync",
+     "time",
+     "tokio-macros",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.4723831741139293,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "fs",
+     "io-uring",
+     "libc",
+     "mio",
+     "net",
+     "signal-hook-registry",
+     "socket2",
+     "taskdump",
+     "tokio-macros",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7407756503671408,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "io-std",
+     "io-uring",
+     "libc",
+     "mio",
+     "parking_lot",
+     "sync",
+     "time",
+     "tokio-macros"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.2148367064073682,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "fs",
+     "io-std",
+     "libc",
+     "mio",
+     "parking_lot",
+     "rt",
+     "signal-hook-registry",
+     "sync",
+     "time",
+     "tokio-macros",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.5280248457565904,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "io-std",
+     "io-uring",
+     "io-util",
+     "libc",
+     "macros",
+     "mio",
+     "parking_lot",
+     "process",
+     "rt",
+     "signal",
+     "signal-hook-registry",
+     "taskdump",
+     "time",
+     "tokio-macros",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.49989340640604496,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "default",
+     "fs",
+     "io-uring",
+     "libc",
+     "macros",
+     "mio",
+     "schedule-latency",
+     "tokio-macros"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.184720203280449,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "default",
+     "io-std",
+     "libc",
+     "macros",
+     "parking_lot",
+     "rt",
+     "schedule-latency",
+     "signal-hook-registry",
+     "sync",
+     "time",
+     "tokio-macros",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9881918663159013,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "fs",
+     "rt",
+     "rt-multi-thread",
+     "socket2",
+     "tokio-macros",
+     "tracing",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.7356719551607966,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "fs",
+     "io-util",
+     "mio",
+     "rt",
+     "rt-multi-thread",
+     "schedule-latency",
+     "signal-hook-registry",
+     "socket2",
+     "sync",
+     "taskdump",
+     "time",
+     "tokio-macros",
+     "tracing",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4542815266177058,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "libc",
+     "schedule-latency",
+     "socket2",
+     "time",
+     "tokio-macros",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7358087571337819,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "io-std",
+     "io-uring",
+     "libc",
+     "mio",
+     "socket2",
+     "sync",
+     "taskdump",
+     "time",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.559440809302032,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "default",
+     "io-std",
+     "io-util",
+     "parking_lot",
+     "rt",
+     "rt-multi-thread",
+     "schedule-latency",
+     "socket2",
+     "sync",
+     "tokio-macros",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7554314993321896,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bytes",
+     "mio",
+     "schedule-latency",
+     "sync",
+     "taskdump",
+     "windows-sys"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.2820553965866566,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "fs",
+     "io-std",
+     "libc",
+     "parking_lot",
+     "rt",
+     "schedule-latency",
+     "socket2",
+     "sync",
+     "test-util",
+     "time",
+     "tokio-macros",
+     "tracing",
+     "windows-sys"
+    ]
+   }
+  ]
+ },
+ "tracing-subscriber": {
+  "final": true,
+  "version": "0.3.23",
+  "declared": "957432",
+  "repaired": "957432",
+  "rules": [],
+  "samples": [
+   {
+    "ok": true,
+    "s": 0.8521568262949586,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chrono",
+     "parking_lot",
+     "serde",
+     "sharded-slab",
+     "tracing-log",
+     "tracing-serde",
+     "valuable",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.8579318644478917,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "nu-ansi-term",
+     "once_cell",
+     "regex",
+     "sharded-slab",
+     "smallvec",
+     "std",
+     "thread_local",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.2777626970782876,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "chrono",
+     "matchers",
+     "thread_local",
+     "time",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.8711821744218469,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "local-time",
+     "matchers",
+     "nu-ansi-term",
+     "parking_lot",
+     "serde",
+     "smallvec",
+     "std",
+     "thread_local",
+     "time",
+     "tracing",
+     "tracing-log"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.32207572367042303,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "local-time",
+     "parking_lot",
+     "serde_json",
+     "std",
+     "thread_local",
+     "time",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.8453527530655265,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "matchers",
+     "nu-ansi-term",
+     "regex",
+     "serde",
+     "serde_json",
+     "std",
+     "tracing-serde",
+     "valuable",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.29404096491634846,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "local-time",
+     "nu-ansi-term",
+     "parking_lot",
+     "smallvec",
+     "time",
+     "tracing",
+     "tracing-log",
+     "tracing-serde",
+     "valuable-serde"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.21574879810214043,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "matchers",
+     "once_cell",
+     "parking_lot",
+     "smallvec",
+     "tracing",
+     "tracing-serde",
+     "valuable-serde"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.3492938317358494,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "nu-ansi-term",
+     "parking_lot",
+     "serde",
+     "serde_json",
+     "sharded-slab",
+     "smallvec",
+     "std",
+     "tracing"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.3616011505946517,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "json",
+     "matchers",
+     "once_cell",
+     "parking_lot",
+     "regex",
+     "serde",
+     "serde_json",
+     "smallvec",
+     "std",
+     "thread_local",
+     "tracing",
+     "tracing-log",
+     "tracing-serde",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.2248812671750784,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "local-time",
+     "matchers",
+     "parking_lot",
+     "regex",
+     "serde",
+     "smallvec",
+     "std",
+     "time",
+     "tracing-log",
+     "tracing-serde",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.2531952755525708,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "json",
+     "nu-ansi-term",
+     "serde",
+     "serde_json",
+     "smallvec",
+     "std",
+     "tracing-log",
+     "tracing-serde",
+     "valuable_crate"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.3156143529340625,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "local-time",
+     "nu-ansi-term",
+     "once_cell",
+     "sharded-slab",
+     "thread_local",
+     "time",
+     "tracing",
+     "tracing-log",
+     "valuable-serde"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.26314636692404747,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "matchers",
+     "once_cell",
+     "parking_lot",
+     "regex",
+     "serde_json",
+     "sharded-slab",
+     "smallvec",
+     "std",
+     "time",
+     "tracing",
+     "tracing-serde",
+     "valuable-serde"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.33130941819399595,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "alloc",
+     "chrono",
+     "matchers",
+     "regex",
+     "sharded-slab",
+     "std",
+     "time",
+     "tracing",
+     "tracing-log",
+     "tracing-serde",
+     "valuable-serde",
+     "valuable_crate"
+    ]
+   }
+  ]
+ },
+ "image": {
+  "final": true,
+  "version": "0.25.10",
+  "declared": "1310816",
+  "repaired": "1310816",
+  "rules": [],
+  "samples": [
+   {
+    "ok": false,
+    "s": 2.4592513758689165,
+    "errors": [
+     "failed to run custom build command for `rav1e v0.8.1`",
+     "Unable to run nasm: No such file or directory (os error 2)"
+    ],
+    "tail": "error: failed to run custom build command for `rav1e v0.8.1`\n\nCaused by:\n  process didn't exit successfully: `/tmp/claude-1000/s/819507565106/scratchpad/cargo-target/debug/build/rav1e-f769a043a4209371/build-script-build` (exit status: 101)\n  --- stdout\n  cargo:rustc-cfg=nasm_x86_64\n\n  --- stderr\n\n  thread 'main' (2447024) panicked at /home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rav1e-0.8.1/build.rs:144:9:\n  NASM build failed. Make sure you have nasm installed or disable the \"asm\" feature.\n  You can get NASM from https://nasm.us or your system's package manager.\n\n  error: Unable to run nasm: No such file or directory (os error 2)\n  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+    "features": [
+     "avif",
+     "avif-native",
+     "bmp",
+     "dds",
+     "ff",
+     "hdr",
+     "ico",
+     "nasm",
+     "png",
+     "rayon",
+     "serde",
+     "tiff"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.9234115425497293,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif",
+     "benchmarks",
+     "color_quant",
+     "dds",
+     "exr",
+     "gif",
+     "hdr",
+     "pnm",
+     "serde",
+     "tga",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.709643170237541,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif-native",
+     "benchmarks",
+     "bmp",
+     "color_quant",
+     "dds",
+     "exr",
+     "jpeg",
+     "png",
+     "qoi",
+     "serde",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.40203049406409264,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif",
+     "benchmarks",
+     "bmp",
+     "color_quant",
+     "exr",
+     "gif",
+     "jpeg",
+     "qoi",
+     "rayon",
+     "serde",
+     "tga",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.6422264017164707,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif-native",
+     "benchmarks",
+     "color_quant",
+     "dds",
+     "ff",
+     "hdr",
+     "jpeg",
+     "nasm",
+     "qoi",
+     "serde",
+     "tga",
+     "tiff",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.18679510336369276,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "benchmarks",
+     "bmp",
+     "dds",
+     "hdr",
+     "qoi",
+     "serde",
+     "tiff"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.0078534446656704,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif-native",
+     "color_quant",
+     "exr",
+     "hdr",
+     "jpeg",
+     "pnm",
+     "rayon",
+     "serde",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.30222862027585506,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif-native",
+     "benchmarks",
+     "bmp",
+     "color_quant",
+     "dds",
+     "exr",
+     "ff",
+     "gif",
+     "jpeg",
+     "nasm",
+     "pnm",
+     "rayon",
+     "tga",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7236902937293053,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "benchmarks",
+     "bmp",
+     "color_quant",
+     "dds",
+     "gif",
+     "hdr",
+     "ico",
+     "png",
+     "qoi",
+     "serde"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.25004951376467943,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "avif-native",
+     "benchmarks",
+     "dds",
+     "gif",
+     "hdr",
+     "webp"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.412969583645463,
+    "errors": [
+     "failed to run custom build command for `rav1e v0.8.1`",
+     "Unable to run nasm: No such file or directory (os error 2)"
+    ],
+    "tail": "error: failed to run custom build command for `rav1e v0.8.1`\n\nCaused by:\n  process didn't exit successfully: `/tmp/claude-1000/s/819507565106/scratchpad/cargo-target/debug/build/rav1e-732dcb4c5f6a5a14/build-script-build` (exit status: 101)\n  --- stdout\n  cargo:rustc-cfg=nasm_x86_64\n\n  --- stderr\n\n  thread 'main' (2447224) panicked at /home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rav1e-0.8.1/build.rs:144:9:\n  NASM build failed. Make sure you have nasm installed or disable the \"asm\" feature.\n  You can get NASM from https://nasm.us or your system's package manager.\n\n  error: Unable to run nasm: No such file or directory (os error 2)\n  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+    "features": [
+     "avif",
+     "avif-native",
+     "benchmarks",
+     "bmp",
+     "color_quant",
+     "dds",
+     "exr",
+     "hdr",
+     "ico",
+     "jpeg",
+     "nasm",
+     "png",
+     "pnm",
+     "qoi",
+     "serde"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 0.29597374703735113,
+    "errors": [
+     "failed to run custom build command for `rav1e v0.8.1`",
+     "Unable to run nasm: No such file or directory (os error 2)"
+    ],
+    "tail": "error: failed to run custom build command for `rav1e v0.8.1`\n\nCaused by:\n  process didn't exit successfully: `/tmp/claude-1000/s/819507565106/scratchpad/cargo-target/debug/build/rav1e-732dcb4c5f6a5a14/build-script-build` (exit status: 101)\n  --- stdout\n  cargo:rustc-cfg=nasm_x86_64\n\n  --- stderr\n\n  thread 'main' (2447260) panicked at /home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rav1e-0.8.1/build.rs:144:9:\n  NASM build failed. Make sure you have nasm installed or disable the \"asm\" feature.\n  You can get NASM from https://nasm.us or your system's package manager.\n\n  error: Unable to run nasm: No such file or directory (os error 2)\n  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+    "features": [
+     "avif",
+     "color_quant",
+     "dds",
+     "gif",
+     "hdr",
+     "nasm",
+     "pnm",
+     "qoi",
+     "tga",
+     "tiff"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.37325090263038874,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "bmp",
+     "color_quant",
+     "dds",
+     "exr",
+     "ff",
+     "gif",
+     "hdr",
+     "jpeg",
+     "nasm",
+     "pnm",
+     "rayon",
+     "tga"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.4255346907302737,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "benchmarks",
+     "bmp",
+     "color_quant",
+     "dds",
+     "exr",
+     "hdr",
+     "jpeg",
+     "nasm",
+     "pnm",
+     "qoi",
+     "rayon",
+     "serde",
+     "tga",
+     "tiff",
+     "webp"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.1923460178077221,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "benchmarks",
+     "bmp",
+     "dds",
+     "exr",
+     "hdr",
+     "pnm",
+     "serde",
+     "tga",
+     "tiff",
+     "webp"
+    ]
+   }
+  ]
+ },
+ "reqwest": {
+  "final": true,
+  "version": "0.13.5",
+  "declared": "21168128",
+  "repaired": "15040512",
+  "rules": [
+   {
+    "constraint": "!(\"http3\")",
+    "file": "src/lib.rs",
+    "message": "",
+    "confirmed_by": {
+     "features": [
+      "__native-tls",
+      "__rustls",
+      "__rustls-aws-lc-rs",
+      "__tls",
+      "brotli",
+      "charset",
+      "cookies",
+      "default-tls",
+      "gzip",
+      "http3",
+      "native-tls-no-alpn",
+      "native-tls-vendored-no-alpn",
+      "rustls",
+      "rustls-no-provider",
+      "socks",
+      "stream"
+     ],
+     "ok": false,
+     "errors": [
+      "The `http3` feature is unstable, and requires the `RUSTFLAGS='--cfg reqwest_unstable'` environment variable to be set.",
+      "could not compile `reqwest` (lib) due to 1 previous error"
+     ]
+    }
+   }
+  ],
+  "samples": [
+   {
+    "ok": true,
+    "s": 1.8473305376246572,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "blocking",
+     "default-tls",
+     "deflate",
+     "form",
+     "gzip",
+     "json",
+     "native-tls-no-alpn",
+     "query",
+     "rustls",
+     "rustls-no-provider"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.54283451102674,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "brotli",
+     "charset",
+     "cookies",
+     "deflate",
+     "gzip",
+     "hickory-dns",
+     "json",
+     "multipart",
+     "native-tls-vendored",
+     "native-tls-vendored-no-alpn",
+     "query",
+     "rustls",
+     "stream"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.3304081726819277,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__tls",
+     "blocking",
+     "charset",
+     "deflate",
+     "form",
+     "gzip",
+     "hickory-dns",
+     "http2",
+     "json",
+     "native-tls-no-alpn",
+     "native-tls-vendored-no-alpn",
+     "system-proxy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6815336514264345,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "brotli",
+     "cookies",
+     "default-tls",
+     "gzip",
+     "hickory-dns",
+     "json",
+     "query",
+     "rustls",
+     "socks",
+     "zstd"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7215820737183094,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__rustls",
+     "__tls",
+     "brotli",
+     "charset",
+     "hickory-dns",
+     "http2",
+     "native-tls-vendored-no-alpn",
+     "rustls-no-provider",
+     "system-proxy",
+     "zstd"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7010124307125807,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__tls",
+     "blocking",
+     "charset",
+     "cookies",
+     "gzip",
+     "http2",
+     "json",
+     "multipart",
+     "native-tls-no-alpn",
+     "query",
+     "socks",
+     "stream"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6980304634198546,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "blocking",
+     "brotli",
+     "charset",
+     "default-tls",
+     "form",
+     "hickory-dns",
+     "http2",
+     "native-tls",
+     "native-tls-vendored-no-alpn",
+     "query",
+     "rustls",
+     "rustls-no-provider",
+     "stream",
+     "system-proxy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6024970719590783,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "charset",
+     "deflate",
+     "form",
+     "http2",
+     "multipart",
+     "native-tls-vendored",
+     "native-tls-vendored-no-alpn",
+     "rustls",
+     "rustls-no-provider",
+     "stream"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.281466736458242,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "blocking",
+     "brotli",
+     "charset",
+     "form",
+     "http2",
+     "json",
+     "native-tls",
+     "native-tls-no-alpn",
+     "native-tls-vendored-no-alpn",
+     "query",
+     "rustls",
+     "rustls-no-provider",
+     "socks",
+     "system-proxy"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.8171036103740335,
+    "errors": [
+     "failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`",
+     "failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`",
+     "could not compile `reqwest` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.13.5/src/async_impl/client.rs:759:29: error[E0433]: failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.13.5/src/async_impl/client.rs:767:33: error[E0433]: failed to resolve: use of unresolved module or unlinked crate `rustls_platform_verifier`: use of unresolved module or unlinked crate `rustls_platform_verifier`\nerror: could not compile `reqwest` (lib) due to 2 previous errors\n",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "blocking",
+     "cookies",
+     "form",
+     "http2",
+     "multipart",
+     "socks",
+     "stream"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.602284038439393,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__tls",
+     "charset",
+     "deflate",
+     "form",
+     "gzip",
+     "http2",
+     "json",
+     "native-tls",
+     "native-tls-no-alpn",
+     "stream",
+     "system-proxy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.5232764445245266,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "charset",
+     "deflate",
+     "gzip",
+     "hickory-dns",
+     "http2",
+     "json",
+     "multipart",
+     "native-tls-no-alpn",
+     "rustls",
+     "socks",
+     "zstd"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6980682369321585,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__rustls",
+     "__tls",
+     "blocking",
+     "brotli",
+     "deflate",
+     "json",
+     "multipart",
+     "native-tls-vendored-no-alpn",
+     "rustls-no-provider",
+     "socks",
+     "stream",
+     "system-proxy"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7293988354504108,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "blocking",
+     "charset",
+     "cookies",
+     "form",
+     "gzip",
+     "native-tls-vendored-no-alpn",
+     "query",
+     "rustls",
+     "rustls-no-provider",
+     "stream",
+     "zstd"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.688941977918148,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "__native-tls",
+     "__native-tls-alpn",
+     "__rustls",
+     "__rustls-aws-lc-rs",
+     "__tls",
+     "brotli",
+     "charset",
+     "deflate",
+     "gzip",
+     "multipart",
+     "native-tls-vendored",
+     "native-tls-vendored-no-alpn",
+     "rustls",
+     "rustls-no-provider",
+     "stream",
+     "system-proxy",
+     "zstd"
+    ]
+   }
+  ]
+ },
+ "sqlx": {
+  "final": true,
+  "version": "0.9.1",
+  "declared": "1452776435712",
+  "repaired": "1048963903488",
+  "rules": [
+   {
+    "constraint": "!((\"sqlite-preupdate-hook\" & !((\"sqlite\" | \"sqlite-unbundled\"))))",
+    "file": "src/lib.rs",
+    "message": "sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled",
+    "confirmed_by": {
+     "features": [
+      "_rt-async-global-executor",
+      "_rt-async-std",
+      "_rt-smol",
+      "_rt-tokio",
+      "_sqlite",
+      "bigdecimal",
+      "bit-vec",
+      "bstr",
+      "derive",
+      "ipnet",
+      "mac_address",
+      "migrate",
+      "mysql",
+      "runtime-smol",
+      "runtime-tokio",
+      "sqlite-bundled",
+      "sqlite-deserialize",
+      "sqlite-load-extension",
+      "sqlite-preupdate-hook",
+      "sqlite-unlock-notify",
+      "sqlx-macros",
+      "sqlx-mysql",
+      "sqlx-postgres",
+      "sqlx-sqlite",
+      "time",
+      "tls-native-tls",
+      "tls-none",
+      "tls-rustls",
+      "tls-rustls-aws-lc-rs",
+      "tls-rustls-ring",
+      "tls-rustls-ring-webpki",
+      "uuid"
+     ],
+     "ok": false,
+     "errors": [
+      "sqlite-preupdate-hook requires either 'sqlite' or 'sqlite-unbundled' to be enabled",
+      "could not compile `sqlx` (lib) due to 1 previous error"
+     ]
+    }
+   }
+  ],
+  "samples": [
+   {
+    "ok": true,
+    "s": 1.2708498938009143,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bstr",
+     "ipnet",
+     "json",
+     "mac_address",
+     "migrate",
+     "postgres",
+     "regexp",
+     "runtime-smol",
+     "runtime-tokio",
+     "sqlite",
+     "sqlite-bundled",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlite-unlock-notify",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "tls-rustls",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 2.0169498613104224,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bit-vec",
+     "bstr",
+     "migrate",
+     "mysql",
+     "mysql-rsa",
+     "regexp",
+     "runtime-async-global-executor",
+     "runtime-async-std",
+     "sqlite-bundled",
+     "sqlite-deserialize",
+     "sqlite-unbundled",
+     "sqlx-mysql",
+     "sqlx-sqlite",
+     "time",
+     "tls-none",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 3.180838436819613,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bstr",
+     "chrono",
+     "derive",
+     "ipnet",
+     "json",
+     "migrate",
+     "runtime-async-global-executor",
+     "runtime-async-std",
+     "runtime-smol",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlite-bundled",
+     "sqlite-load-extension",
+     "sqlite-unbundled",
+     "sqlx-macros",
+     "sqlx-sqlite",
+     "time",
+     "tls-none",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.4603529963642359,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_sqlite",
+     "any",
+     "bit-vec",
+     "derive",
+     "json",
+     "migrate",
+     "runtime-async-global-executor",
+     "runtime-async-std",
+     "rust_decimal",
+     "sqlite-bundled",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlite-unbundled",
+     "sqlx-macros",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "tls-native-tls",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": false,
+    "s": 1.9983277134597301,
+    "errors": [
+     "unresolved imports `sqlx_sqlite`, `sqlx_sqlite`: use of unresolved module or unlinked crate `sqlx_sqlite`, no external crate `sqlx_sqlite`",
+     "failed to resolve: use of unresolved module or unlinked crate `sqlx_sqlite`: use of unresolved module or unlinked crate `sqlx_sqlite`",
+     "could not compile `sqlx` (lib) due to 2 previous errors"
+    ],
+    "tail": "/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlx-0.9.1/src/lib.rs:64:9: error[E0432]: unresolved imports `sqlx_sqlite`, `sqlx_sqlite`: use of unresolved module or unlinked crate `sqlx_sqlite`, no external crate `sqlx_sqlite`\n/home/juanma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlx-0.9.1/src/any/mod.rs:45:13: error[E0433]: failed to resolve: use of unresolved module or unlinked crate `sqlx_sqlite`: use of unresolved module or unlinked crate `sqlx_sqlite`\nerror: could not compile `sqlx` (lib) due to 2 previous errors\n",
+    "features": [
+     "_rt-async-std",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bstr",
+     "chrono",
+     "derive",
+     "ipnet",
+     "ipnetwork",
+     "migrate",
+     "mysql",
+     "mysql-rsa",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "time",
+     "tls-native-tls",
+     "tls-none",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.3797342870384455,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-std",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bigdecimal",
+     "bit-vec",
+     "bstr",
+     "chrono",
+     "default",
+     "derive",
+     "json",
+     "mac_address",
+     "macros",
+     "migrate",
+     "postgres",
+     "regexp",
+     "runtime-smol",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlite-bundled",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlite-unbundled",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "time",
+     "tls-none",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring-native-roots"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7544575072824955,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-std",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bigdecimal",
+     "chrono",
+     "derive",
+     "ipnet",
+     "json",
+     "macros",
+     "mysql",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-sqlite",
+     "tls-none",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki",
+     "uuid"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6269247187301517,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-smol",
+     "_sqlite",
+     "any",
+     "bstr",
+     "default",
+     "derive",
+     "ipnetwork",
+     "json",
+     "macros",
+     "migrate",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlite-unbundled",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "tls-native-tls",
+     "tls-none",
+     "tls-rustls-ring",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.2818501498550177,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-smol",
+     "any",
+     "bigdecimal",
+     "bit-vec",
+     "bstr",
+     "default",
+     "derive",
+     "json",
+     "macros",
+     "migrate",
+     "postgres",
+     "runtime-smol",
+     "rust_decimal",
+     "sqlx-macros",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "time",
+     "tls-native-tls",
+     "tls-rustls-ring",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.677323468029499,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "any",
+     "bigdecimal",
+     "bit-vec",
+     "migrate",
+     "sqlite-unbundled",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "time",
+     "tls-rustls",
+     "tls-rustls-ring",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.6996902255341411,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-smol",
+     "_sqlite",
+     "any",
+     "bit-vec",
+     "chrono",
+     "derive",
+     "json",
+     "migrate",
+     "mysql",
+     "regexp",
+     "rust_decimal",
+     "sqlite-load-extension",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "time",
+     "tls-native-tls",
+     "tls-none",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.4481475809589028,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-smol",
+     "_rt-tokio",
+     "_sqlite",
+     "bigdecimal",
+     "bit-vec",
+     "chrono",
+     "derive",
+     "ipnet",
+     "json",
+     "migrate",
+     "regexp",
+     "runtime-async-global-executor",
+     "runtime-smol",
+     "runtime-tokio",
+     "rust_decimal",
+     "sqlite-bundled",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlite-unbundled",
+     "sqlx-macros",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "time",
+     "tls-none",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring-native-roots",
+     "uuid"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.3950073402374983,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_rt-async-std",
+     "_rt-tokio",
+     "_sqlite",
+     "bit-vec",
+     "derive",
+     "ipnetwork",
+     "json",
+     "macros",
+     "migrate",
+     "regexp",
+     "rust_decimal",
+     "sqlite-bundled",
+     "sqlite-preupdate-hook",
+     "sqlite-unbundled",
+     "sqlite-unlock-notify",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "tls-native-tls",
+     "tls-none",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-aws-lc-rs-native-roots",
+     "tls-rustls-ring",
+     "tls-rustls-ring-native-roots",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 0.7560284687206149,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_sqlite",
+     "bigdecimal",
+     "bit-vec",
+     "mac_address",
+     "mysql",
+     "mysql-rsa",
+     "postgres",
+     "regexp",
+     "rust_decimal",
+     "sqlite",
+     "sqlite-bundled",
+     "sqlite-deserialize",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlite-unbundled",
+     "sqlite-unlock-notify",
+     "sqlx-mysql",
+     "sqlx-postgres",
+     "sqlx-sqlite",
+     "sqlx-toml",
+     "time",
+     "tls-none",
+     "tls-rustls-aws-lc-rs",
+     "tls-rustls-ring",
+     "tls-rustls-ring-webpki"
+    ]
+   },
+   {
+    "ok": true,
+    "s": 1.2449550842866302,
+    "errors": [],
+    "tail": "",
+    "features": [
+     "_rt-async-global-executor",
+     "_sqlite",
+     "any",
+     "bit-vec",
+     "default",
+     "derive",
+     "json",
+     "macros",
+     "migrate",
+     "rust_decimal",
+     "sqlite-bundled",
+     "sqlite-load-extension",
+     "sqlite-preupdate-hook",
+     "sqlite-unbundled",
+     "sqlx-macros",
+     "sqlx-mysql",
+     "sqlx-sqlite",
+     "tls-native-tls"
+    ]
+   }
+  ]
+ }
+}

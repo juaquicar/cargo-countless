@@ -1,0 +1,107 @@
+[
+ {
+  "crate": "serde_json",
+  "version": "1.0.157",
+  "features": 9,
+  "selections_log2": 9,
+  "builds": "240"
+ },
+ {
+  "crate": "rand",
+  "version": "0.10.5",
+  "features": 11,
+  "selections_log2": 11,
+  "builds": "448"
+ },
+ {
+  "crate": "hyper",
+  "version": "1.13.1",
+  "features": 11,
+  "selections_log2": 11,
+  "builds": "1088"
+ },
+ {
+  "crate": "axum",
+  "version": "0.8.9",
+  "features": 16,
+  "selections_log2": 16,
+  "builds": "16448"
+ },
+ {
+  "crate": "regex",
+  "version": "1.13.2",
+  "features": 22,
+  "selections_log2": 22,
+  "builds": "301884"
+ },
+ {
+  "crate": "uuid",
+  "version": "1.29.3",
+  "features": 24,
+  "selections_log2": 24,
+  "builds": "2322432"
+ },
+ {
+  "crate": "chrono",
+  "version": "0.4.45",
+  "features": 25,
+  "selections_log2": 25,
+  "builds": "1542144"
+ },
+ {
+  "crate": "clap",
+  "version": "4.6.10",
+  "features": 21,
+  "selections_log2": 21,
+  "builds": "599040"
+ },
+ {
+  "crate": "tokio",
+  "version": "1.54.1",
+  "features": 26,
+  "selections_log2": 26,
+  "builds": "935488"
+ },
+ {
+  "crate": "tracing-subscriber",
+  "version": "0.3.23",
+  "features": 27,
+  "selections_log2": 27,
+  "builds": "957432"
+ },
+ {
+  "crate": "image",
+  "version": "0.25.10",
+  "features": 23,
+  "selections_log2": 23,
+  "builds": "1310816"
+ },
+ {
+  "crate": "reqwest",
+  "version": "0.13.5",
+  "features": 30,
+  "selections_log2": 30,
+  "builds": "21168128"
+ },
+ {
+  "crate": "sqlx",
+  "version": "0.9.1",
+  "features": 52,
+  "selections_log2": 52,
+  "builds": "1452776435712"
+ },
+ {
+  "crate": "polars",
+  "version": "0.55.2",
+  "features": 162,
+  "selections_log2": 162,
+  "builds": "13950851437969216051718642182150416639197184"
+ },
+ {
+  "crate": "bevy",
+  "version": "0.20.1",
+  "features": 177,
+  "selections_log2": 177,
+  "builds": "33550893646671637324090553295586743336629698560"
+ }
+]
