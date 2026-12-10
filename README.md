@@ -14,7 +14,7 @@ implicit optional-dependency features) into UVL, then uses
   **repair** the model;
 - **diff** two versions semantically: builds lost and gained, counted exactly.
 
-The dossier (Spanish) with the analysis and results is in `dossier/` (`DOSSIER_final.md`,
+**Dossier (Spanish): https://juaquicar.github.io/cargo-countless/dossier/dossier.html** — sources in `dossier/` (`DOSSIER_final.md`,
 `dossier.html`).
 
 ```sh
