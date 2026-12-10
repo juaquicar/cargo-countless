@@ -147,4 +147,5 @@ Las capturas y los vídeos se generan a partir de los resultados con `tools/medi
 
 ## Licencia
 
-AGPL-3.0-or-later, como [countless](https://github.com/juaquicar/countless), sobre el que se construye.
+A elección del usuario, [Apache License 2.0](LICENSE-APACHE) o [MIT](LICENSE-MIT), como
+[countless](https://github.com/juaquicar/countless), sobre el que se construye.

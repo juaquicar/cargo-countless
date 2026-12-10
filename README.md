@@ -147,4 +147,5 @@ Screenshots and videos are generated from the results by `tools/media`
 
 ## License
 
-AGPL-3.0-or-later, like [countless](https://github.com/juaquicar/countless), which it builds on.
+Licensed under either of [Apache License 2.0](LICENSE-APACHE) or [MIT](LICENSE-MIT), at your
+option, like [countless](https://github.com/juaquicar/countless), which it builds on.
