@@ -49,7 +49,7 @@ Hemos revisado el ecosistema UVL/flamapy (lenguaje, parsers, flamapy y sus plugi
 
 ## 3. Qué hemos construido
 
-**CLI en Rust** (`cargo install --git https://github.com/juaquicar/cargo-countless`): subcomando `cargo countless` sobre el núcleo de countless, para el paquete local (vía `cargo metadata`) o cualquier crate de crates.io. Comandos `count`, `uvl`, `matrix` (con `--format github` para `$GITHUB_OUTPUT`), `mine` (con `--confirm`), `check` (estimación con intervalo de Wilson), `diff` e `history`; `--repair` añade las reglas extraídas del crate y de sus dependencias. Da los mismos conteos y las mismas reglas que el prototipo en los 15 crates de `results/`.
+**CLI en Rust** (`cargo install cargo-countless`): subcomando `cargo countless` sobre el núcleo de countless, para el paquete local (vía `cargo metadata`) o cualquier crate de crates.io. Comandos `count`, `uvl`, `matrix` (con `--format github` para `$GITHUB_OUTPUT`), `mine` (con `--confirm`), `check` (estimación con intervalo de Wilson), `diff` e `history`; `--repair` añade las reglas extraídas del crate y de sus dependencias. Da los mismos conteos y las mismas reglas que el prototipo en los 15 crates de `results/`.
 
 **Prototipo de investigación** (Python sobre countless), con el que se hicieron los experimentos:
 
@@ -233,7 +233,7 @@ La cifra es menor que el 33 % de 4.2 porque aquellos 13 crates se eligieron por 
 
 - **Hecho (10/12/2026):** CLI en Rust (`cargo countless`), pánico de countless arreglado, revisión de los 6 fallos restantes (un bug real reportado en chrono).
 - **Hecho:** 4.2 a escala intermedia (sección 4.5). Siguiente: cerrar los huecos de extracción que ha localizado (features solo de nightly y features excluyentes). La escala completa (1.000 crates, 200 muestras) son unas 200 horas de compilación a 3,6 s por build: necesita una máquina dedicada.
-- **Pendiente de decidir:** publicar el crate en crates.io (exige publicar antes `countless-core`).
+- **Hecho:** publicado en crates.io (`cargo install cargo-countless`), con `countless-core` 0.2.0; licencia MIT o Apache-2.0.
 - **Mes 2:** escribir el artículo (MSR 2027 / VaMoS) y contactar con los autores de cargo-feature-analyzer y con los mantenedores de cargo-hack y cargo-semver-checks.
 
 ## Anexo: fuentes

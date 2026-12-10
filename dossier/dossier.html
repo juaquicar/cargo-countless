@@ -112,7 +112,7 @@
 <li>En Cargo no se pueden declarar features mutuamente excluyentes. Se pide desde hace años (cargo#2980) y por eso las restricciones acaban en <code>compile_error!</code>.</li>
 </ul>
 <h2>3. Qué hemos construido</h2>
-<p><strong>CLI en Rust</strong> (<code>cargo install --git https://github.com/juaquicar/cargo-countless</code>): subcomando <code>cargo countless</code> sobre el núcleo de countless, para el paquete local (vía <code>cargo metadata</code>) o cualquier crate de crates.io. Comandos <code>count</code>, <code>uvl</code>, <code>matrix</code> (con <code>--format github</code> para <code>$GITHUB_OUTPUT</code>), <code>mine</code> (con <code>--confirm</code>), <code>check</code> (estimación con intervalo de Wilson), <code>diff</code> e <code>history</code>; <code>--repair</code> añade las reglas extraídas del crate y de sus dependencias. Da los mismos conteos y las mismas reglas que el prototipo en los 15 crates de <code>results/</code>.</p>
+<p><strong>CLI en Rust</strong> (<code>cargo install cargo-countless</code>): subcomando <code>cargo countless</code> sobre el núcleo de countless, para el paquete local (vía <code>cargo metadata</code>) o cualquier crate de crates.io. Comandos <code>count</code>, <code>uvl</code>, <code>matrix</code> (con <code>--format github</code> para <code>$GITHUB_OUTPUT</code>), <code>mine</code> (con <code>--confirm</code>), <code>check</code> (estimación con intervalo de Wilson), <code>diff</code> e <code>history</code>; <code>--repair</code> añade las reglas extraídas del crate y de sus dependencias. Da los mismos conteos y las mismas reglas que el prototipo en los 15 crates de <code>results/</code>.</p>
 <p><strong>Prototipo de investigación</strong> (Python sobre countless), con el que se hicieron los experimentos:</p>
 <div class="scroll"><table>
 <thead>
@@ -589,7 +589,7 @@
 <ul>
 <li><strong>Hecho (10/12/2026):</strong> CLI en Rust (<code>cargo countless</code>), pánico de countless arreglado, revisión de los 6 fallos restantes (un bug real reportado en chrono).</li>
 <li><strong>Hecho:</strong> 4.2 a escala intermedia (sección 4.5). Siguiente: cerrar los huecos de extracción que ha localizado (features solo de nightly y features excluyentes). La escala completa (1.000 crates, 200 muestras) son unas 200 horas de compilación a 3,6 s por build: necesita una máquina dedicada.</li>
-<li><strong>Pendiente de decidir:</strong> publicar el crate en crates.io (exige publicar antes <code>countless-core</code>).</li>
+<li><strong>Hecho:</strong> publicado en crates.io (<code>cargo install cargo-countless</code>), con <code>countless-core</code> 0.2.0; licencia MIT o Apache-2.0.</li>
 <li><strong>Mes 2:</strong> escribir el artículo (MSR 2027 / VaMoS) y contactar con los autores de cargo-feature-analyzer y con los mantenedores de cargo-hack y cargo-semver-checks.</li>
 </ul>
 <h2>Anexo: fuentes</h2>

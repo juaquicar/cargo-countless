@@ -70,7 +70,7 @@ declarado queda contada exactamente (hyper: 25 %):
 ## Instalación y uso (Rust)
 
 ```sh
-cargo install --git https://github.com/juaquicar/cargo-countless
+cargo install cargo-countless
 ```
 
 Dentro de un paquete (o con `--manifest-path`, y `-p` en un workspace), o sobre cualquier crate de
@@ -102,7 +102,7 @@ jobs:
       matrix: ${{ steps.m.outputs.matrix }}
     steps:
       - uses: actions/checkout@v4
-      - run: cargo install --git https://github.com/juaquicar/cargo-countless
+      - run: cargo install cargo-countless
       - id: m
         run: cargo countless matrix -n 20 --repair --format github >> "$GITHUB_OUTPUT"
   check:

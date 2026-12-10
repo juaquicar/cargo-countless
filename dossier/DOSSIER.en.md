@@ -49,7 +49,7 @@ We reviewed the UVL/flamapy ecosystem (language, parsers, flamapy and its plugin
 
 ## 3. What we have built
 
-**Rust CLI** (`cargo install --git https://github.com/juaquicar/cargo-countless`): a `cargo countless` subcommand on top of the countless core, for the local package (through `cargo metadata`) or any crate on crates.io. Commands `count`, `uvl`, `matrix` (with `--format github` for `$GITHUB_OUTPUT`), `mine` (with `--confirm`), `check` (estimate with a Wilson interval), `diff` and `history`; `--repair` adds the rules mined from the crate and its dependencies. It gives the same counts and rules as the prototype on the 15 crates of `results/`.
+**Rust CLI** (`cargo install cargo-countless`): a `cargo countless` subcommand on top of the countless core, for the local package (through `cargo metadata`) or any crate on crates.io. Commands `count`, `uvl`, `matrix` (with `--format github` for `$GITHUB_OUTPUT`), `mine` (with `--confirm`), `check` (estimate with a Wilson interval), `diff` and `history`; `--repair` adds the rules mined from the crate and its dependencies. It gives the same counts and rules as the prototype on the 15 crates of `results/`.
 
 **Research prototype** (Python on top of countless), used for the experiments:
 
@@ -201,7 +201,7 @@ The figure is lower than the 33% of 4.2 because those 13 crates were chosen for 
 
 - **Done (10 December 2026):** Rust CLI (`cargo countless`), countless panic fixed, review of the 6 remaining failures (one real bug reported to chrono).
 - **Done:** 4.2 at an intermediate scale (section 4.5). Next: close the mining gaps it located (nightly-only and mutually exclusive features). The full scale (1,000 crates, 200 samples) is about 200 hours of compilation at 3.6 s per build: it needs a dedicated machine.
-- **To decide:** publishing the crate on crates.io (requires publishing `countless-core` first).
+- **Done:** published on crates.io (`cargo install cargo-countless`), with `countless-core` 0.2.0; MIT or Apache-2.0 license.
 - **Month 2:** write the paper (MSR 2027 / VaMoS) and contact the authors of cargo-feature-analyzer and the maintainers of cargo-hack and cargo-semver-checks.
 
 ## Appendix: sources

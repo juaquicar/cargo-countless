@@ -70,7 +70,7 @@ declared space is counted exactly (hyper: 25 %):
 ## Install and use (Rust)
 
 ```sh
-cargo install --git https://github.com/juaquicar/cargo-countless
+cargo install cargo-countless
 ```
 
 Inside a package (or with `--manifest-path`, `-p` in a workspace), or on any crate of crates.io
@@ -102,7 +102,7 @@ jobs:
       matrix: ${{ steps.m.outputs.matrix }}
     steps:
       - uses: actions/checkout@v4
-      - run: cargo install --git https://github.com/juaquicar/cargo-countless
+      - run: cargo install cargo-countless
       - id: m
         run: cargo countless matrix -n 20 --repair --format github >> "$GITHUB_OUTPUT"
   check:

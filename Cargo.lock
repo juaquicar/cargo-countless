@@ -163,8 +163,9 @@ checksum = "8f7f11958434c85b6efac08f8299dc08bd263184ce080232e2168940cda4368e"
 
 [[package]]
 name = "countless-core"
-version = "0.1.0"
-source = "git+https://github.com/juaquicar/countless?rev=5a4d3f3#5a4d3f3a0bbbdbe850a29f90c496c64eff81f73f"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a3987a119013bc1c21be95ea8db2ec3e6e59aa6131936b607f8883d8a935968f"
 dependencies = [
  "num-bigint",
  "num-traits",

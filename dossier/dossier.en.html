@@ -112,7 +112,7 @@
 <li>Cargo cannot declare mutually exclusive features. This has been requested for years (cargo#2980), and that is why constraints end up in <code>compile_error!</code>.</li>
 </ul>
 <h2>3. What we have built</h2>
-<p><strong>Rust CLI</strong> (<code>cargo install --git https://github.com/juaquicar/cargo-countless</code>): a <code>cargo countless</code> subcommand on top of the countless core, for the local package (through <code>cargo metadata</code>) or any crate on crates.io. Commands <code>count</code>, <code>uvl</code>, <code>matrix</code> (with <code>--format github</code> for <code>$GITHUB_OUTPUT</code>), <code>mine</code> (with <code>--confirm</code>), <code>check</code> (estimate with a Wilson interval), <code>diff</code> and <code>history</code>; <code>--repair</code> adds the rules mined from the crate and its dependencies. It gives the same counts and rules as the prototype on the 15 crates of <code>results/</code>.</p>
+<p><strong>Rust CLI</strong> (<code>cargo install cargo-countless</code>): a <code>cargo countless</code> subcommand on top of the countless core, for the local package (through <code>cargo metadata</code>) or any crate on crates.io. Commands <code>count</code>, <code>uvl</code>, <code>matrix</code> (with <code>--format github</code> for <code>$GITHUB_OUTPUT</code>), <code>mine</code> (with <code>--confirm</code>), <code>check</code> (estimate with a Wilson interval), <code>diff</code> and <code>history</code>; <code>--repair</code> adds the rules mined from the crate and its dependencies. It gives the same counts and rules as the prototype on the 15 crates of <code>results/</code>.</p>
 <p><strong>Research prototype</strong> (Python on top of countless), used for the experiments:</p>
 <div class="scroll"><table>
 <thead>
@@ -589,7 +589,7 @@
 <ul>
 <li><strong>Done (10 December 2026):</strong> Rust CLI (<code>cargo countless</code>), countless panic fixed, review of the 6 remaining failures (one real bug reported to chrono).</li>
 <li><strong>Done:</strong> 4.2 at an intermediate scale (section 4.5). Next: close the mining gaps it located (nightly-only and mutually exclusive features). The full scale (1,000 crates, 200 samples) is about 200 hours of compilation at 3.6 s per build: it needs a dedicated machine.</li>
-<li><strong>To decide:</strong> publishing the crate on crates.io (requires publishing <code>countless-core</code> first).</li>
+<li><strong>Done:</strong> published on crates.io (<code>cargo install cargo-countless</code>), with <code>countless-core</code> 0.2.0; MIT or Apache-2.0 license.</li>
 <li><strong>Month 2:</strong> write the paper (MSR 2027 / VaMoS) and contact the authors of cargo-feature-analyzer and the maintainers of cargo-hack and cargo-semver-checks.</li>
 </ul>
 <h2>Appendix: sources</h2>
